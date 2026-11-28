@@ -1,2 +1,12 @@
-# seed, question split, metrics, judge settings
-# seed: 42
+seed: 42
+generation: {temperature: 0, seed: 42, max_tokens: 512}   # num_ctx comes from configs/llms.yaml
+max_passage_chars: 6000        # each RAG passage is cut to this many characters (Article chunks reach 18k)
+answer_correct_threshold: 1.0  # key_fact_recall needed for answer_correct
+bootstrap: {n: 1000, seed: 42}
+dry_run: {est_completion_tokens: 200}
+# Questions used when --questions is not given (first existing file wins)
+question_files: [data/eval/questions.jsonl, data/eval/questions_pilot.jsonl]
+presets:
+  smoke: {limit: 3, max_models: 1, modes: [no_rag, rag], chunk_sets: [article], retrievers: [dense], doc_langs: [same]}
+  quick: {modes: [no_rag, rag], chunk_sets: [fixed, article], retrievers: [dense], doc_langs: [same]}
+  full:  {modes: [no_rag, rag], chunk_sets: [fixed, article], retrievers: [bm25, dense], doc_langs: [same, cross]}

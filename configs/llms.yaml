@@ -1,2 +1,20 @@
-# LLMs under test: name, provider (online/local), context window, price per 1M tokens if online
-models: []
+# LLMs under test. `python -m src.evaluate --models a,b` picks by `name`; with no --models all enabled models run.
+# provider: ollama (local) | openrouter (online, needs OPENROUTER_API_KEY in .env, never committed)
+# A built-in model named `fake` (deterministic, no network) is always available for smoke tests.
+ollama_host: http://localhost:11434
+
+models:
+  # --- local (Ollama) ---
+  - {name: qwen3-14b, provider: ollama, model: "qwen3:14b", num_ctx: 12288}
+  - {name: gemma3-12b, provider: ollama, model: "gemma3:12b", num_ctx: 12288}
+  - {name: bielik-11b, provider: ollama, model: "SpeakLeash/bielik-11b-v2.3-instruct:Q4_K_M", num_ctx: 12288, notes: "Polish-specialised"}
+  - {name: qwen2.5-14b, provider: ollama, model: "qwen2.5:14b", num_ctx: 12288}
+  # Not pulled yet; skipped with a clear message until `ollama pull <model>` has been run.
+  - {name: qwen3-4b, provider: ollama, model: "qwen3:4b", requires_pull: true, num_ctx: 12288}
+  - {name: llama3.2-3b, provider: ollama, model: "llama3.2:3b", requires_pull: true, num_ctx: 12288}
+
+  # --- online (OpenRouter), disabled until a key exists ---
+  # IDs below are EXAMPLES: check them against https://openrouter.ai/models before enabling.
+  # price_in / price_out are USD per 1M tokens, used only for dry-run cost estimates.
+  - {name: or-gpt-4o-mini, provider: openrouter, model: "openai/gpt-4o-mini", enabled: false, price_in: 0.15, price_out: 0.60}
+  - {name: or-llama-3.3-70b, provider: openrouter, model: "meta-llama/llama-3.3-70b-instruct", enabled: false}
