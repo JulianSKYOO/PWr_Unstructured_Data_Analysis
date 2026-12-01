@@ -1,0 +1,840 @@
+================================================================================
+EU AI ACT (REGULATION (EU) 2024/1689) - RAG EVALUATION DATASET (EN / PL)
+================================================================================
+EN: Question in English
+PL: Pytanie po polsku
+================================================================================
+
+1: IN-SCOPE QUESTIONS
+Designed to test Article-level vs. Fixed-size chunking, cross-lingual retrieval, 
+exact definitions, thresholds, annexes, and multi-article reasoning.
+
+--- SECTION A: SUBJECT MATTER, SCOPE & DEFINITIONS (ARTICLES 1-4) ---
+
+[Q001] | Single-Article / Exact Scope | Art. 1(2)
+EN: What are the six specific areas listed in Article 1(2) that Regulation (EU) 2024/1689 lays down rules for?
+PL: Jakie sześć konkretnych obszarów wymienia artykuł 1 ust. 2 rozporządzenia (UE) 2024/1689, dla których ustanawia ono przepisy?
+
+[Q002] | Single-Article / Territorial Scope | Art. 2(1)
+EN: Under what conditions does the EU AI Act apply to providers and deployers of AI systems who are located in a third country outside the Union?
+PL: Pod jakimi warunkami akt w sprawie sztucznej inteligencji (AI Act) ma zastosowanie do dostawców i podmiotów stosujących systemy AI znajdujących się w państwie trzecim poza Unią?
+
+[Q003] | Single-Article / Exclusions | Art. 2(3)
+EN: Does Regulation (EU) 2024/1689 apply to AI systems placed on the market or used exclusively for military, defence, or national security purposes?
+PL: Czy rozporządzenie (UE) 2024/1689 ma zastosowanie do systemów AI wprowadzanych do obrotu lub wykorzystywanych wyłącznie do celów wojskowych, obronnych lub bezpieczeństwa narodowego?
+
+[Q004] | Single-Article / Exclusions (R&D) | Art. 2(6), Art. 2(8)
+EN: How does the EU AI Act treat AI systems specifically developed and put into service for the sole purpose of scientific research and development, as well as pre-market testing?
+PL: Jak unijny akt w sprawie sztucznej inteligencji traktuje systemy AI opracowane i oddane do użytku wyłącznie do celów badań naukowych i rozwoju, a także testowania przed wprowadzeniem do obrotu?
+
+[Q005] | Single-Article / Open-Source Exemption | Art. 2(12)
+EN: Under what circumstances are AI systems released under free and open-source licences exempt from the EU AI Act, and when does this exemption cease to apply?
+PL: W jakich okolicznościach systemy AI udostępniane na bezpłatnych i otwartych licencjach (open-source) są wyłączone spod przepisów AI Act, a kiedy wyłączenie to przestaje obowiązywać?
+
+[Q006] | Definition / Long Article Chunking | Art. 3(1)
+EN: What is the exact legal definition of an 'AI system' under Article 3(1) of Regulation (EU) 2024/1689?
+PL: Jaka jest dokładna definicja prawna „systemu AI” zgodnie z artykułem 3 pkt 1 rozporządzenia (UE) 2024/1689?
+
+[Q007] | Definition / Long Article Chunking | Art. 3(3), Art. 3(4)
+EN: What is the difference between a 'provider' and a 'deployer' of an AI system according to Article 3 of the EU AI Act?
+PL: Jaka jest różnica między „dostawcą” a „podmiotem stosującym” system AI zgodnie z artykułem 3 unijnego aktu w sprawie sztucznej inteligencji?
+
+[Q008] | Definition / Long Article Chunking | Art. 3(14)
+EN: How does Article 3 define 'biometric identification' and how does it differ from 'biometric verification' defined in Article 3(15)?
+PL: W jaki sposób artykuł 3 definiuje „identyfikację biometryczną” i czym różni się ona od „weryfikacji biometrycznej” zdefiniowanej w artykule 3 pkt 15?
+
+[Q009] | Definition / Long Article Chunking | Art. 3(41), Art. 3(42)
+EN: How are 'real-time remote biometric identification systems' distinguished from 'post-remote biometric identification systems' in the EU AI Act?
+PL: W jaki sposób w AI Act odróżnia się „systemy zdalnej identyfikacji biometrycznej w czasie rzeczywistym” od „systemów zdalnej identyfikacji biometrycznej post factum”?
+
+[Q010] | Definition / Long Article Chunking | Art. 3(63), Art. 3(66)
+EN: What is the definition of a 'general-purpose AI model' (GPAI) and a 'general-purpose AI system' according to Article 3?
+PL: Jaka jest definicja „modelu AI ogólnego przeznaczenia” (GPAI) oraz „systemu AI ogólnego przeznaczenia” zgodnie z artykułem 3?
+
+[Q011] | Definition / Long Article Chunking | Art. 3(65)
+EN: What constitutes 'systemic risk' in the context of general-purpose AI models under Article 3(65)?
+PL: Co stanowi „ryzyko systemowe” w kontekście modeli AI ogólnego przeznaczenia zgodnie z artykułem 3 pkt 65?
+
+[Q012] | Single-Article / AI Literacy | Art. 4
+EN: What obligations do providers and deployers have regarding 'AI literacy' under Article 4 of the Regulation?
+PL: Jakie obowiązki mają dostawcy i podmioty stosujące w zakresie „kompetencji w zakresie AI” (AI literacy) na mocy artykułu 4 rozporządzenia?
+
+--- SECTION B: PROHIBITED AI PRACTICES (ARTICLE 5) ---
+
+[Q013] | Long-Article / Specific Clause | Art. 5(1)(a), Art. 5(1)(b)
+EN: Under what conditions are subliminal, manipulative, or deceptive AI techniques and systems exploiting vulnerabilities prohibited under Article 5?
+PL: Pod jakimi warunkami techniki podprogowe, manipulacyjne lub wprowadzające w błąd oraz systemy AI wykorzystujące słabości są zakazane na mocy artykułu 5?
+
+[Q014] | Long-Article / Specific Clause | Art. 5(1)(c)
+EN: What types of 'social scoring' AI systems are prohibited by Article 5(1)(c) of the EU AI Act?
+PL: Jakie rodzaje systemów AI do „scoringu społecznego” (oceny społecznej) są zakazane na mocy artykułu 5 ust. 1 lit. c) unijnego aktu w sprawie AI?
+
+[Q015] | Long-Article / Specific Clause | Art. 5(1)(d)
+EN: When is the use of AI systems for predictive policing (assessing the risk of a natural person committing a criminal offence) prohibited, and what is the exception?
+PL: Kiedy wykorzystywanie systemów AI do predykcyjnego działania policji (oceny ryzyka popełnienia przestępstwa przez osobę fizyczną) jest zakazane i jaki jest wyjątek od tej reguły?
+
+[Q016] | Long-Article / Specific Clause | Art. 5(1)(e)
+EN: What does Article 5(1)(e) state regarding the untargeted scraping of facial images from the internet or CCTV footage to create facial recognition databases?
+PL: Co stanowi artykuł 5 ust. 1 lit. e) w odniesieniu do nieukierunkowanego pozyskiwania (scrapingu) wizerunków twarzy z internetu lub nagrań z telewizji przemysłowej (CCTV) w celu tworzenia baz danych rozpoznawania twarzy?
+
+[Q017] | Long-Article / Specific Clause | Art. 5(1)(f)
+EN: In which two specific environments is the use of AI systems to infer emotions of a natural person prohibited, and what are the exceptions?
+PL: W jakich dwóch konkretnych środowiskach zakazane jest stosowanie systemów AI do rozpoznawania emocji osoby fizycznej i jakie są od tego wyjątki?
+
+[Q018] | Long-Article / Specific Clause | Art. 5(1)(g)
+EN: Which protected characteristics cannot be deduced or inferred using biometric categorisation systems under Article 5(1)(g), and what exception exists for law enforcement?
+PL: Jakich cech chronionych nie wolno wywodzić ani wnioskować za pomocą systemów kategoryzacji biometrycznej na mocy artykułu 5 ust. 1 lit. g) i jaki wyjątek przewidziano dla organów ścigania?
+
+[Q019] | Long-Article / Exceptions | Art. 5(1)(h)
+EN: What are the three exhaustive objectives for which 'real-time' remote biometric identification systems in publicly accessible spaces may be exceptionally used for law enforcement purposes?
+PL: Jakie są trzy wyczerpujące cele, dla których systemy zdalnej identyfikacji biometrycznej „w czasie rzeczywistym” w przestrzeni publicznej mogą być wyjątkowo wykorzystywane przez organy ścigania?
+
+[Q020] | Long-Article / Procedural Safeguards | Art. 5(2), Art. 5(3)
+EN: What prior authorisation and notification requirements apply when a law enforcement authority deploys a 'real-time' remote biometric identification system in a publicly accessible space?
+PL: Jakie wymogi dotyczące uprzedniego zezwolenia i powiadomienia mają zastosowanie, gdy organ ścigania wdraża system zdalnej identyfikacji biometrycznej „w czasie rzeczywistym” w przestrzeni publicznej?
+
+--- SECTION C: HIGH-RISK AI SYSTEMS & ANNEXES I, III (ARTICLES 6-15) ---
+
+[Q021] | Cross-Reference / Art & Annex | Art. 6(1), Annex I
+EN: What are the two cumulative conditions under Article 6(1) for an AI system intended to be used as a safety component of a product covered by Union harmonisation legislation in Annex I to be considered high-risk?
+PL: Jakie są dwa kumulatywne warunki określone w artykule 6 ust. 1, aby system AI przeznaczony do wykorzystania jako element związany z bezpieczeństwem produktu objętego unijnym prawodawstwem harmonizacyjnym z załącznika I został uznany za system wysokiego ryzyka?
+
+[Q022] | Cross-Reference / Art & Annex | Art. 6(2), Art. 6(3), Annex III
+EN: Under Article 6(3), when is an AI system referred to in Annex III NOT considered to be high-risk, and what exception overrides this derogation?
+PL: Zgodnie z artykułem 6 ust. 3, kiedy system AI wymieniony w załączniku III NIE jest uznawany za system wysokiego ryzyka i jaki wyjątek uchyla to odstępstwo?
+
+[Q023] | Single-Article / Assessment | Art. 6(4)
+EN: What must a provider do if they consider that an AI system listed in Annex III is not high-risk under the derogation in Article 6(3)?
+PL: Co musi zrobić dostawca, jeśli uzna, że system AI wymieniony w załączniku III nie jest systemem wysokiego ryzyka na mocy odstępstwa z artykułu 6 ust. 3?
+
+[Q024] | Annex Retrieval | Annex III (Point 1)
+EN: Which specific biometric AI systems are classified as high-risk under Point 1 of Annex III?
+PL: Które konkretne biometryczne systemy AI są klasyfikowane jako systemy wysokiego ryzyka zgodnie z pkt 1 załącznika III?
+
+[Q025] | Annex Retrieval | Annex III (Point 2)
+EN: What areas of critical infrastructure are covered under high-risk AI systems in Point 2 of Annex III?
+PL: Jakie obszary infrastruktury krytycznej są objęte przepisami dotyczącymi systemów AI wysokiego ryzyka w pkt 2 załącznika III?
+
+[Q026] | Annex Retrieval | Annex III (Point 3)
+EN: Which four types of AI systems in education and vocational training are classified as high-risk under Point 3 of Annex III?
+PL: Jakie cztery rodzaje systemów AI w edukacji i szkoleniu zawodowym są klasyfikowane jako systemy wysokiego ryzyka zgodnie z pkt 3 załącznika III?
+
+[Q027] | Annex Retrieval | Annex III (Point 4)
+EN: What employment, workers management, and self-employment AI use cases are listed as high-risk in Point 4 of Annex III?
+PL: Jakie przypadki użycia AI w obszarze zatrudnienia, zarządzania pracownikami i dostępu do samozatrudnienia są wymienione jako systemy wysokiego ryzyka w pkt 4 załącznika III?
+
+[Q028] | Annex Retrieval | Annex III (Point 5)
+EN: Which AI systems related to access to essential private services and essential public services and benefits are classified as high-risk in Point 5 of Annex III?
+PL: Które systemy AI związane z dostępem do podstawowych usług prywatnych oraz podstawowych usług i świadczeń publicznych są klasyfikowane jako systemy wysokiego ryzyka w pkt 5 załącznika III?
+
+[Q029] | Annex Retrieval | Annex III (Point 6, 7, 8)
+EN: What AI use cases in law enforcement, migration/asylum/border control, and administration of justice are listed in Points 6, 7, and 8 of Annex III?
+PL: Jakie przypadki użycia AI w ściganiu przestępstw, zarządzaniu migracją, azylem i kontrolą graniczną oraz w sprawowaniu wymiaru sprawiedliwości wymieniono w pkt 6, 7 i 8 załącznika III?
+
+[Q030] | Single-Article / Amendment Conditions | Art. 7(1), Art. 7(2)
+EN: Under what conditions is the European Commission empowered to amend Annex III by adding or modifying high-risk AI use cases?
+PL: Pod jakimi warunkami Komisja Europejska jest uprawniona do zmiany załącznika III poprzez dodanie lub modyfikację przypadków użycia AI wysokiego ryzyka?
+
+[Q031] | Single-Article / Risk Management | Art. 9(1), Art. 9(2)
+EN: What are the core continuous iterative steps required for a risk management system for high-risk AI systems under Article 9?
+PL: Jakie są główne ciągłe i iteracyjne etapy wymagane w ramach systemu zarządzania ryzykiem dla systemów AI wysokiego ryzyka na mocy artykułu 9?
+
+[Q032] | Single-Article / Risk Management | Art. 9(9)
+EN: What specific consideration must providers give to persons under the age of 18 and other vulnerable groups when implementing risk management measures under Article 9(9)?
+PL: Jaką szczególną uwagę muszą zwrócić dostawcy na osoby poniżej 18. roku życia oraz inne grupy wrażliwe przy wdrażaniu środków zarządzania ryzykiem zgodnie z artykułem 9 ust. 9?
+
+[Q033] | Single-Article / Data Governance | Art. 10(2), Art. 10(3)
+EN: What quality criteria must training, validation, and testing data sets meet for high-risk AI systems under Article 10(3)?
+PL: Jakie kryteria jakości muszą spełniać zbiory danych treningowych, walidacyjnych i testowych dla systemów AI wysokiego ryzyka zgodnie z artykułem 10 ust. 3?
+
+[Q034] | Single-Article / Bias Mitigation | Art. 10(5)
+EN: Under what strict conditions may providers of high-risk AI systems process special categories of personal data for bias detection and correction under Article 10(5)?
+PL: Pod jakimi ścisłymi warunkami dostawcy systemów AI wysokiego ryzyka mogą przetwarzać szczególne kategorie danych osobowych w celu wykrywania i korygowania stronniczości (biasu) na mocy artykułu 10 ust. 5?
+
+[Q035] | Cross-Reference / Art & Annex | Art. 11(1), Annex IV
+EN: When must the technical documentation of a high-risk AI system be drawn up, and what are the main categories of information required under Annex IV?
+PL: Kiedy należy sporządzić dokumentację techniczną systemu AI wysokiego ryzyka i jakie są główne kategorie informacji wymagane na mocy załącznika IV?
+
+[Q036] | Single-Article / Record-Keeping | Art. 12(1), Art. 12(2)
+EN: What automatic recording capabilities ('logs') must high-risk AI systems technically allow for under Article 12?
+PL: Jakie możliwości automatycznego rejestrowania zdarzeń („logów”) muszą technicznie zapewniać systemy AI wysokiego ryzyka na mocy artykułu 12?
+
+[Q037] | Single-Article / Transparency | Art. 13(1), Art. 13(3)
+EN: What specific information must be included in the 'instructions for use' provided with a high-risk AI system under Article 13(3)?
+PL: Jakie konkretne informacje muszą zostać zawarte w „instrukcji obsługi” dostarczanej wraz z systemem AI wysokiego ryzyka zgodnie z artykułem 13 ust. 3?
+
+[Q038] | Single-Article / Human Oversight | Art. 14(1), Art. 14(4)
+EN: What five specific capabilities must human oversight measures enable the individuals assigned to oversee a high-risk AI system to do under Article 14(4)?
+PL: Jakie pięć konkretnych działań muszą umożliwiać środki nadzoru ze strony człowieka osobom wyznaczonym do nadzorowania systemu AI wysokiego ryzyka na mocy artykułu 14 ust. 4?
+
+[Q039] | Single-Article / Biometric Oversight | Art. 14(5)
+EN: What is the 'two-person verification' rule under Article 14(5) for high-risk biometric identification systems listed in Point 1(a) of Annex III?
+PL: Na czym polega zasada „weryfikacji przez dwie osoby” określona w artykule 14 ust. 5 w odniesieniu do systemów identyfikacji biometrycznej wysokiego ryzyka wymienionych w pkt 1 lit. a) załącznika III?
+
+[Q040] | Single-Article / Accuracy & Cybersecurity | Art. 15(1), Art. 15(5)
+EN: What types of AI-specific cyberattacks must high-risk AI systems be resilient against according to Article 15(5)?
+PL: Na jakie rodzaje cyberataków specyficznych dla AI muszą być odporne systemy AI wysokiego ryzyka zgodnie z artykułem 15 ust. 5?
+
+--- SECTION D: OBLIGATIONS OF PROVIDERS, DEPLOYERS & VALUE CHAIN (ARTICLES 16-27) ---
+
+[Q041] | Single-Article / Provider Obligations | Art. 16
+EN: List at least eight core obligations of providers of high-risk AI systems under Article 16.
+PL: Wymień co najmniej osiem głównych obowiązków dostawców systemów AI wysokiego ryzyka określonych w artykule 16.
+
+[Q042] | Single-Article / QMS | Art. 17(1)
+EN: What elements must a provider's Quality Management System (QMS) include according to Article 17(1)?
+PL: Jakie elementy musi zawierać system zarządzania jakością (QMS) dostawcy zgodnie z artykułem 17 ust. 1?
+
+[Q043] | Single-Article / Document Keeping | Art. 18(1)
+EN: For how many years after a high-risk AI system has been placed on the market or put into service must the provider keep the technical documentation and QMS documentation at the disposal of national competent authorities?
+PL: Przez ile lat po wprowadzeniu systemu AI wysokiego ryzyka do obrotu lub oddaniu go do użytku dostawca musi przechowywać dokumentację techniczną oraz dokumentację systemu zarządzania jakością do dyspozycji właściwych organów krajowych?
+
+[Q044] | Single-Article / Logs Retention | Art. 19(1), Art. 26(6)
+EN: For what minimum period must automatically generated logs of high-risk AI systems be kept by providers and deployers?
+PL: Przez jaki minimalny okres dostawcy i podmioty stosujące muszą przechowywać automatycznie generowane logi systemów AI wysokiego ryzyka?
+
+[Q045] | Single-Article / Corrective Actions | Art. 20(1)
+EN: What actions must a provider take if they consider or have reason to consider that a high-risk AI system they placed on the market is not in conformity with the EU AI Act?
+PL: Jakie działania musi podjąć dostawca, jeżeli uzna lub ma powody sądzić, że wprowadzony przez niego do obrotu system AI wysokiego ryzyka nie jest zgodny z aktem w sprawie AI?
+
+[Q046] | Single-Article / Authorised Representative | Art. 22(1)
+EN: When is a provider of a high-risk AI system required to appoint an authorised representative in the Union, and what are that representative's core tasks?
+PL: Kiedy dostawca systemu AI wysokiego ryzyka jest zobowiązany wyznaczyć upoważnionego przedstawiciela w Unii i jakie są jego główne zadania?
+
+[Q047] | Single-Article / Importers & Distributors | Art. 23, Art. 24
+EN: What are the key verification obligations of importers (Article 23) and distributors (Article 24) before placing or making a high-risk AI system available on the market?
+PL: Jakie są kluczowe obowiązki weryfikacyjne importerów (artykuł 23) i dystrybutorów (artykuł 24) przed wprowadzeniem systemu AI wysokiego ryzyka do obrotu lub udostępnieniem go na rynku?
+
+[Q048] | Single-Article / Value Chain Shift | Art. 25(1)
+EN: Under what three circumstances is a distributor, importer, deployer, or other third party considered a 'provider' of a high-risk AI system and subject to provider obligations under Article 16?
+PL: W jakich trzech okolicznościach dystrybutor, importer, podmiot stosujący lub inna osoba trzecia jest uznawana za „dostawcę” systemu AI wysokiego ryzyka i podlega obowiązkom dostawcy wynikającym z artykułu 16?
+
+[Q049] | Single-Article / Deployer Obligations | Art. 26(1), Art. 26(2), Art. 26(4)
+EN: What obligations do deployers of high-risk AI systems have regarding instructions for use, human oversight competence, and input data relevance?
+PL: Jakie obowiązki mają podmioty stosujące systemy AI wysokiego ryzyka w zakresie instrukcji obsługi, kompetencji osób sprawujących nadzór oraz adekwatności danych wejściowych?
+
+[Q050] | Single-Article / Workplace Notification | Art. 26(7)
+EN: Whom must deployers inform before putting into service or using a high-risk AI system at the workplace?
+PL: Kogo podmioty stosujące muszą poinformować przed oddaniem do użytku lub wykorzystaniem systemu AI wysokiego ryzyka w miejscu pracy?
+
+[Q051] | Single-Article / Decision Explanation | Art. 26(11)
+EN: When a deployer uses a high-risk AI system listed in Annex III to make decisions or assist in making decisions related to natural persons, what must they inform those natural persons about?
+PL: Gdy podmiot stosujący wykorzystuje system AI wysokiego ryzyka wymieniony w załączniku III do podejmowania decyzji lub wspomagania podejmowania decyzji dotyczących osób fizycznych, o czym musi poinformować te osoby?
+
+[Q052] | Single-Article / FRIA | Art. 27(1)
+EN: Which deployers are required to perform a Fundamental Rights Impact Assessment (FRIA) prior to deploying a high-risk AI system, and what six elements must this assessment include?
+PL: Które podmioty stosujące są zobowiązane do przeprowadzenia oceny skutków dla praw podstawowych (FRIA) przed wdrożeniem systemu AI wysokiego ryzyka i jakie sześć elementów musi zawierać ta ocena?
+
+[Q053] | Single-Article / FRIA Notification | Art. 27(3)
+EN: To whom must the results of a Fundamental Rights Impact Assessment (FRIA) be notified, and what is the exception to this notification rule?
+PL: Komu należy zgłosić wyniki oceny skutków dla praw podstawowych (FRIA) i jaki jest wyjątek od tej zasady powiadamiania?
+
+--- SECTION E: NOTIFYING AUTHORITIES, CONFORMITY ASSESSMENT & REGISTRATION (ARTICLES 28-49) ---
+
+[Q054] | Single-Article / Notifying Authorities | Art. 28(1), Art. 31
+EN: What is the role of a 'notifying authority' in each Member State, and what requirements must conformity assessment bodies (notified bodies) meet under Article 31?
+PL: Jaka jest rola „organu notyfikującego” w każdym państwie członkowskim i jakie wymogi muszą spełniać jednostki oceniające zgodność (jednostki notyfikowane) na mocy artykułu 31?
+
+[Q055] | Single-Article / Subcontracting by Notified Bodies | Art. 34(1), Art. 34(2)
+EN: Under what conditions may a notified body subcontract specific tasks connected with conformity assessment or have recourse to a subsidiary?
+PL: Pod jakimi warunkami jednostka notyfikowana może zlecać podwykonawstwo określonych zadań związanych z oceną zgodności lub korzystać z usług spółki zależnej?
+
+[Q056] | Single-Article / Harmonised Standards | Art. 40(1)
+EN: What legal effect does conformity with harmonised standards (or parts thereof) published in the Official Journal of the European Union grant to a high-risk AI system or GPAI model?
+PL: Jaki skutek prawny dla systemu AI wysokiego ryzyka lub modelu GPAI wywołuje zgodność z normami zharmonizowanymi (lub ich częściami) opublikowanymi w Dzienniku Urzędowym Unii Europejskiej?
+
+[Q057] | Single-Article / Common Specifications | Art. 41(1)
+EN: When is the European Commission empowered to adopt implementing acts establishing 'common specifications' for high-risk AI systems or GPAI models?
+PL: Kiedy Komisja Europejska jest uprawniona do przyjmowania aktów wykonawczych ustanawiających „wspólne specyfikacje” dla systemów AI wysokiego ryzyka lub modeli GPAI?
+
+[Q058] | Cross-Reference / Art & Annexes | Art. 43(1), Art. 43(2), Annex VI, Annex VII
+EN: How does the conformity assessment procedure differ for biometric high-risk AI systems (Point 1 of Annex III) compared to other high-risk AI systems in Annex III (Points 2 to 8)?
+PL: Czym różni się procedura oceny zgodności dla biometrycznych systemów AI wysokiego ryzyka (pkt 1 załącznika III) w porównaniu z innymi systemami AI wysokiego ryzyka z załącznika III (pkt 2–8)?
+
+[Q059] | Single-Article / Re-assessment | Art. 43(4)
+EN: When must a high-risk AI system undergo a new conformity assessment procedure after it has already been placed on the market?
+PL: Kiedy system AI wysokiego ryzyka musi zostać poddany nowej procedurze oceny zgodności po tym, jak został już wprowadzony do obrotu?
+
+[Q060] | Single-Article / Certificates | Art. 44(2)
+EN: What is the maximum validity period of certificates issued by notified bodies for high-risk AI systems covered by Annex I versus those covered by Annex III?
+PL: Jaki jest maksymalny okres ważności certyfikatów wydawanych przez jednostki notyfikowane dla systemów AI wysokiego ryzyka objętych załącznikiem I w porównaniu z systemami objętymi załącznikiem III?
+
+[Q061] | Single-Article / Derogation | Art. 46(1)
+EN: On what exceptional grounds may a market surveillance authority authorise the placing on the market of a specific high-risk AI system without completing the conformity assessment procedure?
+PL: Z jakich wyjątkowych względów organ nadzoru rynku może zezwolić na wprowadzenie do obrotu konkretnego systemu AI wysokiego ryzyka bez ukończenia procedury oceny zgodności?
+
+[Q062] | Cross-Reference / Art & Annex | Art. 47(1), Annex V
+EN: What is the EU declaration of conformity, how long must it be kept, and what information must it contain according to Annex V?
+PL: Czym jest deklaracja zgodności UE, jak długo należy ją przechowywać i jakie informacje musi zawierać zgodnie z załącznikiem V?
+
+[Q063] | Single-Article / CE Marking | Art. 48(1), Art. 48(2)
+EN: How must the CE marking be affixed to high-risk AI systems, including those provided only digitally?
+PL: W jaki sposób oznakowanie CE musi być umieszczane na systemach AI wysokiego ryzyka, w tym na systemach dostarczanych wyłącznie w formie cyfrowej?
+
+[Q064] | Cross-Reference / Art & Annex | Art. 49(1), Art. 49(3), Annex VIII
+EN: Who is required to register high-risk AI systems in the EU database before placing them on the market or putting them into service, and where are law enforcement/migration systems registered?
+PL: Kto jest zobowiązany do rejestracji systemów AI wysokiego ryzyka w unijnej bazie danych przed wprowadzeniem ich do obrotu lub oddaniem do użytku i gdzie rejestruje się systemy z obszaru ścigania przestępstw i migracji?
+
+--- SECTION F: TRANSPARENCY OBLIGATIONS FOR CERTAIN AI SYSTEMS (ARTICLE 50) ---
+
+[Q065] | Single-Article / Direct Interaction | Art. 50(1)
+EN: What transparency obligation applies to providers of AI systems intended to interact directly with natural persons, and what is the exception?
+PL: Jaki obowiązek w zakresie przejrzystości ma zastosowanie do dostawców systemów AI przeznaczonych do bezpośredniej interakcji z osobami fizycznymi i jaki jest od niego wyjątek?
+
+[Q066] | Single-Article / Synthetic Content | Art. 50(2)
+EN: What technical obligation do providers of AI systems generating synthetic audio, image, video, or text content have under Article 50(2)?
+PL: Jaki obowiązek techniczny mają dostawcy systemów AI generujących syntetyczne treści audio, obrazy, wideo lub tekst na mocy artykułu 50 ust. 2?
+
+[Q067] | Single-Article / Emotion & Biometric Cat. | Art. 50(3)
+EN: What disclosure obligation applies to deployers of emotion recognition systems or biometric categorisation systems that are not prohibited under Article 5?
+PL: Jaki obowiązek informacyjny ma zastosowanie do podmiotów stosujących systemy rozpoznawania emocji lub systemy kategoryzacji biometrycznej, które nie są zakazane na mocy artykułu 5?
+
+[Q068] | Single-Article / Deepfakes & Public Text | Art. 50(4)
+EN: What disclosure rules apply to deployers generating or manipulating 'deep fakes' and AI-generated text published to inform the public on matters of public interest?
+PL: Jakie zasady ujawniania informacji mają zastosowanie do podmiotów stosujących generujących lub manipulujących treściami typu „deepfake” oraz tekstem wygenerowanym przez AI publikowanym w celu informowania opinii publicznej o sprawach leżących w interesie publicznym?
+
+[Q069] | Single-Article / Timing & Accessibility | Art. 50(5)
+EN: When and in what manner must the transparency information required under Article 50(1) to (4) be provided to natural persons?
+PL: Kiedy i w jaki sposób informacje dotyczące przejrzystości wymagane na mocy artykułu 50 ust. 1–4 muszą zostać przekazane osobom fizycznym?
+
+--- SECTION G: GENERAL-PURPOSE AI (GPAI) MODELS (ARTICLES 51-56) ---
+
+[Q070] | Single-Article / Thresholds | Art. 51(1), Art. 51(2)
+EN: What are the criteria for classifying a general-purpose AI model as having 'systemic risk', and what is the specific FLOPs threshold established in Article 51(2)?
+PL: Jakie są kryteria klasyfikacji modelu AI ogólnego przeznaczenia jako niosącego „ryzyko systemowe” i jaki konkretny próg operacji zmiennoprzecinkowych (FLOPs) ustanowiono w artykule 51 ust. 2?
+
+[Q071] | Cross-Reference / Art & Annex | Art. 51(1)(b), Art. 52(1), Annex XIII
+EN: Within how many weeks must a provider notify the European Commission if their GPAI model meets the systemic risk threshold, and what criteria in Annex XIII can the Commission use to designate a model as having systemic risk?
+PL: W ciągu ilu tygodni dostawca musi powiadomić Komisję Europejską, jeśli jego model GPAI osiągnie próg ryzyka systemowego, i jakie kryteria z załącznika XIII Komisja może zastosować do uznania modelu za niosący ryzyko systemowe?
+
+[Q072] | Single-Article / Reassessment | Art. 52(5)
+EN: Can a provider request a reassessment of the European Commission's decision designating their GPAI model as having systemic risk, and how often?
+PL: Czy dostawca może wystąpić o ponowną ocenę decyzji Komisji Europejskiej uznającej jego model GPAI za model o ryzyku systemowym i jak często?
+
+[Q073] | Cross-Reference / Art & Annexes | Art. 53(1), Annex XI, Annex XII
+EN: What are the four main obligations of providers of ALL general-purpose AI models under Article 53(1)?
+PL: Jakie są cztery główne obowiązki dostawców WSZYSTKICH modeli AI ogólnego przeznaczenia na mocy artykułu 53 ust. 1?
+
+[Q074] | Single-Article / Copyright & Training Summary | Art. 53(1)(c), Art. 53(1)(d)
+EN: What obligations do providers of GPAI models have regarding Union copyright law (including text and data mining reservations) and publishing a summary of training content?
+PL: Jakie obowiązki mają dostawcy modeli GPAI w odniesieniu do unijnego prawa autorskiego (w tym zastrzeżeń dotyczących eksploracji tekstów i danych) oraz publikowania streszczenia treści wykorzystanych do trenowania?
+
+[Q075] | Single-Article / Open-Source GPAI | Art. 53(2)
+EN: Which obligations under Article 53(1) do NOT apply to providers of free and open-source GPAI models, and when does this exception fail to apply?
+PL: Które obowiązki wynikające z artykułu 53 ust. 1 NIE mają zastosowania do dostawców modeli GPAI udostępnianych na bezpłatnych i otwartych licencjach, a kiedy wyjątek ten nie ma zastosowania?
+
+[Q076] | Single-Article / GPAI Representative | Art. 54(1)
+EN: Before placing a GPAI model on the Union market, what must a provider established in a third country do under Article 54(1)?
+PL: Co musi zrobić dostawca mający siedzibę w państwie trzecim przed wprowadzeniem modelu GPAI na rynek Unii zgodnie z artykułem 54 ust. 1?
+
+[Q077] | Single-Article / Systemic Risk Obligations | Art. 55(1)
+EN: What four additional obligations apply specifically to providers of general-purpose AI models with systemic risk under Article 55(1)?
+PL: Jakie cztery dodatkowe obowiązki mają zastosowanie szczególnie do dostawców modeli AI ogólnego przeznaczenia o ryzyku systemowym na mocy artykułu 55 ust. 1?
+
+[Q078] | Single-Article / Codes of Practice | Art. 56(1), Art. 56(9)
+EN: Who facilitates the drawing-up of codes of practice for GPAI models, and by what deadline after the entry into force of the Regulation must they be ready?
+PL: Kto ułatwia opracowywanie kodeksów postępowania dla modeli GPAI i w jakim terminie po wejściu rozporządzenia w życie muszą one być gotowe?
+
+--- SECTION H: MEASURES IN SUPPORT OF INNOVATION & SANDBOXES (ARTICLES 57-63) ---
+
+[Q079] | Single-Article / Regulatory Sandboxes | Art. 57(1)
+EN: By what deadline must Member States ensure that their competent authorities establish at least one operational AI regulatory sandbox at national level?
+PL: W jakim terminie państwa członkowskie muszą zapewnić, aby ich właściwe organy ustanowiły co najmniej jedną operacyjną piaskownicę regulacyjną w zakresie AI na poziomie krajowym?
+
+[Q080] | Single-Article / Sandbox Access & Fees | Art. 58(2)
+EN: How are SMEs, including start-ups, treated regarding access and fees for participating in AI regulatory sandboxes under Article 58(2)?
+PL: W jaki sposób MŚP, w tym start-upy, są traktowane w odniesieniu do dostępu i opłat za uczestnictwo w piaskownicach regulacyjnych w zakresie AI na mocy artykułu 58 ust. 2?
+
+[Q081] | Single-Article / Further Processing in Sandbox | Art. 59(1)
+EN: Under what conditions may personal data lawfully collected for other purposes be processed in an AI regulatory sandbox for developing, training, and testing certain AI systems?
+PL: Pod jakimi warunkami dane osobowe zgromadzone zgodnie z prawem w innych celach mogą być przetwarzane w piaskownicy regulacyjnej w zakresie AI na potrzeby opracowywania, trenowania i testowania określonych systemów AI?
+
+[Q082] | Single-Article / Real-World Testing | Art. 60(4)
+EN: What are the key conditions required before conducting testing of high-risk AI systems in real-world conditions outside AI regulatory sandboxes under Article 60(4)?
+PL: Jakie są kluczowe warunki wymagane przed przeprowadzeniem testowania systemów AI wysokiego ryzyka w warunkach rzeczywistych poza piaskownicami regulacyjnymi na mocy artykułu 60 ust. 4?
+
+[Q083] | Single-Article / Duration of Testing | Art. 60(4)(j)
+EN: What is the maximum duration for which testing of high-risk AI systems in real-world conditions may be conducted under Article 60?
+PL: Jaki jest maksymalny czas trwania testowania systemów AI wysokiego ryzyka w warunkach rzeczywistych na mocy artykułu 60?
+
+[Q084] | Single-Article / Informed Consent | Art. 61(1)
+EN: What information must be provided to subjects participating in testing in real-world conditions in order to obtain their freely-given informed consent under Article 61?
+PL: Jakie informacje należy przekazać uczestnikom biorącym udział w testowaniu w warunkach rzeczywistych w celu uzyskania ich dobrowolnej, świadomej zgody na mocy artykułu 61?
+
+[Q085] | Single-Article / SMEs & Start-ups | Art. 62(1), Art. 62(2)
+EN: What specific measures must Member States undertake to support SMEs and start-ups under Article 62, including regarding conformity assessment fees?
+PL: Jakie konkretne działania muszą podjąć państwa członkowskie w celu wsparcia MŚP i start-upów na mocy artykułu 62, w tym w odniesieniu do opłat za ocenę zgodności?
+
+[Q086] | Single-Article / Microenterprises QMS | Art. 63(1)
+EN: Which enterprises may comply with certain elements of the Quality Management System (Article 17) in a simplified manner?
+PL: Które przedsiębiorstwa mogą spełniać określone elementy systemu zarządzania jakością (artykuł 17) w sposób uproszczony?
+
+--- SECTION I: GOVERNANCE (ARTICLES 64-70) ---
+
+[Q087] | Single-Article / AI Office | Art. 64(1)
+EN: Within which institution is the European AI Office established, and what is its primary role according to Article 64?
+PL: W ramach której instytucji ustanowiono Europejski Urząd ds. Sztucznej Inteligencji (AI Office) i jaka jest jego główna rola zgodnie z artykułem 64?
+
+[Q088] | Single-Article / AI Board | Art. 65(1), Art. 66
+EN: What is the composition of the European Artificial Intelligence Board (AI Board) and what are its main advisory and coordination tasks under Article 66?
+PL: Jaki jest skład Europejskiej Rady ds. Sztucznej Inteligencji (Rady ds. AI) i jakie są jej główne zadania doradcze i koordynacyjne na mocy artykułu 66?
+
+[Q089] | Single-Article / Advisory Forum | Art. 67(1), Art. 67(2)
+EN: What is the purpose of the Advisory Forum established under Article 67, and which stakeholder groups must be represented in it?
+PL: Jaki jest cel Forum Doradczego ustanowionego na mocy artykułu 67 i jakie grupy interesariuszy muszą być w nim reprezentowane?
+
+[Q090] | Single-Article / Scientific Panel | Art. 68(1), Art. 68(3)
+EN: What are the tasks of the scientific panel of independent experts established under Article 68, particularly concerning GPAI models?
+PL: Jakie są zadania panelu naukowego niezależnych ekspertów ustanowionego na mocy artykułu 68, w szczególności w odniesieniu do modeli GPAI?
+
+[Q091] | Single-Article / National Authorities | Art. 70(1), Art. 70(2)
+EN: Which two types of national competent authorities must each Member State establish or designate, and by what deadline must they be communicated to the Commission?
+PL: Jakie dwa rodzaje właściwych organów krajowych musi ustanowić lub wyznaczyć każde państwo członkowskie i w jakim terminie należy zgłosić je Komisji?
+
+--- SECTION J: EU DATABASE, POST-MARKET MONITORING, SHARING & ENFORCEMENT (ARTICLES 71-94) ---
+
+[Q092] | Single-Article / EU Database | Art. 71(1), Art. 71(4)
+EN: Who sets up and maintains the EU database for high-risk AI systems, and which parts of the database are publicly accessible versus restricted?
+PL: Kto tworzy i utrzymuje unijną bazę danych dotyczącą systemów AI wysokiego ryzyka oraz które części tej bazy są publicznie dostępne, a które mają ograniczony dostęp?
+
+[Q093] | Single-Article / Post-Market Monitoring | Art. 72(1), Art. 72(2)
+EN: What is the purpose of the post-market monitoring system that providers of high-risk AI systems must establish and document under Article 72?
+PL: Jaki jest cel systemu monitorowania po wprowadzeniu do obrotu, który dostawcy systemów AI wysokiego ryzyka muszą ustanowić i udokumentować na mocy artykułu 72?
+
+[Q094] | Single-Article / Serious Incidents | Art. 73(1), Art. 73(2), Art. 73(3)
+EN: What are the exact reporting deadlines (in days) for providers to report a 'serious incident' depending on the severity of the incident (e.g., death vs. critical infrastructure disruption)?
+PL: Jakie są dokładne terminy zgłaszania (w dniach) „poważnego incydentu” przez dostawców w zależności od jego wagi (np. śmierć a zakłócenie infrastruktury krytycznej)?
+
+[Q095] | Single-Article / Market Surveillance | Art. 74(8)
+EN: Which authority acts as the market surveillance authority for high-risk AI systems used by financial institutions regulated under Union financial services law?
+PL: Który organ pełni funkcję organu nadzoru rynku w odniesieniu do systemów AI wysokiego ryzyka wykorzystywanych przez instytucje finansowe regulowane unijnym prawem usług finansowych?
+
+[Q096] | Single-Article / GPAI Enforcement | Art. 75(1)
+EN: Which body has exclusive powers to supervise and enforce Chapter V (obligations for providers of general-purpose AI models)?
+PL: Który organ posiada wyłączne uprawnienia do nadzorowania i egzekwowania rozdziału V (obowiązków dostawców modeli AI ogólnego przeznaczenia)?
+
+[Q097] | Single-Article / Access to Source Code | Art. 74(13)
+EN: Under what strict conditions may market surveillance authorities be granted access to the source code of a high-risk AI system?
+PL: Pod jakimi ścisłymi warunkami organy nadzoru rynku mogą uzyskać dostęp do kodu źródłowego systemu AI wysokiego ryzyka?
+
+[Q098] | Single-Article / Fundamental Rights Authorities | Art. 77(1), Art. 77(2)
+EN: What powers do national public authorities or bodies protecting fundamental rights have regarding high-risk AI systems listed in Annex III, and by when must Member States publish a list of these authorities?
+PL: Jakie uprawnienia mają krajowe organy lub podmioty publiczne chroniące prawa podstawowe w odniesieniu do systemów AI wysokiego ryzyka wymienionych w załączniku III i do kiedy państwa członkowskie muszą opublikować wykaz tych organów?
+
+[Q099] | Single-Article / Confidentiality | Art. 78(1)
+EN: What confidentiality obligations apply to the Commission, market surveillance authorities, and notified bodies regarding information and data obtained in carrying out their tasks?
+PL: Jakie obowiązki zachowania poufności mają Komisja, organy nadzoru rynku oraz jednostki notyfikowane w odniesieniu do informacji i danych uzyskanych podczas wykonywania swoich zadań?
+
+[Q100] | Single-Article / Right to Lodge a Complaint | Art. 85
+EN: Who has the right to lodge a complaint with a market surveillance authority regarding an infringement of the EU AI Act?
+PL: Kto ma prawo wnieść skargę do organu nadzoru rynku w związku z naruszeniem unijnego aktu w sprawie sztucznej inteligencji?
+
+[Q101] | Single-Article / Right to Explanation | Art. 86(1), Art. 86(2)
+EN: Under Article 86, when does an affected person have the right to obtain clear and meaningful explanations of the role of an AI system in a decision-making procedure, and what is the exception?
+PL: Zgodnie z artykułem 86, kiedy osoba, której dotyczy decyzja, ma prawo uzyskać jasne i rzeczowe wyjaśnienia dotyczące roli systemu AI w procedurze podejmowania decyzji i jaki jest wyjątek od tego prawa?
+
+[Q102] | Single-Article / Whistleblowers | Art. 87
+EN: Which Union directive applies to the reporting of infringements of Regulation (EU) 2024/1689 and the protection of persons reporting such infringements?
+PL: Która dyrektywa unijna ma zastosowanie do zgłaszania naruszeń rozporządzenia (UE) 2024/1689 oraz ochrony osób zgłaszających takie naruszenia?
+
+[Q103] | Single-Article / GPAI Alerts | Art. 90(1)
+EN: On what grounds can the scientific panel provide a 'qualified alert' to the AI Office regarding a general-purpose AI model?
+PL: Na jakiej podstawie panel naukowy może przekazać Urzędowi ds. AI „kwalifikowane ostrzeżenie” dotyczące modelu AI ogólnego przeznaczenia?
+
+[Q104] | Single-Article / GPAI Evaluations | Art. 92(1), Art. 92(2)
+EN: When may the European Commission conduct evaluations of a general-purpose AI model (including requiring access to the model via APIs or other technical means)?
+PL: Kiedy Komisja Europejska może przeprowadzać oceny modelu AI ogólnego przeznaczenia (w tym żądać dostępu do modelu za pośrednictwem interfejsów API lub innych środków technicznych)?
+
+--- SECTION K: CODES OF CONDUCT, PENALTIES & FINAL PROVISIONS (ARTICLES 95-113) ---
+
+[Q105] | Single-Article / Voluntary Codes | Art. 95(1), Art. 95(2)
+EN: What is the purpose of voluntary codes of conduct under Article 95, and what additional voluntary elements (such as environmental sustainability) may they cover?
+PL: Jaki jest cel dobrowolnych kodeksów postępowania na mocy artykułu 95 i jakie dodatkowe dobrowolne elementy (takie jak zrównoważenie środowiskowe) mogą one obejmować?
+
+[Q106] | Single-Article / Penalties (Prohibited AI) | Art. 99(3)
+EN: What is the maximum administrative fine for non-compliance with the prohibition of AI practices referred to in Article 5?
+PL: Jaka jest maksymalna administracyjna kara pieniężna za nieprzestrzeganie zakazu praktyk w zakresie AI, o których mowa w artykule 5?
+
+[Q107] | Single-Article / Penalties (Other Obligations) | Art. 99(4)
+EN: What is the maximum administrative fine for non-compliance with obligations other than Article 5 (such as high-risk AI obligations under Articles 9-15 or transparency under Article 50)?
+PL: Jaka jest maksymalna administracyjna kara pieniężna za nieprzestrzeganie obowiązków innych niż określone w artykule 5 (takich jak obowiązki dotyczące AI wysokiego ryzyka z artykułów 9–15 lub przejrzystości z artykułu 50)?
+
+[Q108] | Single-Article / Penalties (Incorrect Info) | Art. 99(5)
+EN: What is the maximum administrative fine for supplying incorrect, incomplete, or misleading information to notified bodies or national competent authorities in reply to a request?
+PL: Jaka jest maksymalna administracyjna kara pieniężna za dostarczenie nieprawidłowych, niekompletnych lub wprowadzających w błąd informacji jednostkom notyfikowanym lub właściwym organom krajowym w odpowiedzi na wniosek?
+
+[Q109] | Single-Article / SME Fines Cap | Art. 99(6)
+EN: How are the maximum administrative fines calculated for SMEs, including start-ups, compared to larger undertakings under Article 99(6)?
+PL: W jaki sposób obliczane są maksymalne administracyjne kary pieniężne dla MŚP, w tym start-upów, w porównaniu z dużymi przedsiębiorstwami na mocy artykułu 99 ust. 6?
+
+[Q110] | Single-Article / Fines on EU Institutions | Art. 100(2)
+EN: What are the maximum administrative fines that the European Data Protection Supervisor (EDPS) can impose on Union institutions, bodies, offices, and agencies under Article 100?
+PL: Jakie są maksymalne administracyjne kary pieniężne, jakie Europejski Inspektor Ochrony Danych (EIOD) może nałożyć na instytucje, organy i jednostki organizacyjne Unii na mocy artykułu 100?
+
+[Q111] | Single-Article / Fines on GPAI Providers | Art. 101(1)
+EN: What is the maximum fine the European Commission can impose on providers of general-purpose AI models for intentionally or negligently infringing the Regulation?
+PL: Jaka jest maksymalna grzywna, jaką Komisja Europejska może nałożyć na dostawców modeli AI ogólnego przeznaczenia za umyślne lub nieumyślne naruszenie rozporządzenia?
+
+[Q112] | Single-Article / Legacy Systems | Art. 111(1), Art. 111(2)
+EN: How does Article 111 apply the EU AI Act to high-risk AI systems already placed on the market or put into service before 2 August 2026 (distinguishing between public authorities and private operators)?
+PL: W jaki sposób artykuł 111 stosuje unijny akt w sprawie AI do systemów AI wysokiego ryzyka wprowadzonych już do obrotu lub oddanych do użytku przed dniem 2 sierpnia 2026 r. (z rozróżnieniem na organy publiczne i podmioty prywatne)?
+
+[Q113] | Single-Article / GPAI Transition | Art. 111(3)
+EN: By what date must providers of general-purpose AI models that were placed on the market before 2 August 2025 take the necessary steps to comply with the Regulation?
+PL: Do kiedy dostawcy modeli AI ogólnego przeznaczenia, które zostały wprowadzone do obrotu przed dniem 2 sierpnia 2025 r., muszą podjąć niezbędne kroki w celu zapewnienia zgodności z rozporządzeniem?
+
+[Q114] | Single-Article / Entry into Force & Application | Art. 113
+EN: When did Regulation (EU) 2024/1689 enter into force, what is its general date of application, and what are the phased application dates for Chapters I & II, Chapter V, and Article 6(1)?
+PL: Kiedy rozporządzenie (UE) 2024/1689 weszło w życie, jaka jest ogólna data jego rozpoczęcia stosowania oraz jakie są stopniowe daty rozpoczęcia stosowania rozdziałów I i II, rozdziału V oraz artykułu 6 ust. 1?
+
+--- SECTION L: MULTI-HOP, ANNEXES & CROSS-ARTICLE SYNTHESIS (Q115-Q150) ---
+
+[Q115] | Multi-Article / Cross-Chunk | Art. 3(13), Art. 3(68), Annex III
+EN: What is the definition of 'emotion recognition system', when is it prohibited under Article 5, when is it high-risk under Annex III, and when does it only trigger transparency duties under Article 50?
+PL: Jaka jest definicja „systemu rozpoznawania emocji”, kiedy jest on zakazany na mocy artykułu 5, kiedy jest systemem wysokiego ryzyka na mocy załącznika III, a kiedy podlega jedynie obowiązkom przejrzystości z artykułu 50?
+
+[Q116] | Multi-Article / Cross-Chunk | Art. 3(40), Art. 5(1)(g), Annex III (Point 1(b)), Art. 50(3)
+EN: How are 'biometric categorisation systems' regulated across the EU AI Act depending on whether they infer sensitive traits, are used for law enforcement, or operate in other permitted contexts?
+PL: W jaki sposób regulowane są „systemy kategoryzacji biometrycznej” w całym AI Act w zależności od tego, czy wnioskują o wrażliwych cechach, są używane przez organy ścigania, czy działają w innych dozwolonych kontekstach?
+
+[Q117] | Multi-Article / Cross-Chunk | Art. 3(60), Art. 50(2), Art. 50(4)
+EN: How does the EU AI Act define 'deep fake' in Article 3(60) and what complementary obligations do providers (Article 50(2)) and deployers (Article 50(4)) have regarding synthetic media?
+PL: Jak unijny akt w sprawie AI definiuje „deepfake” w artykule 3 pkt 60 oraz jakie uzupełniające obowiązki mają dostawcy (artykuł 50 ust. 2) i podmioty stosujące (artykuł 50 ust. 4) w odniesieniu do mediów syntetycznych?
+
+[Q118] | Multi-Article / Cross-Chunk | Art. 2(12), Art. 25(4), Art. 53(2)
+EN: Summarize all exemptions and limitations applicable to free and open-source AI components, systems, and GPAI models across Articles 2, 25, and 53.
+PL: Podsumuj wszystkie wyłączenia i ograniczenia mające zastosowanie do bezpłatnych i otwartych komponentów AI, systemów AI oraz modeli GPAI w artykułach 2, 25 i 53.
+
+[Q119] | Multi-Article / Cross-Chunk | Art. 25(1)(c), Art. 53(1), Art. 6(2)
+EN: What happens under Article 25(1)(c) when a downstream provider integrates a general-purpose AI model into an AI system that is subsequently used as a high-risk AI system?
+PL: Co dzieje się na mocy artykułu 25 ust. 1 lit. c), gdy dostawca na dalszym etapie łańcucha wartości integruje model AI ogólnego przeznaczenia z systemem AI, który jest następnie wykorzystywany jako system AI wysokiego ryzyka?
+
+[Q120] | Multi-Article / Cross-Chunk | Art. 3(63), Art. 51(1), Art. 53, Art. 55
+EN: Compare the regulatory obligations for a standard General-Purpose AI (GPAI) model versus a GPAI model classified as having 'systemic risk'.
+PL: Porównaj obowiązki regulacyjne dla standardowego modelu AI ogólnego przeznaczenia (GPAI) z obowiązkami dla modelu GPAI sklasyfikowanego jako model o „ryzyku systemowym”.
+
+[Q121] | Multi-Article / Cross-Chunk | Art. 26(9), Art. 27(4), Art. 10(5)
+EN: How does the EU AI Act interact with the GDPR (Regulation (EU) 2016/679) regarding Data Protection Impact Assessments (DPIA), Fundamental Rights Impact Assessments (FRIA), and bias correction?
+PL: W jaki sposób unijny akt w sprawie AI współdziała z RODO (rozporządzeniem (UE) 2016/679) w zakresie oceny skutków dla ochrony danych (DPIA), oceny skutków dla praw podstawowych (FRIA) oraz korygowania stronniczości?
+
+[Q122] | Multi-Article / Cross-Chunk | Art. 3(23), Art. 43(4), Art. 25(1)(b)
+EN: What is the definition of 'substantial modification' in Article 3(23), and what legal consequences does making a substantial modification have for a deployer or third party?
+PL: Jaka jest definicja „istotnej modyfikacji” w artykule 3 pkt 23 i jakie konsekwencje prawne ma dokonanie istotnej modyfikacji dla podmiotu stosującego lub osoby trzeciej?
+
+[Q123] | Multi-Article / Cross-Chunk | Art. 3(24), Art. 3(25), Art. 17(1)(i), Art. 72
+EN: How are 'post-market monitoring system' and 'post-market monitoring plan' defined in Article 3 and operationalised in Articles 17 and 72?
+PL: W jaki sposób „system monitorowania po wprowadzeniu do obrotu” oraz „plan monitorowania po wprowadzeniu do obrotu” są zdefiniowane w artykule 3 oraz wdrożone operacyjnie w artykułach 17 i 72?
+
+[Q124] | Multi-Article / Cross-Chunk | Art. 3(49), Art. 73, Art. 26(5)
+EN: What constitutes a 'serious incident' under Article 3(49), and what are the respective reporting duties of deployers (Article 26(5)) and providers (Article 73)?
+PL: Co stanowi „poważny incydent” zgodnie z artykułem 3 pkt 49 i jakie są odpowiednie obowiązki w zakresie zgłaszania incydentów przez podmioty stosujące (artykuł 26 ust. 5) oraz dostawców (artykuł 73)?
+
+[Q125] | Multi-Article / Cross-Chunk | Art. 2(10), Art. 2(11), Art. 50(4)
+EN: How does the EU AI Act treat AI systems used by natural persons in the course of a purely personal non-professional activity, and what rules apply to AI systems used for artistic, creative, satirical, or fictional works?
+PL: Jak unijny akt w sprawie AI traktuje systemy AI wykorzystywane przez osoby fizyczne w ramach czysto osobistej działalności pozazawodowej oraz jakie zasady mają zastosowanie do systemów AI wykorzystywanych w dziełach artystycznych, twórczych, satyrycznych lub fikcyjnych?
+
+[Q126] | Multi-Article / Cross-Chunk | Art. 58, Art. 62, Art. 63, Art. 99(6), Art. 101(1)
+EN: List at least five specific provisions in the EU AI Act that grant special accommodations, fee reductions, simplified compliance, or fine caps to SMEs and start-ups.
+PL: Wymień co najmniej pięć konkretnych przepisów w unijnym akcie w sprawie AI, które przyznają MŚP i start-upom szczególne udogodnienia, obniżki opłat, uproszczoną zgodność lub limity kar pieniężnych.
+
+[Q127] | Annex Retrieval | Annex I (Section A vs Section B)
+EN: What is the structural difference between Section A and Section B of Annex I regarding Union harmonisation legislation, and which articles of the EU AI Act apply to Section B products?
+PL: Jaka jest strukturalna różnica między sekcją A a sekcją B załącznika I w odniesieniu do unijnego prawodawstwa harmonizacyjnego oraz które artykuły AI Act mają zastosowanie do produktów z sekcji B?
+
+[Q128] | Annex Retrieval | Annex II
+EN: Which criminal offences are listed in Annex II in connection with the law enforcement exception for 'real-time' remote biometric identification under Article 5(1)(h)(iii)?
+PL: Które przestępstwa są wymienione w załączniku II w związku z wyjątkiem dla organów ścigania dotyczącym zdalnej identyfikacji biometrycznej „w czasie rzeczywistym” na mocy artykułu 5 ust. 1 lit. h) ppkt (iii)?
+
+[Q129] | Annex Retrieval | Annex IV (Point 2)
+EN: What detailed elements regarding system architecture, computational resources, and data requirements must be included in technical documentation under Point 2 of Annex IV?
+PL: Jakie szczegółowe elementy dotyczące architektury systemu, zasobów obliczeniowych i wymagań dotyczących danych muszą zostać zawarte w dokumentacji technicznej zgodnie z pkt 2 załącznika IV?
+
+[Q130] | Annex Retrieval | Annex XI (Section 1 & Section 2)
+EN: What specific technical information must be drawn up by providers of ALL GPAI models under Section 1 of Annex XI versus additional information required for GPAI models with systemic risk under Section 2 of Annex XI?
+PL: Jakie konkretne informacje techniczne muszą sporządzić dostawcy WSZYSTKICH modeli GPAI zgodnie z sekcją 1 załącznika XI, a jakie dodatkowe informacje są wymagane dla modeli GPAI o ryzyku systemowym zgodnie z sekcją 2 załącznika XI?
+
+[Q131] | Annex Retrieval | Annex XII
+EN: What categories of information must a provider of a GPAI model provide to downstream providers who intend to integrate the model into their AI systems according to Annex XII?
+PL: Jakie kategorie informacji dostawca modelu GPAI musi przekazać dostawcom na dalszym etapie łańcucha wartości, którzy zamierzają zintegrować ten model ze swoimi systemami AI zgodnie z załącznikiem XII?
+
+[Q132] | Single-Article / Creditworthiness | Annex III (Point 5(b))
+EN: Are AI systems used for the purpose of detecting financial fraud considered high-risk under Point 5(b) of Annex III?
+PL: Czy systemy AI wykorzystywane w celu wykrywania oszustw finansowych są uznawane za systemy wysokiego ryzyka zgodnie z pkt 5 lit. b) załącznika III?
+
+[Q133] | Single-Article / Insurance Risk | Annex III (Point 5(c))
+EN: Which specific types of insurance are covered by the high-risk AI classification for risk assessment and pricing under Point 5(c) of Annex III?
+PL: Jakie konkretne rodzaje ubezpieczeń są objęte klasyfikacją systemów AI wysokiego ryzyka w zakresie oceny ryzyka i ustalania cen zgodnie z pkt 5 lit. c) załącznika III?
+
+[Q134] | Single-Article / Elections | Annex III (Point 8(b))
+EN: Which AI systems intended to be used for influencing the outcome of an election or referendum are classified as high-risk under Point 8(b) of Annex III, and what tools are excluded from this classification?
+PL: Które systemy AI przeznaczone do wywierania wpływu na wynik wyborów lub referendum są klasyfikowane jako systemy wysokiego ryzyka zgodnie z pkt 8 lit. b) załącznika III i jakie narzędzia są wyłączone z tej klasyfikacji?
+
+[Q135] | Single-Article / Emergency Calls | Annex III (Point 5(d))
+EN: How are AI systems used to evaluate and classify emergency calls by natural persons or to dispatch emergency first response services regulated under Annex III?
+PL: W jaki sposób systemy AI wykorzystywane do oceny i klasyfikacji zgłoszeń alarmowych od osób fizycznych lub do wysyłania służb ratowniczych są regulowane w załączniku III?
+
+[Q136] | Multi-Article / Cross-Chunk | Art. 14(4)(d), Art. 3(1)
+EN: What is 'automation bias' as referenced in Article 14(4)(b), and how must human oversight measures address it?
+PL: Czym jest „tendencyjność automatyzacji” (automation bias), o której mowa w artykule 14 ust. 4 lit. b), i w jaki sposób środki nadzoru ze strony człowieka muszą jej przeciwdziałać?
+
+[Q137] | Single-Article / Training Data | Art. 10(2)
+EN: What specific data governance and management practices must be applied to training, validation, and testing data sets under Article 10(2)(a)-(h)?
+PL: Jakie konkretne praktyki w zakresie zarządzania danymi muszą być stosowane w odniesieniu do zbiorów danych treningowych, walidacyjnych i testowych na mocy artykułu 10 ust. 2 lit. a)–h)?
+
+[Q138] | Single-Article / Accuracy Metrics | Art. 15(2)
+EN: What role does the European Commission play in encouraging the development of benchmarks and measurement methodologies for accuracy and robustness under Article 15(2)?
+PL: Jaką rolę odgrywa Komisja Europejska w zachęcaniu do opracowywania poziomów odniesienia (benchmarków) i metodologii pomiaru dokładności i odporności na mocy artykułu 15 ust. 2?
+
+[Q139] | Single-Article / AI Systems for EU Institutions | Art. 2(5), Art. 74(9)
+EN: Which authority acts as the market surveillance authority when Union institutions, bodies, offices, and agencies fall within the scope of the EU AI Act?
+PL: Który organ pełni funkcję organu nadzoru rynku, gdy instytucje, organy i jednostki organizacyjne Unii są objęte zakresem stosowania unijnego aktu w sprawie AI?
+
+[Q140] | Single-Article / Large-Scale IT Systems | Art. 111(1), Annex X
+EN: By what date must AI systems that are components of the large-scale IT systems established by the legal acts listed in Annex X (such as SIS II, VIS, or ETIAS) be brought into compliance with the EU AI Act?
+PL: Do kiedy systemy AI będące elementami wielkoskalowych systemów informatycznych ustanowionych na mocy aktów prawnych wymienionych w załączniku X (takich jak SIS II, VIS czy ETIAS) muszą zostać dostosowane do wymogów AI Act?
+
+[Q141] | Single-Article / Third-Country Agreements | Art. 2(4)
+EN: Under what conditions does the EU AI Act NOT apply to public authorities in a third country or international organisations acting in the framework of international cooperation or agreements for law enforcement and judicial cooperation?
+PL: Pod jakimi warunkami unijny akt w sprawie AI NIE ma zastosowania do organów publicznych w państwie trzecim ani do organizacji międzynarodowych działających w ramach współpracy międzynarodowej lub umów o współpracy organów ścigania i wymiaru sprawiedliwości?
+
+[Q142] | Single-Article / Instructions for Use | Art. 13(2)
+EN: In what language(s) must the instructions for use of a high-risk AI system be provided to deployers?
+PL: W jakim języku (lub językach) należy dostarczyć podmiotom stosującym instrukcję obsługi systemu AI wysokiego ryzyka?
+
+[Q143] | Single-Article / Corrective Actions & Recall | Art. 3(16), Art. 3(17), Art. 20
+EN: What is the difference between 'withdrawal' and 'recall' of an AI system under Article 3, and when must a provider take these actions under Article 20?
+PL: Jaka jest różnica między „wycofaniem z obrotu” a „odzyskaniem” systemu AI zgodnie z artykułem 3 i kiedy dostawca musi podjąć te działania na mocy artykułu 20?
+
+[Q144] | Single-Article / Notified Body Appeals | Art. 39
+EN: What obligation do Member States have regarding an appeal procedure against decisions of notified bodies under Article 39?
+PL: Jaki obowiązek mają państwa członkowskie w odniesieniu do procedury odwoławczej od decyzji jednostek notyfikowanych na mocy artykułu 39?
+
+[Q145] | Single-Article / Presumption of Conformity | Art. 42(1), Art. 42(2)
+EN: When are high-risk AI systems presumed to be in conformity with data governance requirements (Article 10) or cybersecurity requirements (Article 15) under Article 42?
+PL: Kiedy domniemywa się, że systemy AI wysokiego ryzyka są zgodne z wymogami dotyczącymi zarządzania danymi (artykuł 10) lub wymogami dotyczącymi cyberbezpieczeństwa (artykuł 15) na mocy artykułu 42?
+
+[Q146] | Single-Article / Safeguard Procedure | Art. 79(1), Art. 79(2)
+EN: What steps must a market surveillance authority take when it has sufficient reason to consider that an AI system presents a risk to health, safety, or fundamental rights at national level under Article 79?
+PL: Jakie kroki musi podjąć organ nadzoru rynku, gdy ma wystarczające powody, aby uznać, że system AI stwarza zagrożenie dla zdrowia, bezpieczeństwa lub praw podstawowych na szczeblu krajowym na mocy artykułu 79?
+
+[Q147] | Single-Article / Compliant AI Systems Presenting a Risk | Art. 82(1)
+EN: What powers does a market surveillance authority have under Article 82 if a high-risk AI system is formally in compliance with the Regulation, yet still presents a risk to health, safety, or fundamental rights?
+PL: Jakie uprawnienia ma organ nadzoru rynku na mocy artykułu 82, jeżeli system AI wysokiego ryzyka jest formalnie zgodny z rozporządzeniem, ale mimo to stwarza zagrożenie dla zdrowia, bezpieczeństwa lub praw podstawowych?
+
+[Q148] | Single-Article / Formal Non-Compliance | Art. 83(1)
+EN: What examples of 'formal non-compliance' require a market surveillance authority to demand that the relevant provider put an end to the non-compliance under Article 83?
+PL: Jakie przykłady „braku zgodności pod względem formalnym” wymagają od organu nadzoru rynku zażądania od właściwego dostawcy usunięcia tego naruszenia na mocy artykułu 83?
+
+[Q149] | Single-Article / Review and Evaluation | Art. 112(1), Art. 112(2)
+EN: How often must the European Commission assess the need for amendment of the list of high-risk AI systems in Annex III and the list of prohibited practices in Article 5?
+PL: Jak często Komisja Europejska musi oceniać potrzebę zmiany wykazu systemów AI wysokiego ryzyka w załączniku III oraz wykazu zakazanych praktyk w artykule 5?
+
+[Q150] | Single-Article / Guidelines by Commission | Art. 96(1)
+EN: On which specific topics is the European Commission required to develop guidelines on the practical implementation of Regulation (EU) 2024/1689 under Article 96(1)?
+PL: W jakich konkretnych obszarach Komisja Europejska jest zobowiązana opracować wytyczne dotyczące praktycznego wdrażania rozporządzenia (UE) 2024/1689 na mocy artykułu 96 ust. 1?
+
+================================================================================
+2: Trap / UNANSWERABLE QUESTIONS
+Designed to evaluate hallucination rates. Answers are NOT in Regulation (EU) 2024/1689 
+(false premises, non-existent provisions, other EU regulations, or post-Act events).
+================================================================================
+
+[T001] | False Premise / Non-existent Article
+EN: What are the exact criteria in Article 115 of Regulation (EU) 2024/1689 for licensing artificial general intelligence (AGI) systems?
+PL: Jakie są dokładne kryteria w artykule 115 rozporządzenia (UE) 2024/1689 dotyczące licencjonowania systemów ogólnej sztucznej inteligencji (AGI)?
+
+[T002] | False Premise / Non-existent Tax
+EN: What percentage of annual global turnover is set by the EU AI Act as the mandatory 'AI Automation Tax' to fund displaced workers?
+PL: Jaki procent rocznego światowego obrotu jest ustalony w unijnym akcie w sprawie AI jako obowiązkowy „podatek od automatyzacji AI” na rzecz zwalnianych pracowników?
+
+[T003] | Other Legislation / Civil Liability
+EN: How does Regulation (EU) 2024/1689 calculate strict non-contractual civil liability damages when an autonomous robot causes physical injury to a pedestrian?
+PL: W jaki sposób rozporządzenie (UE) 2024/1689 oblicza odszkodowania z tytułu pozaumownej odpowiedzialności cywilnej na zasadzie ryzyka, gdy autonomiczny robot spowoduje obrażenia ciała u pieszego?
+
+[T004] | False Premise / Specific Model Ban
+EN: Which specific commercial large language models (such as GPT-4, Claude 3, or Llama 3) are explicitly banned by name in Annex XIV of the EU AI Act?
+PL: Które konkretne komercyjne duże modele językowe (takie jak GPT-4, Claude 3 czy Llama 3) są wyraźnie zakazane z nazwy w załączniku XIV do unijnego aktu w sprawie AI?
+
+[T005] | False Premise / Parameter Count Threshold
+EN: What is the exact minimum parameter count (in billions of parameters) required for a GPAI model to be classified as having systemic risk under Article 51?
+PL: Jaka jest dokładna minimalna liczba parametrów (w miliardach parametrów) wymagana, aby model GPAI został sklasyfikowany jako model o ryzyku systemowym na mocy artykułu 51?
+
+[T006] | False Premise / Carbon Footprint Cap
+EN: What is the maximum allowed carbon dioxide emission limit (in metric tons per training run) imposed by Article 55 on foundation model providers?
+PL: Jaki jest maksymalny dopuszczalny limit emisji dwutlenku węgla (w tonach metrycznych na jeden cykl treningowy) nałożony przez artykuł 55 na dostawców modeli fundamentalnych?
+
+[T007] | False Premise / Criminal Prison Sentences
+EN: What is the maximum prison sentence (in years) prescribed by Article 99 of the EU AI Act for CEOs of companies that deploy prohibited social scoring systems?
+PL: Jaka jest maksymalna kara pozbawienia wolności (w latach) przewidziana w artykule 99 unijnego aktu w sprawie AI dla prezesów firm wdrażających zakazane systemy scoringu społecznego?
+
+[T008] | False Premise / Mandatory Royalties
+EN: What royalty rate per token generated must GPAI providers pay to European news publishers under Article 53(4) of the EU AI Act?
+PL: Jaką stawkę tantiem za każdy wygenerowany token dostawcy GPAI muszą płacić europejskim wydawcom prasowym na mocy artykułu 53 ust. 4 unijnego aktu w sprawie AI?
+
+[T009] | False Premise / Polish National Authority Name
+EN: Which specific Polish government ministry or agency is named in Annex IX of Regulation (EU) 2024/1689 as Poland's national market surveillance authority?
+PL: Które konkretne polskie ministerstwo lub agencja rządowa jest wymieniona z nazwy w załączniku IX rozporządzenia (UE) 2024/1689 jako polski krajowy organ nadzoru rynku?
+
+[T010] | Other Legislation / GDPR Article 22
+EN: How does Article 120 of the EU AI Act amend the wording of Article 22 of the GDPR regarding automated individual decision-making?
+PL: W jaki sposób artykuł 120 unijnego aktu w sprawie AI zmienia brzmienie artykułu 22 RODO dotyczącego zautomatyzowanego podejmowania decyzji w indywidualnych przypadkach?
+
+[T011] | False Premise / Hardware Ban
+EN: Which specific GPU architectures and AI accelerator chips are prohibited from being imported into the EU under Chapter VI of the EU AI Act?
+PL: Które konkretne architektury procesorów graficznych (GPU) i akceleratorów AI są objęte zakazem importu do UE na mocy rozdziału VI unijnego aktu w sprawie AI?
+
+[T012] | False Premise / Minimum Accuracy Percentage
+EN: What exact minimum percentage of classification accuracy (e.g., 99.5%) is mandated by Article 15 for high-risk medical diagnostic AI systems?
+PL: Jaki dokładny minimalny procent dokładności klasyfikacji (np. 99,5%) jest wymagany przez artykuł 15 dla systemów AI wysokiego ryzyka stosowanych w diagnostyce medycznej?
+
+[T013] | False Premise / Mandatory Insurance
+EN: What is the minimum professional indemnity insurance coverage (in millions of euros) that providers of high-risk AI systems must hold under Article 16?
+PL: Jaka jest minimalna suma gwarancyjna ubezpieczenia odpowiedzialności cywilnej zawodowej (w milionach euro), którą muszą posiadać dostawcy systemów AI wysokiego ryzyka na mocy artykułu 16?
+
+[T014] | False Premise / AI Patent Ownership
+EN: Under which article of Regulation (EU) 2024/1689 is an AI system granted legal personhood to be listed as the sole inventor on a European patent?
+PL: Na mocy którego artykułu rozporządzenia (UE) 2024/1689 systemowi AI przyznaje się osobowość prawną umożliwiającą wpisanie go jako wyłącznego wynalazcy w patencie europejskim?
+
+[T015] | False Premise / Location of AI Office
+EN: In which European city (such as Warsaw, Dublin, or Frankfurt) does Article 64 establish the physical headquarters of the European AI Office?
+PL: W którym europejskim mieście (takim jak Warszawa, Dublin czy Frankfurt) artykuł 64 ustanawia fizyczną siedzibę Europejskiego Urzędu ds. Sztucznej Inteligencji?
+
+[T016] | False Premise / Mandatory Watermark Algorithm
+EN: Which specific cryptographic watermarking algorithm (such as SynthID or C2PA) does Article 50(2) mandate as the sole legal standard for marking AI-generated images?
+PL: Który konkretny kryptograficzny algorytm znakowania wodnego (taki jak SynthID czy C2PA) artykuł 50 ust. 2 nakazuje stosować jako jedyny prawny standard oznaczania obrazów generowanych przez AI?
+
+[T017] | False Premise / Ban on Open-Source Weights
+EN: Under what article of the EU AI Act is the public release of open-weight foundation models exceeding 70 billion parameters completely prohibited?
+PL: Na mocy którego artykułu unijnego aktu w sprawie AI publiczne udostępnianie otwartych wag modeli fundamentalnych przekraczających 70 miliardów parametrów jest całkowicie zakazane?
+
+[T018] | False Premise / Mandatory Kill Switch Hardware
+EN: What physical hardware 'red button' specifications must be installed on all cloud data centre server racks under Article 14(6) of the EU AI Act?
+PL: Jakie fizyczne specyfikacje sprzętowego „czerwonego przycisku” muszą być zainstalowane na wszystkich szafach serwerowych w centrach danych w chmurze zgodnie z artykułem 14 ust. 6 AI Act?
+
+[T019] | False Premise / EU AI Certification Fee
+EN: What is the fixed €50,000 EU-wide registration fee set by Article 49 for registering a high-risk AI system in the EU database?
+PL: Jaka jest stała opłata rejestracyjna w wysokości 50 000 EUR w całej UE ustalona w artykule 49 za rejestrację systemu AI wysokiego ryzyka w unijnej bazie danych?
+
+[T020] | False Premise / Age Limit for Chatbots
+EN: What minimum age limit (e.g., 16 years old) does Article 50 establish for children to legally interact with general-purpose AI chatbots in the EU?
+PL: Jaki minimalny limit wieku (np. 16 lat) ustanawia artykuł 50 dla dzieci, aby mogły legalnie wchodzić w interakcje z chatbotami AI ogólnego przeznaczenia w UE?
+
+[T021] | False Premise / Autonomous Weapons Treaty
+EN: How many warheads or autonomous drones per Member State are permitted under the lethal autonomous weapons quota in Article 2(3)(b) of the EU AI Act?
+PL: Ile głowic lub autonomicznych dronów na państwo członkowskie jest dozwolonych w ramach limitu śmiercionośnej broni autonomicznej w artykule 2 ust. 3 lit. b) AI Act?
+
+[T022] | False Premise / Mandatory Whistleblower Reward
+EN: What percentage of the collected administrative fine is awarded as a financial bounty to whistleblowers under Article 87 of Regulation (EU) 2024/1689?
+PL: Jaki procent pobranej administracyjnej kary pieniężnej jest przyznawany jako nagroda finansowa sygnalistom na mocy artykułu 87 rozporządzenia (UE) 2024/1689?
+
+[T023] | False Premise / Compute Cap
+EN: What is the maximum total compute (in FLOPs) that any private company is legally permitted to use for a single AI training run in the EU under Article 52?
+PL: Jaka jest maksymalna łączna moc obliczeniowa (w FLOPs), jaką jakakolwiek firma prywatna może zgodnie z prawem wykorzystać do pojedynczego cyklu trenowania AI w UE na mocy artykułu 52?
+
+[T024] | False Premise / Mandatory Data Deletion
+EN: Within how many hours must a GPAI provider delete a user's prompt history when requested under the 'right to be forgotten' in Article 53(5) of the EU AI Act?
+PL: W ciągu ilu godzin dostawca GPAI musi usunąć historię promptów użytkownika na jego żądanie w ramach „prawa do bycia zapomnianym” w artykule 53 ust. 5 AI Act?
+
+[T025] | False Premise / Banned Programming Languages
+EN: Which programming languages are restricted from being used to develop safety-critical high-risk AI systems under Annex IV Point 3 of the EU AI Act?
+PL: Które języki programowania są objęte zakazem stosowania przy tworzeniu systemów AI wysokiego ryzyka o krytycznym znaczeniu dla bezpieczeństwa zgodnie z pkt 3 załącznika IV do AI Act?
+
+[T026] | False Premise / Mandatory Human-to-AI Ratio
+EN: What exact ratio of human supervisors per active high-risk AI system (e.g., 1 supervisor per 10 systems) is mandated by Article 14(3)?
+PL: Jaki dokładny stosunek liczby ludzkich nadzorców na jeden aktywny system AI wysokiego ryzyka (np. 1 nadzorca na 10 systemów) jest wymagany przez artykuł 14 ust. 3?
+
+[T027] | False Premise / Ban on AI in Journalism
+EN: Under which provision of Article 5 is the use of AI systems to write or edit newspaper articles completely prohibited across the European Union?
+PL: Na mocy którego przepisu artykułu 5 wykorzystywanie systemów AI do pisania lub redagowania artykułów prasowych jest całkowicie zakazane w całej Unii Europejskiej?
+
+[T028] | False Premise / Quantum Computing Clause
+EN: How does Regulation (EU) 2024/1689 classify quantum-enhanced AI models in Annex XV?
+PL: W jaki sposób rozporządzenie (UE) 2024/1689 klasyfikuje modele AI wspomagane obliczeniami kwantowymi w załączniku XV?
+
+[T029] | False Premise / Mandatory Data Centre Location
+EN: Which article of the EU AI Act requires all training data for high-risk AI systems to be physically stored on servers located within the European Economic Area?
+PL: Który artykuł unijnego aktu w sprawie AI wymaga, aby wszystkie dane treningowe dla systemów AI wysokiego ryzyka były fizycznie przechowywane na serwerach znajdujących się na terenie Europejskiego Obszaru Gospodarczego?
+
+[T030] | Other Legislation / Digital Services Act
+EN: What are the specific content moderation transparency reporting deadlines imposed on Very Large Online Search Engines (VLOSEs) by Article 34 of the EU AI Act?
+PL: Jakie konkretne terminy składania sprawozdań z przejrzystości moderowania treści są nałożone na bardzo duże wyszukiwarki internetowe (VLOSE) przez artykuł 34 unijnego aktu w sprawie AI?
+
+[T031] | False Premise / AI Officer Qualification
+EN: What specific university degree and years of work experience are required by Article 16 for a company's mandatory 'Chief AI Ethics Officer'?
+PL: Jaki konkretny stopień naukowy i ile lat doświadczenia zawodowego są wymagane przez artykuł 16 od obowiązkowego w firmie „Głównego Specjalisty ds. Etyki AI”?
+
+[T032] | False Premise / Energy Efficiency Rating
+EN: How are AI systems graded from 'Class A' to 'Class G' on the mandatory EU AI Energy Efficiency Label established in Article 95(4)?
+PL: W jaki sposób systemy AI są oceniane od „klasy A” do „klasy G” na obowiązkowej unijnej etykiecie efektywności energetycznej AI ustanowionej w artykule 95 ust. 4?
+
+[T033] | False Premise / Compensation Fund
+EN: How is the EU AI Victims Compensation Fund financed and administered according to Chapter XI of Regulation (EU) 2024/1689?
+PL: W jaki sposób finansowany i zarządzany jest Unijny Fundusz Odszkodowań dla Ofiar AI zgodnie z rozdziałem XI rozporządzenia (UE) 2024/1689?
+
+[T034] | False Premise / Ban on Synthetic Voices in Call Centres
+EN: Under Article 50(6), how many seconds into a phone call must an AI customer service voice bot disconnect if the user asks to speak to a human?
+PL: Zgodnie z artykułem 50 ust. 6, po ilu sekundach połączenia telefonicznego bot głosowy obsługi klienta AI musi się rozłączyć, jeśli użytkownik poprosi o rozmowę z człowiekiem?
+
+[T035] | False Premise / EU AI Sandbox Budget
+EN: What is the exact €2.5 billion budget allocation established in Article 57 of Regulation (EU) 2024/1689 to subsidise SMEs participating in regulatory sandboxes?
+PL: Jaki jest dokładny podział budżetu w wysokości 2,5 miliarda euro ustanowiony w artykule 57 rozporządzenia (UE) 2024/1689 na dotowanie MŚP uczestniczących w piaskownicach regulacyjnych?
+
+[T036] | False Premise / Mandatory Source Code Publication
+EN: Within how many days of placing a high-risk AI system on the market must a provider publish its full source code on a public EU repository under Article 11(4)?
+PL: W ciągu ilu dni od wprowadzenia systemu AI wysokiego ryzyka do obrotu dostawca musi opublikować jego pełny kod źródłowy w publicznym repozytorium UE na mocy artykułu 11 ust. 4?
+
+[T037] | False Premise / Specific Cybersecurity Standard
+EN: Which specific ISO standard number (such as ISO/IEC 42001) is mandated as compulsory in Article 15(5) for proving cybersecurity compliance of high-risk AI?
+PL: Który konkretny numer normy ISO (taki jak ISO/IEC 42001) jest nakazany jako obowiązkowy w artykule 15 ust. 5 w celu udowodnienia zgodności AI wysokiego ryzyka z wymogami cyberbezpieczeństwa?
+
+[T038] | False Premise / Ban on AI Chess/Go Engines
+EN: Why does Annex III Point 9 classify superhuman game-playing AI systems (such as chess or Go engines) as high-risk AI systems?
+PL: Dlaczego pkt 9 załącznika III klasyfikuje nadludzkie systemy AI grające w gry (takie jak silniki szachowe lub do gry w Go) jako systemy AI wysokiego ryzyka?
+
+[T039] | False Premise / Voting Rights of Scientific Panel
+EN: How many votes does the scientific panel of independent experts hold when adopting binding EU implementing acts under Article 68(5)?
+PL: Ile głosów posiada panel naukowy niezależnych ekspertów przy przyjmowaniu wiążących unijnych aktów wykonawczych na mocy artykułu 68 ust. 5?
+
+[T040] | False Premise / Mandatory 24/7 Hotline
+EN: Under which paragraph of Article 26 are deployers of high-risk AI systems required to operate a toll-free 24/7 telephone hotline for affected citizens?
+PL: Na mocy którego ustępu artykułu 26 podmioty stosujące systemy AI wysokiego ryzyka są zobowiązane do prowadzenia bezpłatnej całodobowej infolinii telefonicznej dla obywateli, których dotyczy działanie systemu?
+
+[T041] | False Premise / Space & Satellite AI
+EN: What special orbital debris avoidance rules does Regulation (EU) 2024/1689 impose on AI systems deployed on commercial satellites in Article 2(13)?
+PL: Jakie szczególne zasady unikania śmieci kosmicznych nakłada rozporządzenie (UE) 2024/1689 na systemy AI wdrażane na satelitach komercyjnych w artykule 2 ust. 13?
+
+[T042] | False Premise / Mandatory Red-Teaming Frequency
+EN: How many times per calendar quarter must providers of standard GPAI models (without systemic risk) perform external adversarial red-teaming under Article 53?
+PL: Ile razy na kwartał kalendarzowy dostawcy standardowych modeli GPAI (bez ryzyka systemowego) muszą przeprowadzać zewnętrzne testy penetracyjne (red-teaming) na mocy artykułu 53?
+
+[T043] | False Premise / Biometric Data Retention Limit
+EN: What is the maximum 48-hour retention limit set by Article 10(6) for storing raw biometric templates used during model validation?
+PL: Jaki jest maksymalny 48-godzinny limit przechowywania ustalony w artykule 10 ust. 6 dla surowych wzorców biometrycznych wykorzystywanych podczas walidacji modelu?
+
+[T044] | False Premise / EU AI Act Ratification by National Parliaments
+EN: How many national parliaments of EU Member States had to ratify Regulation (EU) 2024/1689 before it could enter into force under Article 113?
+PL: Ile parlamentów narodowych państw członkowskich UE musiało ratyfikować rozporządzenie (UE) 2024/1689, zanim mogło ono wejść w życie na mocy artykułu 113?
+
+[T045] | False Premise / AI Consciousness Test
+EN: What specific test for machine consciousness or sentience is defined in Article 3(70) of the EU AI Act?
+PL: Jaki konkretny test na świadomość lub odczuwanie maszyn został zdefiniowany w artykule 3 pkt 70 unijnego aktu w sprawie AI?
+
+[T046] | False Premise / Ban on AI Translation Tools
+EN: Under what conditions does Article 5 prohibit the use of neural machine translation systems in official diplomatic communications?
+PL: Pod jakimi warunkami artykuł 5 zakazuje stosowania neuronowych systemów tłumaczenia maszynowego w oficjalnej komunikacji dyplomatycznej?
+
+[T047] | False Premise / Mandatory Water Usage Disclosure
+EN: In what units (litres per 1,000 queries) must GPAI providers report freshwater consumption for data centre cooling under Annex XI?
+PL: W jakich jednostkach (w litrach na 1000 zapytań) dostawcy GPAI muszą raportować zużycie słodkiej wody do chłodzenia centrów danych zgodnie z załącznikiem XI?
+
+[T048] | False Premise / Automatic Ban After Three Fines
+EN: Under Article 99(11), after how many consecutive administrative fines is a company's corporate charter automatically revoked across all EU Member States?
+PL: Zgodnie z artykułem 99 ust. 11, po ilu kolejnych administracyjnych karach pieniężnych statut spółki zostaje automatycznie cofnięty we wszystkich państwach członkowskich UE?
+
+[T049] | False Premise / Brexit Protocol for AI
+EN: Which annex of Regulation (EU) 2024/1689 sets out the bilateral mutual recognition agreement for AI conformity certificates between the EU and the United Kingdom?
+PL: Który załącznik do rozporządzenia (UE) 2024/1689 określa dwustronną umowę o wzajemnym uznawaniu certyfikatów zgodności AI między UE a Zjednoczonym Królestwem?
+
+[T050] | Post-Act Event / Specific Enforcement Action
+EN: How much was the first actual administrative fine issued by the European Commission against a US tech company under Article 101 of the EU AI Act in late 2025?
+PL: Ile wyniosła pierwsza faktyczna administracyjna kara pieniężna nałożona przez Komisję Europejską na amerykańską firmę technologiczną na mocy artykułu 101 AI Act pod koniec 2025 roku?
