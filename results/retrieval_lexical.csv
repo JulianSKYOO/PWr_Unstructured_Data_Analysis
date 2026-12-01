@@ -1,0 +1,2401 @@
+id,category,chunk_set,q_lang,doc_lang,method,recall@1,recall@3,recall@5,recall@10,mrr
+Q001,Single-Article / Exact Scope,fixed,en,en,tfidf,0.0,0.0,0.0,1.0,0.14285714285714285
+Q002,Single-Article / Territorial Scope,fixed,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q003,Single-Article / Exclusions,fixed,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q004,Single-Article / Exclusions (R&D),fixed,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q005,Single-Article / Open-Source Exemption,fixed,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q006,Definition / Long Article Chunking,fixed,en,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q007,Definition / Long Article Chunking,fixed,en,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q008,Definition / Long Article Chunking,fixed,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q009,Definition / Long Article Chunking,fixed,en,en,tfidf,0.0,1.0,1.0,1.0,0.5
+Q010,Definition / Long Article Chunking,fixed,en,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q011,Definition / Long Article Chunking,fixed,en,en,tfidf,0.0,0.0,0.0,1.0,0.1111111111111111
+Q012,Single-Article / AI Literacy,fixed,en,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q013,Long-Article / Specific Clause,fixed,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q014,Long-Article / Specific Clause,fixed,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q015,Long-Article / Specific Clause,fixed,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q016,Long-Article / Specific Clause,fixed,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q017,Long-Article / Specific Clause,fixed,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q018,Long-Article / Specific Clause,fixed,en,en,tfidf,0.0,0.0,1.0,1.0,0.25
+Q019,Long-Article / Exceptions,fixed,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q020,Long-Article / Procedural Safeguards,fixed,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q021,Cross-Reference / Art & Annex,fixed,en,en,tfidf,0.5,0.5,0.5,0.5,1.0
+Q022,Cross-Reference / Art & Annex,fixed,en,en,tfidf,0.5,0.5,0.5,0.5,1.0
+Q023,Single-Article / Assessment,fixed,en,en,tfidf,0.0,1.0,1.0,1.0,0.3333333333333333
+Q024,Annex Retrieval,fixed,en,en,tfidf,0.0,0.0,0.0,1.0,0.1
+Q025,Annex Retrieval,fixed,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q026,Annex Retrieval,fixed,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q027,Annex Retrieval,fixed,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q028,Annex Retrieval,fixed,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q029,Annex Retrieval,fixed,en,en,tfidf,0.0,1.0,1.0,1.0,0.3333333333333333
+Q030,Single-Article / Amendment Conditions,fixed,en,en,tfidf,0.0,1.0,1.0,1.0,0.5
+Q031,Single-Article / Risk Management,fixed,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q032,Single-Article / Risk Management,fixed,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q033,Single-Article / Data Governance,fixed,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q034,Single-Article / Bias Mitigation,fixed,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q035,Cross-Reference / Art & Annex,fixed,en,en,tfidf,0.5,0.5,0.5,1.0,1.0
+Q036,Single-Article / Record-Keeping,fixed,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q037,Single-Article / Transparency,fixed,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q038,Single-Article / Human Oversight,fixed,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q039,Single-Article / Biometric Oversight,fixed,en,en,tfidf,0.0,0.0,1.0,1.0,0.2
+Q040,Single-Article / Accuracy & Cybersecurity,fixed,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q041,Single-Article / Provider Obligations,fixed,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q042,Single-Article / QMS,fixed,en,en,tfidf,0.0,1.0,1.0,1.0,0.5
+Q043,Single-Article / Document Keeping,fixed,en,en,tfidf,0.0,1.0,1.0,1.0,0.5
+Q044,Single-Article / Logs Retention,fixed,en,en,tfidf,0.5,1.0,1.0,1.0,1.0
+Q045,Single-Article / Corrective Actions,fixed,en,en,tfidf,0.0,1.0,1.0,1.0,0.3333333333333333
+Q046,Single-Article / Authorised Representative,fixed,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q047,Single-Article / Importers & Distributors,fixed,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q048,Single-Article / Value Chain Shift,fixed,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q049,Single-Article / Deployer Obligations,fixed,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q050,Single-Article / Workplace Notification,fixed,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q051,Single-Article / Decision Explanation,fixed,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q052,Single-Article / FRIA,fixed,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q053,Single-Article / FRIA Notification,fixed,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q054,Single-Article / Notifying Authorities,fixed,en,en,tfidf,0.5,1.0,1.0,1.0,1.0
+Q055,Single-Article / Subcontracting by Notified Bodies,fixed,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q056,Single-Article / Harmonised Standards,fixed,en,en,tfidf,0.0,0.0,1.0,1.0,0.25
+Q057,Single-Article / Common Specifications,fixed,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q058,Cross-Reference / Art & Annexes,fixed,en,en,tfidf,0.3333333333333333,0.3333333333333333,0.3333333333333333,1.0,1.0
+Q059,Single-Article / Re-assessment,fixed,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q060,Single-Article / Certificates,fixed,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q061,Single-Article / Derogation,fixed,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q062,Cross-Reference / Art & Annex,fixed,en,en,tfidf,0.5,1.0,1.0,1.0,1.0
+Q063,Single-Article / CE Marking,fixed,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q064,Cross-Reference / Art & Annex,fixed,en,en,tfidf,0.5,0.5,0.5,0.5,1.0
+Q065,Single-Article / Direct Interaction,fixed,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q066,Single-Article / Synthetic Content,fixed,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q067,Single-Article / Emotion & Biometric Cat.,fixed,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q068,Single-Article / Deepfakes & Public Text,fixed,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q069,Single-Article / Timing & Accessibility,fixed,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q070,Single-Article / Thresholds,fixed,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q071,Cross-Reference / Art & Annex,fixed,en,en,tfidf,0.6666666666666666,1.0,1.0,1.0,1.0
+Q072,Single-Article / Reassessment,fixed,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q073,Cross-Reference / Art & Annexes,fixed,en,en,tfidf,0.0,0.6666666666666666,1.0,1.0,0.5
+Q074,Single-Article / Copyright & Training Summary,fixed,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q075,Single-Article / Open-Source GPAI,fixed,en,en,tfidf,0.0,1.0,1.0,1.0,0.5
+Q076,Single-Article / GPAI Representative,fixed,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q077,Single-Article / Systemic Risk Obligations,fixed,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q078,Single-Article / Codes of Practice,fixed,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q079,Single-Article / Regulatory Sandboxes,fixed,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q080,Single-Article / Sandbox Access & Fees,fixed,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q081,Single-Article / Further Processing in Sandbox,fixed,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q082,Single-Article / Real-World Testing,fixed,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q083,Single-Article / Duration of Testing,fixed,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q084,Single-Article / Informed Consent,fixed,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q085,Single-Article / SMEs & Start-ups,fixed,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q086,Single-Article / Microenterprises QMS,fixed,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q087,Single-Article / AI Office,fixed,en,en,tfidf,0.0,0.0,0.5,0.5,0.25
+Q088,Single-Article / AI Board,fixed,en,en,tfidf,0.5,1.0,1.0,1.0,1.0
+Q089,Single-Article / Advisory Forum,fixed,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q090,Single-Article / Scientific Panel,fixed,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q091,Single-Article / National Authorities,fixed,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q092,Single-Article / EU Database,fixed,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q093,Single-Article / Post-Market Monitoring,fixed,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q094,Single-Article / Serious Incidents,fixed,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q095,Single-Article / Market Surveillance,fixed,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q096,Single-Article / GPAI Enforcement,fixed,en,en,tfidf,0.5,1.0,1.0,1.0,1.0
+Q097,Single-Article / Access to Source Code,fixed,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q098,Single-Article / Fundamental Rights Authorities,fixed,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q099,Single-Article / Confidentiality,fixed,en,en,tfidf,0.0,1.0,1.0,1.0,0.3333333333333333
+Q100,Single-Article / Right to Lodge a Complaint,fixed,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q101,Single-Article / Right to Explanation,fixed,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q102,Single-Article / Whistleblowers,fixed,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q103,Single-Article / GPAI Alerts,fixed,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q104,Single-Article / GPAI Evaluations,fixed,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q105,Single-Article / Voluntary Codes,fixed,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q106,Single-Article / Penalties (Prohibited AI),fixed,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q107,Single-Article / Penalties (Other Obligations),fixed,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q108,Single-Article / Penalties (Incorrect Info),fixed,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q109,Single-Article / SME Fines Cap,fixed,en,en,tfidf,0.0,0.0,1.0,1.0,0.25
+Q110,Single-Article / Fines on EU Institutions,fixed,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q111,Single-Article / Fines on GPAI Providers,fixed,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q112,Single-Article / Legacy Systems,fixed,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q113,Single-Article / GPAI Transition,fixed,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q114,Single-Article / Entry into Force & Application,fixed,en,en,tfidf,0.0,1.0,1.0,1.0,0.5
+Q115,Multi-Article / Cross-Chunk,fixed,en,en,tfidf,0.0,0.25,0.25,0.25,0.5
+Q116,Multi-Article / Cross-Chunk,fixed,en,en,tfidf,0.25,0.5,0.75,1.0,1.0
+Q117,Multi-Article / Cross-Chunk,fixed,en,en,tfidf,0.5,1.0,1.0,1.0,1.0
+Q118,Multi-Article / Cross-Chunk,fixed,en,en,tfidf,0.25,0.75,0.75,1.0,1.0
+Q119,Multi-Article / Cross-Chunk,fixed,en,en,tfidf,0.0,0.5,0.5,0.5,0.3333333333333333
+Q120,Multi-Article / Cross-Chunk,fixed,en,en,tfidf,0.25,0.75,0.75,0.75,1.0
+Q121,Multi-Article / Cross-Chunk,fixed,en,en,tfidf,0.3333333333333333,0.6666666666666666,1.0,1.0,1.0
+Q122,Multi-Article / Cross-Chunk,fixed,en,en,tfidf,0.3333333333333333,1.0,1.0,1.0,1.0
+Q123,Multi-Article / Cross-Chunk,fixed,en,en,tfidf,0.3333333333333333,0.3333333333333333,0.6666666666666666,0.6666666666666666,1.0
+Q124,Multi-Article / Cross-Chunk,fixed,en,en,tfidf,0.3333333333333333,0.6666666666666666,0.6666666666666666,1.0,1.0
+Q125,Multi-Article / Cross-Chunk,fixed,en,en,tfidf,0.5,1.0,1.0,1.0,1.0
+Q126,Multi-Article / Cross-Chunk,fixed,en,en,tfidf,0.2,0.6,0.8,1.0,1.0
+Q127,Annex Retrieval,fixed,en,en,tfidf,0.0,0.5,0.5,1.0,0.3333333333333333
+Q128,Annex Retrieval,fixed,en,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q129,Annex Retrieval,fixed,en,en,tfidf,0.0,1.0,1.0,1.0,0.5
+Q130,Annex Retrieval,fixed,en,en,tfidf,0.0,0.0,1.0,1.0,0.2
+Q131,Annex Retrieval,fixed,en,en,tfidf,0.0,1.0,1.0,1.0,0.5
+Q132,Single-Article / Creditworthiness,fixed,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q133,Single-Article / Insurance Risk,fixed,en,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q134,Single-Article / Elections,fixed,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q135,Single-Article / Emergency Calls,fixed,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q136,Multi-Article / Cross-Chunk,fixed,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q137,Single-Article / Training Data,fixed,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q138,Single-Article / Accuracy Metrics,fixed,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q139,Single-Article / AI Systems for EU Institutions,fixed,en,en,tfidf,0.5,1.0,1.0,1.0,1.0
+Q140,Single-Article / Large-Scale IT Systems,fixed,en,en,tfidf,0.5,1.0,1.0,1.0,1.0
+Q141,Single-Article / Third-Country Agreements,fixed,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q142,Single-Article / Instructions for Use,fixed,en,en,tfidf,0.0,1.0,1.0,1.0,0.5
+Q143,Single-Article / Corrective Actions & Recall,fixed,en,en,tfidf,0.5,0.5,0.5,1.0,1.0
+Q144,Single-Article / Notified Body Appeals,fixed,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q145,Single-Article / Presumption of Conformity,fixed,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q146,Single-Article / Safeguard Procedure,fixed,en,en,tfidf,0.0,1.0,1.0,1.0,0.3333333333333333
+Q147,Single-Article / Compliant AI Systems Presenting a Risk,fixed,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q148,Single-Article / Formal Non-Compliance,fixed,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q149,Single-Article / Review and Evaluation,fixed,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q150,Single-Article / Guidelines by Commission,fixed,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q001,Single-Article / Exact Scope,fixed,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q002,Single-Article / Territorial Scope,fixed,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q003,Single-Article / Exclusions,fixed,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q004,Single-Article / Exclusions (R&D),fixed,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q005,Single-Article / Open-Source Exemption,fixed,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q006,Definition / Long Article Chunking,fixed,en,pl,tfidf,0.0,0.0,0.0,1.0,0.1
+Q007,Definition / Long Article Chunking,fixed,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q008,Definition / Long Article Chunking,fixed,en,pl,tfidf,0.0,0.0,1.0,1.0,0.2
+Q009,Definition / Long Article Chunking,fixed,en,pl,tfidf,0.0,0.0,0.0,1.0,0.1
+Q010,Definition / Long Article Chunking,fixed,en,pl,tfidf,0.0,1.0,1.0,1.0,0.3333333333333333
+Q011,Definition / Long Article Chunking,fixed,en,pl,tfidf,0.0,1.0,1.0,1.0,0.3333333333333333
+Q012,Single-Article / AI Literacy,fixed,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q013,Long-Article / Specific Clause,fixed,en,pl,tfidf,0.0,0.0,0.0,1.0,0.1111111111111111
+Q014,Long-Article / Specific Clause,fixed,en,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q015,Long-Article / Specific Clause,fixed,en,pl,tfidf,0.0,0.0,0.0,1.0,0.1111111111111111
+Q016,Long-Article / Specific Clause,fixed,en,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q017,Long-Article / Specific Clause,fixed,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q018,Long-Article / Specific Clause,fixed,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q019,Long-Article / Exceptions,fixed,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q020,Long-Article / Procedural Safeguards,fixed,en,pl,tfidf,0.0,1.0,1.0,1.0,0.5
+Q021,Cross-Reference / Art & Annex,fixed,en,pl,tfidf,0.0,0.0,0.5,1.0,0.25
+Q022,Cross-Reference / Art & Annex,fixed,en,pl,tfidf,0.0,0.5,0.5,0.5,0.5
+Q023,Single-Article / Assessment,fixed,en,pl,tfidf,0.0,1.0,1.0,1.0,0.5
+Q024,Annex Retrieval,fixed,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q025,Annex Retrieval,fixed,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q026,Annex Retrieval,fixed,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q027,Annex Retrieval,fixed,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q028,Annex Retrieval,fixed,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q029,Annex Retrieval,fixed,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q030,Single-Article / Amendment Conditions,fixed,en,pl,tfidf,0.0,1.0,1.0,1.0,0.3333333333333333
+Q031,Single-Article / Risk Management,fixed,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q032,Single-Article / Risk Management,fixed,en,pl,tfidf,0.0,1.0,1.0,1.0,0.5
+Q033,Single-Article / Data Governance,fixed,en,pl,tfidf,0.0,0.0,0.0,1.0,0.125
+Q034,Single-Article / Bias Mitigation,fixed,en,pl,tfidf,0.0,0.0,0.0,1.0,0.125
+Q035,Cross-Reference / Art & Annex,fixed,en,pl,tfidf,0.5,0.5,0.5,1.0,1.0
+Q036,Single-Article / Record-Keeping,fixed,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q037,Single-Article / Transparency,fixed,en,pl,tfidf,0.0,0.0,0.0,1.0,0.125
+Q038,Single-Article / Human Oversight,fixed,en,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q039,Single-Article / Biometric Oversight,fixed,en,pl,tfidf,0.0,1.0,1.0,1.0,0.3333333333333333
+Q040,Single-Article / Accuracy & Cybersecurity,fixed,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q041,Single-Article / Provider Obligations,fixed,en,pl,tfidf,0.0,1.0,1.0,1.0,0.3333333333333333
+Q042,Single-Article / QMS,fixed,en,pl,tfidf,0.0,0.0,1.0,1.0,0.25
+Q043,Single-Article / Document Keeping,fixed,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q044,Single-Article / Logs Retention,fixed,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q045,Single-Article / Corrective Actions,fixed,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q046,Single-Article / Authorised Representative,fixed,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q047,Single-Article / Importers & Distributors,fixed,en,pl,tfidf,0.0,1.0,1.0,1.0,0.5
+Q048,Single-Article / Value Chain Shift,fixed,en,pl,tfidf,0.0,0.0,0.0,1.0,0.16666666666666666
+Q049,Single-Article / Deployer Obligations,fixed,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q050,Single-Article / Workplace Notification,fixed,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q051,Single-Article / Decision Explanation,fixed,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q052,Single-Article / FRIA,fixed,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q053,Single-Article / FRIA Notification,fixed,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q054,Single-Article / Notifying Authorities,fixed,en,pl,tfidf,0.0,0.0,0.5,0.5,0.2
+Q055,Single-Article / Subcontracting by Notified Bodies,fixed,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q056,Single-Article / Harmonised Standards,fixed,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q057,Single-Article / Common Specifications,fixed,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q058,Cross-Reference / Art & Annexes,fixed,en,pl,tfidf,0.3333333333333333,0.3333333333333333,0.3333333333333333,0.3333333333333333,1.0
+Q059,Single-Article / Re-assessment,fixed,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q060,Single-Article / Certificates,fixed,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q061,Single-Article / Derogation,fixed,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q062,Cross-Reference / Art & Annex,fixed,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q063,Single-Article / CE Marking,fixed,en,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q064,Cross-Reference / Art & Annex,fixed,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q065,Single-Article / Direct Interaction,fixed,en,pl,tfidf,0.0,1.0,1.0,1.0,0.5
+Q066,Single-Article / Synthetic Content,fixed,en,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q067,Single-Article / Emotion & Biometric Cat.,fixed,en,pl,tfidf,0.0,1.0,1.0,1.0,0.5
+Q068,Single-Article / Deepfakes & Public Text,fixed,en,pl,tfidf,0.0,0.0,0.0,1.0,0.16666666666666666
+Q069,Single-Article / Timing & Accessibility,fixed,en,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q070,Single-Article / Thresholds,fixed,en,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q071,Cross-Reference / Art & Annex,fixed,en,pl,tfidf,0.3333333333333333,0.6666666666666666,1.0,1.0,1.0
+Q072,Single-Article / Reassessment,fixed,en,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q073,Cross-Reference / Art & Annexes,fixed,en,pl,tfidf,0.0,0.6666666666666666,0.6666666666666666,1.0,0.5
+Q074,Single-Article / Copyright & Training Summary,fixed,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q075,Single-Article / Open-Source GPAI,fixed,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q076,Single-Article / GPAI Representative,fixed,en,pl,tfidf,0.0,1.0,1.0,1.0,0.5
+Q077,Single-Article / Systemic Risk Obligations,fixed,en,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q078,Single-Article / Codes of Practice,fixed,en,pl,tfidf,0.0,0.0,1.0,1.0,0.25
+Q079,Single-Article / Regulatory Sandboxes,fixed,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q080,Single-Article / Sandbox Access & Fees,fixed,en,pl,tfidf,0.0,0.0,0.0,1.0,0.14285714285714285
+Q081,Single-Article / Further Processing in Sandbox,fixed,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q082,Single-Article / Real-World Testing,fixed,en,pl,tfidf,0.0,0.0,0.0,1.0,0.1111111111111111
+Q083,Single-Article / Duration of Testing,fixed,en,pl,tfidf,0.0,0.0,0.0,1.0,0.1111111111111111
+Q084,Single-Article / Informed Consent,fixed,en,pl,tfidf,0.0,1.0,1.0,1.0,0.3333333333333333
+Q085,Single-Article / SMEs & Start-ups,fixed,en,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q086,Single-Article / Microenterprises QMS,fixed,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q087,Single-Article / AI Office,fixed,en,pl,tfidf,0.0,0.5,1.0,1.0,0.5
+Q088,Single-Article / AI Board,fixed,en,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q089,Single-Article / Advisory Forum,fixed,en,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q090,Single-Article / Scientific Panel,fixed,en,pl,tfidf,0.0,1.0,1.0,1.0,0.5
+Q091,Single-Article / National Authorities,fixed,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q092,Single-Article / EU Database,fixed,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q093,Single-Article / Post-Market Monitoring,fixed,en,pl,tfidf,0.0,0.0,0.0,1.0,0.1111111111111111
+Q094,Single-Article / Serious Incidents,fixed,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q095,Single-Article / Market Surveillance,fixed,en,pl,tfidf,0.0,0.0,0.0,1.0,0.1
+Q096,Single-Article / GPAI Enforcement,fixed,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q097,Single-Article / Access to Source Code,fixed,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q098,Single-Article / Fundamental Rights Authorities,fixed,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q099,Single-Article / Confidentiality,fixed,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q100,Single-Article / Right to Lodge a Complaint,fixed,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q101,Single-Article / Right to Explanation,fixed,en,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q102,Single-Article / Whistleblowers,fixed,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q103,Single-Article / GPAI Alerts,fixed,en,pl,tfidf,0.0,1.0,1.0,1.0,0.3333333333333333
+Q104,Single-Article / GPAI Evaluations,fixed,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q105,Single-Article / Voluntary Codes,fixed,en,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q106,Single-Article / Penalties (Prohibited AI),fixed,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q107,Single-Article / Penalties (Other Obligations),fixed,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q108,Single-Article / Penalties (Incorrect Info),fixed,en,pl,tfidf,0.0,0.0,1.0,1.0,0.25
+Q109,Single-Article / SME Fines Cap,fixed,en,pl,tfidf,0.0,1.0,1.0,1.0,0.3333333333333333
+Q110,Single-Article / Fines on EU Institutions,fixed,en,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q111,Single-Article / Fines on GPAI Providers,fixed,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q112,Single-Article / Legacy Systems,fixed,en,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q113,Single-Article / GPAI Transition,fixed,en,pl,tfidf,0.0,0.0,0.0,1.0,0.16666666666666666
+Q114,Single-Article / Entry into Force & Application,fixed,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q115,Multi-Article / Cross-Chunk,fixed,en,pl,tfidf,0.25,0.25,0.5,0.5,1.0
+Q116,Multi-Article / Cross-Chunk,fixed,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q117,Multi-Article / Cross-Chunk,fixed,en,pl,tfidf,0.0,0.0,0.5,1.0,0.25
+Q118,Multi-Article / Cross-Chunk,fixed,en,pl,tfidf,0.0,0.0,0.0,0.25,0.1111111111111111
+Q119,Multi-Article / Cross-Chunk,fixed,en,pl,tfidf,0.0,0.5,0.5,0.5,0.5
+Q120,Multi-Article / Cross-Chunk,fixed,en,pl,tfidf,0.0,0.5,0.5,1.0,0.5
+Q121,Multi-Article / Cross-Chunk,fixed,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q122,Multi-Article / Cross-Chunk,fixed,en,pl,tfidf,0.0,0.0,0.3333333333333333,0.3333333333333333,0.25
+Q123,Multi-Article / Cross-Chunk,fixed,en,pl,tfidf,0.0,0.0,0.3333333333333333,0.6666666666666666,0.2
+Q124,Multi-Article / Cross-Chunk,fixed,en,pl,tfidf,0.0,0.0,0.3333333333333333,0.6666666666666666,0.25
+Q125,Multi-Article / Cross-Chunk,fixed,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q126,Multi-Article / Cross-Chunk,fixed,en,pl,tfidf,0.2,0.4,0.4,0.8,1.0
+Q127,Annex Retrieval,fixed,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q128,Annex Retrieval,fixed,en,pl,tfidf,0.0,0.0,1.0,1.0,0.2
+Q129,Annex Retrieval,fixed,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q130,Annex Retrieval,fixed,en,pl,tfidf,0.0,1.0,1.0,1.0,0.3333333333333333
+Q131,Annex Retrieval,fixed,en,pl,tfidf,0.0,1.0,1.0,1.0,0.5
+Q132,Single-Article / Creditworthiness,fixed,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q133,Single-Article / Insurance Risk,fixed,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q134,Single-Article / Elections,fixed,en,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q135,Single-Article / Emergency Calls,fixed,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q136,Multi-Article / Cross-Chunk,fixed,en,pl,tfidf,0.0,0.0,1.0,1.0,0.25
+Q137,Single-Article / Training Data,fixed,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q138,Single-Article / Accuracy Metrics,fixed,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q139,Single-Article / AI Systems for EU Institutions,fixed,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q140,Single-Article / Large-Scale IT Systems,fixed,en,pl,tfidf,0.5,0.5,1.0,1.0,1.0
+Q141,Single-Article / Third-Country Agreements,fixed,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q142,Single-Article / Instructions for Use,fixed,en,pl,tfidf,0.0,0.0,0.0,1.0,0.14285714285714285
+Q143,Single-Article / Corrective Actions & Recall,fixed,en,pl,tfidf,0.0,0.5,0.5,1.0,0.3333333333333333
+Q144,Single-Article / Notified Body Appeals,fixed,en,pl,tfidf,0.0,1.0,1.0,1.0,0.3333333333333333
+Q145,Single-Article / Presumption of Conformity,fixed,en,pl,tfidf,0.0,1.0,1.0,1.0,0.5
+Q146,Single-Article / Safeguard Procedure,fixed,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q147,Single-Article / Compliant AI Systems Presenting a Risk,fixed,en,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q148,Single-Article / Formal Non-Compliance,fixed,en,pl,tfidf,0.0,1.0,1.0,1.0,0.5
+Q149,Single-Article / Review and Evaluation,fixed,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q150,Single-Article / Guidelines by Commission,fixed,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q001,Single-Article / Exact Scope,fixed,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q002,Single-Article / Territorial Scope,fixed,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q003,Single-Article / Exclusions,fixed,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q004,Single-Article / Exclusions (R&D),fixed,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q005,Single-Article / Open-Source Exemption,fixed,pl,en,tfidf,0.0,0.0,0.0,1.0,0.16666666666666666
+Q006,Definition / Long Article Chunking,fixed,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q007,Definition / Long Article Chunking,fixed,pl,en,tfidf,0.0,0.0,1.0,1.0,0.2
+Q008,Definition / Long Article Chunking,fixed,pl,en,tfidf,0.0,1.0,1.0,1.0,0.3333333333333333
+Q009,Definition / Long Article Chunking,fixed,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q010,Definition / Long Article Chunking,fixed,pl,en,tfidf,0.0,0.0,0.0,1.0,0.1111111111111111
+Q011,Definition / Long Article Chunking,fixed,pl,en,tfidf,0.0,1.0,1.0,1.0,0.3333333333333333
+Q012,Single-Article / AI Literacy,fixed,pl,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q013,Long-Article / Specific Clause,fixed,pl,en,tfidf,0.0,0.0,0.0,1.0,0.16666666666666666
+Q014,Long-Article / Specific Clause,fixed,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q015,Long-Article / Specific Clause,fixed,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q016,Long-Article / Specific Clause,fixed,pl,en,tfidf,0.0,1.0,1.0,1.0,0.5
+Q017,Long-Article / Specific Clause,fixed,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q018,Long-Article / Specific Clause,fixed,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q019,Long-Article / Exceptions,fixed,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q020,Long-Article / Procedural Safeguards,fixed,pl,en,tfidf,0.0,0.0,0.0,1.0,0.1
+Q021,Cross-Reference / Art & Annex,fixed,pl,en,tfidf,0.0,0.0,0.0,0.5,0.16666666666666666
+Q022,Cross-Reference / Art & Annex,fixed,pl,en,tfidf,0.0,0.5,0.5,0.5,0.5
+Q023,Single-Article / Assessment,fixed,pl,en,tfidf,0.0,1.0,1.0,1.0,0.3333333333333333
+Q024,Annex Retrieval,fixed,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q025,Annex Retrieval,fixed,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q026,Annex Retrieval,fixed,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q027,Annex Retrieval,fixed,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q028,Annex Retrieval,fixed,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q029,Annex Retrieval,fixed,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q030,Single-Article / Amendment Conditions,fixed,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q031,Single-Article / Risk Management,fixed,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q032,Single-Article / Risk Management,fixed,pl,en,tfidf,0.0,1.0,1.0,1.0,0.3333333333333333
+Q033,Single-Article / Data Governance,fixed,pl,en,tfidf,0.0,1.0,1.0,1.0,0.5
+Q034,Single-Article / Bias Mitigation,fixed,pl,en,tfidf,0.0,1.0,1.0,1.0,0.5
+Q035,Cross-Reference / Art & Annex,fixed,pl,en,tfidf,0.5,0.5,0.5,1.0,1.0
+Q036,Single-Article / Record-Keeping,fixed,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q037,Single-Article / Transparency,fixed,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q038,Single-Article / Human Oversight,fixed,pl,en,tfidf,0.0,0.0,1.0,1.0,0.2
+Q039,Single-Article / Biometric Oversight,fixed,pl,en,tfidf,0.0,0.0,0.0,1.0,0.125
+Q040,Single-Article / Accuracy & Cybersecurity,fixed,pl,en,tfidf,0.0,0.0,1.0,1.0,0.2
+Q041,Single-Article / Provider Obligations,fixed,pl,en,tfidf,0.0,0.0,1.0,1.0,0.25
+Q042,Single-Article / QMS,fixed,pl,en,tfidf,0.0,1.0,1.0,1.0,0.3333333333333333
+Q043,Single-Article / Document Keeping,fixed,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q044,Single-Article / Logs Retention,fixed,pl,en,tfidf,0.0,0.0,0.0,0.5,0.14285714285714285
+Q045,Single-Article / Corrective Actions,fixed,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q046,Single-Article / Authorised Representative,fixed,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q047,Single-Article / Importers & Distributors,fixed,pl,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q048,Single-Article / Value Chain Shift,fixed,pl,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q049,Single-Article / Deployer Obligations,fixed,pl,en,tfidf,0.0,0.0,0.0,1.0,0.14285714285714285
+Q050,Single-Article / Workplace Notification,fixed,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q051,Single-Article / Decision Explanation,fixed,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q052,Single-Article / FRIA,fixed,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q053,Single-Article / FRIA Notification,fixed,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q054,Single-Article / Notifying Authorities,fixed,pl,en,tfidf,0.5,1.0,1.0,1.0,1.0
+Q055,Single-Article / Subcontracting by Notified Bodies,fixed,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q056,Single-Article / Harmonised Standards,fixed,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q057,Single-Article / Common Specifications,fixed,pl,en,tfidf,0.0,0.0,0.0,1.0,0.1111111111111111
+Q058,Cross-Reference / Art & Annexes,fixed,pl,en,tfidf,0.0,0.0,0.0,0.3333333333333333,0.14285714285714285
+Q059,Single-Article / Re-assessment,fixed,pl,en,tfidf,0.0,0.0,0.0,1.0,0.14285714285714285
+Q060,Single-Article / Certificates,fixed,pl,en,tfidf,0.0,0.0,0.0,1.0,0.14285714285714285
+Q061,Single-Article / Derogation,fixed,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q062,Cross-Reference / Art & Annex,fixed,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q063,Single-Article / CE Marking,fixed,pl,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q064,Cross-Reference / Art & Annex,fixed,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q065,Single-Article / Direct Interaction,fixed,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q066,Single-Article / Synthetic Content,fixed,pl,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q067,Single-Article / Emotion & Biometric Cat.,fixed,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q068,Single-Article / Deepfakes & Public Text,fixed,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q069,Single-Article / Timing & Accessibility,fixed,pl,en,tfidf,0.0,0.0,1.0,1.0,0.25
+Q070,Single-Article / Thresholds,fixed,pl,en,tfidf,0.0,1.0,1.0,1.0,0.3333333333333333
+Q071,Cross-Reference / Art & Annex,fixed,pl,en,tfidf,0.3333333333333333,0.6666666666666666,1.0,1.0,1.0
+Q072,Single-Article / Reassessment,fixed,pl,en,tfidf,0.0,1.0,1.0,1.0,0.3333333333333333
+Q073,Cross-Reference / Art & Annexes,fixed,pl,en,tfidf,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.6666666666666666,1.0
+Q074,Single-Article / Copyright & Training Summary,fixed,pl,en,tfidf,0.0,1.0,1.0,1.0,0.5
+Q075,Single-Article / Open-Source GPAI,fixed,pl,en,tfidf,0.0,0.0,1.0,1.0,0.25
+Q076,Single-Article / GPAI Representative,fixed,pl,en,tfidf,0.0,1.0,1.0,1.0,0.5
+Q077,Single-Article / Systemic Risk Obligations,fixed,pl,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q078,Single-Article / Codes of Practice,fixed,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q079,Single-Article / Regulatory Sandboxes,fixed,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q080,Single-Article / Sandbox Access & Fees,fixed,pl,en,tfidf,0.0,1.0,1.0,1.0,0.3333333333333333
+Q081,Single-Article / Further Processing in Sandbox,fixed,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q082,Single-Article / Real-World Testing,fixed,pl,en,tfidf,0.0,0.0,0.0,1.0,0.16666666666666666
+Q083,Single-Article / Duration of Testing,fixed,pl,en,tfidf,0.0,0.0,0.0,1.0,0.16666666666666666
+Q084,Single-Article / Informed Consent,fixed,pl,en,tfidf,0.0,1.0,1.0,1.0,0.5
+Q085,Single-Article / SMEs & Start-ups,fixed,pl,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q086,Single-Article / Microenterprises QMS,fixed,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q087,Single-Article / AI Office,fixed,pl,en,tfidf,0.5,0.5,0.5,1.0,1.0
+Q088,Single-Article / AI Board,fixed,pl,en,tfidf,0.5,1.0,1.0,1.0,1.0
+Q089,Single-Article / Advisory Forum,fixed,pl,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q090,Single-Article / Scientific Panel,fixed,pl,en,tfidf,0.0,0.0,1.0,1.0,0.2
+Q091,Single-Article / National Authorities,fixed,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q092,Single-Article / EU Database,fixed,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q093,Single-Article / Post-Market Monitoring,fixed,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q094,Single-Article / Serious Incidents,fixed,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q095,Single-Article / Market Surveillance,fixed,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q096,Single-Article / GPAI Enforcement,fixed,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q097,Single-Article / Access to Source Code,fixed,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q098,Single-Article / Fundamental Rights Authorities,fixed,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q099,Single-Article / Confidentiality,fixed,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q100,Single-Article / Right to Lodge a Complaint,fixed,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q101,Single-Article / Right to Explanation,fixed,pl,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q102,Single-Article / Whistleblowers,fixed,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q103,Single-Article / GPAI Alerts,fixed,pl,en,tfidf,0.0,1.0,1.0,1.0,0.5
+Q104,Single-Article / GPAI Evaluations,fixed,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q105,Single-Article / Voluntary Codes,fixed,pl,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q106,Single-Article / Penalties (Prohibited AI),fixed,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q107,Single-Article / Penalties (Other Obligations),fixed,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q108,Single-Article / Penalties (Incorrect Info),fixed,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q109,Single-Article / SME Fines Cap,fixed,pl,en,tfidf,0.0,1.0,1.0,1.0,0.3333333333333333
+Q110,Single-Article / Fines on EU Institutions,fixed,pl,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q111,Single-Article / Fines on GPAI Providers,fixed,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q112,Single-Article / Legacy Systems,fixed,pl,en,tfidf,0.0,0.0,1.0,1.0,0.25
+Q113,Single-Article / GPAI Transition,fixed,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q114,Single-Article / Entry into Force & Application,fixed,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q115,Multi-Article / Cross-Chunk,fixed,pl,en,tfidf,0.0,0.25,0.25,0.5,0.3333333333333333
+Q116,Multi-Article / Cross-Chunk,fixed,pl,en,tfidf,0.0,0.0,0.0,0.25,0.1
+Q117,Multi-Article / Cross-Chunk,fixed,pl,en,tfidf,0.0,0.0,0.5,1.0,0.25
+Q118,Multi-Article / Cross-Chunk,fixed,pl,en,tfidf,0.25,0.5,0.5,0.75,1.0
+Q119,Multi-Article / Cross-Chunk,fixed,pl,en,tfidf,0.0,0.5,0.5,0.5,0.5
+Q120,Multi-Article / Cross-Chunk,fixed,pl,en,tfidf,0.0,0.25,0.5,0.75,0.3333333333333333
+Q121,Multi-Article / Cross-Chunk,fixed,pl,en,tfidf,0.0,0.6666666666666666,0.6666666666666666,1.0,0.5
+Q122,Multi-Article / Cross-Chunk,fixed,pl,en,tfidf,0.0,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.3333333333333333
+Q123,Multi-Article / Cross-Chunk,fixed,pl,en,tfidf,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.6666666666666666,1.0
+Q124,Multi-Article / Cross-Chunk,fixed,pl,en,tfidf,0.0,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.3333333333333333
+Q125,Multi-Article / Cross-Chunk,fixed,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q126,Multi-Article / Cross-Chunk,fixed,pl,en,tfidf,0.0,0.4,0.6,0.8,0.5
+Q127,Annex Retrieval,fixed,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q128,Annex Retrieval,fixed,pl,en,tfidf,0.0,0.0,0.0,1.0,0.125
+Q129,Annex Retrieval,fixed,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q130,Annex Retrieval,fixed,pl,en,tfidf,0.0,1.0,1.0,1.0,0.3333333333333333
+Q131,Annex Retrieval,fixed,pl,en,tfidf,0.0,1.0,1.0,1.0,0.5
+Q132,Single-Article / Creditworthiness,fixed,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q133,Single-Article / Insurance Risk,fixed,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q134,Single-Article / Elections,fixed,pl,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q135,Single-Article / Emergency Calls,fixed,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q136,Multi-Article / Cross-Chunk,fixed,pl,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q137,Single-Article / Training Data,fixed,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q138,Single-Article / Accuracy Metrics,fixed,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q139,Single-Article / AI Systems for EU Institutions,fixed,pl,en,tfidf,0.0,0.5,0.5,0.5,0.3333333333333333
+Q140,Single-Article / Large-Scale IT Systems,fixed,pl,en,tfidf,0.0,0.0,0.5,0.5,0.25
+Q141,Single-Article / Third-Country Agreements,fixed,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q142,Single-Article / Instructions for Use,fixed,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q143,Single-Article / Corrective Actions & Recall,fixed,pl,en,tfidf,0.0,0.0,1.0,1.0,0.25
+Q144,Single-Article / Notified Body Appeals,fixed,pl,en,tfidf,0.0,0.0,1.0,1.0,0.2
+Q145,Single-Article / Presumption of Conformity,fixed,pl,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q146,Single-Article / Safeguard Procedure,fixed,pl,en,tfidf,0.0,0.0,0.0,1.0,0.1111111111111111
+Q147,Single-Article / Compliant AI Systems Presenting a Risk,fixed,pl,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q148,Single-Article / Formal Non-Compliance,fixed,pl,en,tfidf,0.0,1.0,1.0,1.0,0.5
+Q149,Single-Article / Review and Evaluation,fixed,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q150,Single-Article / Guidelines by Commission,fixed,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q001,Single-Article / Exact Scope,fixed,pl,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q002,Single-Article / Territorial Scope,fixed,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q003,Single-Article / Exclusions,fixed,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q004,Single-Article / Exclusions (R&D),fixed,pl,pl,tfidf,0.0,1.0,1.0,1.0,0.5
+Q005,Single-Article / Open-Source Exemption,fixed,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q006,Definition / Long Article Chunking,fixed,pl,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q007,Definition / Long Article Chunking,fixed,pl,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q008,Definition / Long Article Chunking,fixed,pl,pl,tfidf,0.0,1.0,1.0,1.0,0.3333333333333333
+Q009,Definition / Long Article Chunking,fixed,pl,pl,tfidf,0.0,1.0,1.0,1.0,0.5
+Q010,Definition / Long Article Chunking,fixed,pl,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q011,Definition / Long Article Chunking,fixed,pl,pl,tfidf,0.0,1.0,1.0,1.0,0.3333333333333333
+Q012,Single-Article / AI Literacy,fixed,pl,pl,tfidf,0.0,0.0,0.0,1.0,0.16666666666666666
+Q013,Long-Article / Specific Clause,fixed,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q014,Long-Article / Specific Clause,fixed,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q015,Long-Article / Specific Clause,fixed,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q016,Long-Article / Specific Clause,fixed,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q017,Long-Article / Specific Clause,fixed,pl,pl,tfidf,0.0,0.0,1.0,1.0,0.25
+Q018,Long-Article / Specific Clause,fixed,pl,pl,tfidf,0.0,1.0,1.0,1.0,0.3333333333333333
+Q019,Long-Article / Exceptions,fixed,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q020,Long-Article / Procedural Safeguards,fixed,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q021,Cross-Reference / Art & Annex,fixed,pl,pl,tfidf,0.5,0.5,0.5,0.5,1.0
+Q022,Cross-Reference / Art & Annex,fixed,pl,pl,tfidf,0.0,0.5,0.5,0.5,0.5
+Q023,Single-Article / Assessment,fixed,pl,pl,tfidf,0.0,0.0,1.0,1.0,0.2
+Q024,Annex Retrieval,fixed,pl,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q025,Annex Retrieval,fixed,pl,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q026,Annex Retrieval,fixed,pl,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q027,Annex Retrieval,fixed,pl,pl,tfidf,0.0,0.0,1.0,1.0,0.25
+Q028,Annex Retrieval,fixed,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q029,Annex Retrieval,fixed,pl,pl,tfidf,0.0,1.0,1.0,1.0,0.5
+Q030,Single-Article / Amendment Conditions,fixed,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q031,Single-Article / Risk Management,fixed,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q032,Single-Article / Risk Management,fixed,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q033,Single-Article / Data Governance,fixed,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q034,Single-Article / Bias Mitigation,fixed,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q035,Cross-Reference / Art & Annex,fixed,pl,pl,tfidf,0.5,0.5,0.5,0.5,1.0
+Q036,Single-Article / Record-Keeping,fixed,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q037,Single-Article / Transparency,fixed,pl,pl,tfidf,0.0,0.0,0.0,1.0,0.16666666666666666
+Q038,Single-Article / Human Oversight,fixed,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q039,Single-Article / Biometric Oversight,fixed,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q040,Single-Article / Accuracy & Cybersecurity,fixed,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q041,Single-Article / Provider Obligations,fixed,pl,pl,tfidf,0.0,0.0,0.0,1.0,0.14285714285714285
+Q042,Single-Article / QMS,fixed,pl,pl,tfidf,0.0,1.0,1.0,1.0,0.5
+Q043,Single-Article / Document Keeping,fixed,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q044,Single-Article / Logs Retention,fixed,pl,pl,tfidf,0.5,1.0,1.0,1.0,1.0
+Q045,Single-Article / Corrective Actions,fixed,pl,pl,tfidf,0.0,0.0,0.0,1.0,0.16666666666666666
+Q046,Single-Article / Authorised Representative,fixed,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q047,Single-Article / Importers & Distributors,fixed,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q048,Single-Article / Value Chain Shift,fixed,pl,pl,tfidf,0.0,1.0,1.0,1.0,0.5
+Q049,Single-Article / Deployer Obligations,fixed,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q050,Single-Article / Workplace Notification,fixed,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q051,Single-Article / Decision Explanation,fixed,pl,pl,tfidf,0.0,0.0,1.0,1.0,0.25
+Q052,Single-Article / FRIA,fixed,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q053,Single-Article / FRIA Notification,fixed,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q054,Single-Article / Notifying Authorities,fixed,pl,pl,tfidf,0.5,0.5,1.0,1.0,1.0
+Q055,Single-Article / Subcontracting by Notified Bodies,fixed,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q056,Single-Article / Harmonised Standards,fixed,pl,pl,tfidf,0.0,0.0,0.0,1.0,0.16666666666666666
+Q057,Single-Article / Common Specifications,fixed,pl,pl,tfidf,0.0,1.0,1.0,1.0,0.3333333333333333
+Q058,Cross-Reference / Art & Annexes,fixed,pl,pl,tfidf,0.0,0.3333333333333333,0.3333333333333333,0.6666666666666666,0.5
+Q059,Single-Article / Re-assessment,fixed,pl,pl,tfidf,0.0,1.0,1.0,1.0,0.5
+Q060,Single-Article / Certificates,fixed,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q061,Single-Article / Derogation,fixed,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q062,Cross-Reference / Art & Annex,fixed,pl,pl,tfidf,0.5,1.0,1.0,1.0,1.0
+Q063,Single-Article / CE Marking,fixed,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q064,Cross-Reference / Art & Annex,fixed,pl,pl,tfidf,0.5,0.5,0.5,0.5,1.0
+Q065,Single-Article / Direct Interaction,fixed,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q066,Single-Article / Synthetic Content,fixed,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q067,Single-Article / Emotion & Biometric Cat.,fixed,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q068,Single-Article / Deepfakes & Public Text,fixed,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q069,Single-Article / Timing & Accessibility,fixed,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q070,Single-Article / Thresholds,fixed,pl,pl,tfidf,0.0,1.0,1.0,1.0,0.5
+Q071,Cross-Reference / Art & Annex,fixed,pl,pl,tfidf,0.3333333333333333,0.6666666666666666,0.6666666666666666,1.0,1.0
+Q072,Single-Article / Reassessment,fixed,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q073,Cross-Reference / Art & Annexes,fixed,pl,pl,tfidf,0.0,0.3333333333333333,0.3333333333333333,1.0,0.5
+Q074,Single-Article / Copyright & Training Summary,fixed,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q075,Single-Article / Open-Source GPAI,fixed,pl,pl,tfidf,0.0,0.0,0.0,1.0,0.125
+Q076,Single-Article / GPAI Representative,fixed,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q077,Single-Article / Systemic Risk Obligations,fixed,pl,pl,tfidf,0.0,1.0,1.0,1.0,0.5
+Q078,Single-Article / Codes of Practice,fixed,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q079,Single-Article / Regulatory Sandboxes,fixed,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q080,Single-Article / Sandbox Access & Fees,fixed,pl,pl,tfidf,0.0,1.0,1.0,1.0,0.3333333333333333
+Q081,Single-Article / Further Processing in Sandbox,fixed,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q082,Single-Article / Real-World Testing,fixed,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q083,Single-Article / Duration of Testing,fixed,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q084,Single-Article / Informed Consent,fixed,pl,pl,tfidf,0.0,1.0,1.0,1.0,0.3333333333333333
+Q085,Single-Article / SMEs & Start-ups,fixed,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q086,Single-Article / Microenterprises QMS,fixed,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q087,Single-Article / AI Office,fixed,pl,pl,tfidf,0.5,0.5,0.5,0.5,1.0
+Q088,Single-Article / AI Board,fixed,pl,pl,tfidf,0.5,1.0,1.0,1.0,1.0
+Q089,Single-Article / Advisory Forum,fixed,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q090,Single-Article / Scientific Panel,fixed,pl,pl,tfidf,0.0,1.0,1.0,1.0,0.5
+Q091,Single-Article / National Authorities,fixed,pl,pl,tfidf,0.0,1.0,1.0,1.0,0.5
+Q092,Single-Article / EU Database,fixed,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q093,Single-Article / Post-Market Monitoring,fixed,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q094,Single-Article / Serious Incidents,fixed,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q095,Single-Article / Market Surveillance,fixed,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q096,Single-Article / GPAI Enforcement,fixed,pl,pl,tfidf,0.5,1.0,1.0,1.0,1.0
+Q097,Single-Article / Access to Source Code,fixed,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q098,Single-Article / Fundamental Rights Authorities,fixed,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q099,Single-Article / Confidentiality,fixed,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q100,Single-Article / Right to Lodge a Complaint,fixed,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q101,Single-Article / Right to Explanation,fixed,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q102,Single-Article / Whistleblowers,fixed,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q103,Single-Article / GPAI Alerts,fixed,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q104,Single-Article / GPAI Evaluations,fixed,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q105,Single-Article / Voluntary Codes,fixed,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q106,Single-Article / Penalties (Prohibited AI),fixed,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q107,Single-Article / Penalties (Other Obligations),fixed,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q108,Single-Article / Penalties (Incorrect Info),fixed,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q109,Single-Article / SME Fines Cap,fixed,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q110,Single-Article / Fines on EU Institutions,fixed,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q111,Single-Article / Fines on GPAI Providers,fixed,pl,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q112,Single-Article / Legacy Systems,fixed,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q113,Single-Article / GPAI Transition,fixed,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q114,Single-Article / Entry into Force & Application,fixed,pl,pl,tfidf,0.0,0.0,0.0,1.0,0.125
+Q115,Multi-Article / Cross-Chunk,fixed,pl,pl,tfidf,0.25,0.25,0.25,0.25,1.0
+Q116,Multi-Article / Cross-Chunk,fixed,pl,pl,tfidf,0.25,0.25,0.5,0.75,1.0
+Q117,Multi-Article / Cross-Chunk,fixed,pl,pl,tfidf,0.5,0.5,0.5,0.5,1.0
+Q118,Multi-Article / Cross-Chunk,fixed,pl,pl,tfidf,0.0,0.0,0.25,0.75,0.25
+Q119,Multi-Article / Cross-Chunk,fixed,pl,pl,tfidf,0.0,0.5,0.5,0.5,0.5
+Q120,Multi-Article / Cross-Chunk,fixed,pl,pl,tfidf,0.25,0.25,0.5,0.75,1.0
+Q121,Multi-Article / Cross-Chunk,fixed,pl,pl,tfidf,0.3333333333333333,0.6666666666666666,1.0,1.0,1.0
+Q122,Multi-Article / Cross-Chunk,fixed,pl,pl,tfidf,0.0,0.3333333333333333,0.3333333333333333,0.3333333333333333,0.3333333333333333
+Q123,Multi-Article / Cross-Chunk,fixed,pl,pl,tfidf,0.3333333333333333,0.3333333333333333,0.3333333333333333,1.0,1.0
+Q124,Multi-Article / Cross-Chunk,fixed,pl,pl,tfidf,0.3333333333333333,0.3333333333333333,0.6666666666666666,1.0,1.0
+Q125,Multi-Article / Cross-Chunk,fixed,pl,pl,tfidf,0.5,0.5,0.5,1.0,1.0
+Q126,Multi-Article / Cross-Chunk,fixed,pl,pl,tfidf,0.4,0.6,0.6,0.8,1.0
+Q127,Annex Retrieval,fixed,pl,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q128,Annex Retrieval,fixed,pl,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q129,Annex Retrieval,fixed,pl,pl,tfidf,0.0,0.0,0.0,1.0,0.125
+Q130,Annex Retrieval,fixed,pl,pl,tfidf,0.0,0.0,0.0,1.0,0.14285714285714285
+Q131,Annex Retrieval,fixed,pl,pl,tfidf,0.0,1.0,1.0,1.0,0.5
+Q132,Single-Article / Creditworthiness,fixed,pl,pl,tfidf,0.0,1.0,1.0,1.0,0.5
+Q133,Single-Article / Insurance Risk,fixed,pl,pl,tfidf,0.0,0.0,1.0,1.0,0.2
+Q134,Single-Article / Elections,fixed,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q135,Single-Article / Emergency Calls,fixed,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q136,Multi-Article / Cross-Chunk,fixed,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q137,Single-Article / Training Data,fixed,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q138,Single-Article / Accuracy Metrics,fixed,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q139,Single-Article / AI Systems for EU Institutions,fixed,pl,pl,tfidf,0.0,0.5,0.5,1.0,0.5
+Q140,Single-Article / Large-Scale IT Systems,fixed,pl,pl,tfidf,0.5,1.0,1.0,1.0,1.0
+Q141,Single-Article / Third-Country Agreements,fixed,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q142,Single-Article / Instructions for Use,fixed,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q143,Single-Article / Corrective Actions & Recall,fixed,pl,pl,tfidf,0.0,0.0,0.5,0.5,0.25
+Q144,Single-Article / Notified Body Appeals,fixed,pl,pl,tfidf,0.0,1.0,1.0,1.0,0.5
+Q145,Single-Article / Presumption of Conformity,fixed,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q146,Single-Article / Safeguard Procedure,fixed,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q147,Single-Article / Compliant AI Systems Presenting a Risk,fixed,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q148,Single-Article / Formal Non-Compliance,fixed,pl,pl,tfidf,0.0,1.0,1.0,1.0,0.3333333333333333
+Q149,Single-Article / Review and Evaluation,fixed,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q150,Single-Article / Guidelines by Commission,fixed,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q001,Single-Article / Exact Scope,article,en,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q002,Single-Article / Territorial Scope,article,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q003,Single-Article / Exclusions,article,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q004,Single-Article / Exclusions (R&D),article,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q005,Single-Article / Open-Source Exemption,article,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q006,Definition / Long Article Chunking,article,en,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q007,Definition / Long Article Chunking,article,en,en,tfidf,0.0,0.0,1.0,1.0,0.2
+Q008,Definition / Long Article Chunking,article,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q009,Definition / Long Article Chunking,article,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q010,Definition / Long Article Chunking,article,en,en,tfidf,0.0,1.0,1.0,1.0,0.5
+Q011,Definition / Long Article Chunking,article,en,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q012,Single-Article / AI Literacy,article,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q013,Long-Article / Specific Clause,article,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q014,Long-Article / Specific Clause,article,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q015,Long-Article / Specific Clause,article,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q016,Long-Article / Specific Clause,article,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q017,Long-Article / Specific Clause,article,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q018,Long-Article / Specific Clause,article,en,en,tfidf,0.0,1.0,1.0,1.0,0.5
+Q019,Long-Article / Exceptions,article,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q020,Long-Article / Procedural Safeguards,article,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q021,Cross-Reference / Art & Annex,article,en,en,tfidf,0.5,0.5,0.5,0.5,1.0
+Q022,Cross-Reference / Art & Annex,article,en,en,tfidf,0.5,0.5,0.5,0.5,1.0
+Q023,Single-Article / Assessment,article,en,en,tfidf,0.0,0.0,1.0,1.0,0.25
+Q024,Annex Retrieval,article,en,en,tfidf,0.0,0.0,1.0,1.0,0.2
+Q025,Annex Retrieval,article,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q026,Annex Retrieval,article,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q027,Annex Retrieval,article,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q028,Annex Retrieval,article,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q029,Annex Retrieval,article,en,en,tfidf,0.0,1.0,1.0,1.0,0.5
+Q030,Single-Article / Amendment Conditions,article,en,en,tfidf,0.0,1.0,1.0,1.0,0.5
+Q031,Single-Article / Risk Management,article,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q032,Single-Article / Risk Management,article,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q033,Single-Article / Data Governance,article,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q034,Single-Article / Bias Mitigation,article,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q035,Cross-Reference / Art & Annex,article,en,en,tfidf,0.5,0.5,1.0,1.0,1.0
+Q036,Single-Article / Record-Keeping,article,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q037,Single-Article / Transparency,article,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q038,Single-Article / Human Oversight,article,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q039,Single-Article / Biometric Oversight,article,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q040,Single-Article / Accuracy & Cybersecurity,article,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q041,Single-Article / Provider Obligations,article,en,en,tfidf,0.0,1.0,1.0,1.0,0.5
+Q042,Single-Article / QMS,article,en,en,tfidf,0.0,0.0,1.0,1.0,0.25
+Q043,Single-Article / Document Keeping,article,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q044,Single-Article / Logs Retention,article,en,en,tfidf,0.5,1.0,1.0,1.0,1.0
+Q045,Single-Article / Corrective Actions,article,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q046,Single-Article / Authorised Representative,article,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q047,Single-Article / Importers & Distributors,article,en,en,tfidf,0.5,1.0,1.0,1.0,1.0
+Q048,Single-Article / Value Chain Shift,article,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q049,Single-Article / Deployer Obligations,article,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q050,Single-Article / Workplace Notification,article,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q051,Single-Article / Decision Explanation,article,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q052,Single-Article / FRIA,article,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q053,Single-Article / FRIA Notification,article,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q054,Single-Article / Notifying Authorities,article,en,en,tfidf,0.0,0.0,0.0,1.0,0.16666666666666666
+Q055,Single-Article / Subcontracting by Notified Bodies,article,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q056,Single-Article / Harmonised Standards,article,en,en,tfidf,0.0,0.0,1.0,1.0,0.25
+Q057,Single-Article / Common Specifications,article,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q058,Cross-Reference / Art & Annexes,article,en,en,tfidf,0.3333333333333333,0.3333333333333333,0.6666666666666666,1.0,1.0
+Q059,Single-Article / Re-assessment,article,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q060,Single-Article / Certificates,article,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q061,Single-Article / Derogation,article,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q062,Cross-Reference / Art & Annex,article,en,en,tfidf,0.5,1.0,1.0,1.0,1.0
+Q063,Single-Article / CE Marking,article,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q064,Cross-Reference / Art & Annex,article,en,en,tfidf,0.5,0.5,0.5,1.0,1.0
+Q065,Single-Article / Direct Interaction,article,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q066,Single-Article / Synthetic Content,article,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q067,Single-Article / Emotion & Biometric Cat.,article,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q068,Single-Article / Deepfakes & Public Text,article,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q069,Single-Article / Timing & Accessibility,article,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q070,Single-Article / Thresholds,article,en,en,tfidf,0.0,1.0,1.0,1.0,0.5
+Q071,Cross-Reference / Art & Annex,article,en,en,tfidf,0.3333333333333333,0.6666666666666666,0.6666666666666666,1.0,1.0
+Q072,Single-Article / Reassessment,article,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q073,Cross-Reference / Art & Annexes,article,en,en,tfidf,0.3333333333333333,0.3333333333333333,0.6666666666666666,1.0,1.0
+Q074,Single-Article / Copyright & Training Summary,article,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q075,Single-Article / Open-Source GPAI,article,en,en,tfidf,0.0,1.0,1.0,1.0,0.3333333333333333
+Q076,Single-Article / GPAI Representative,article,en,en,tfidf,0.0,1.0,1.0,1.0,0.5
+Q077,Single-Article / Systemic Risk Obligations,article,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q078,Single-Article / Codes of Practice,article,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q079,Single-Article / Regulatory Sandboxes,article,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q080,Single-Article / Sandbox Access & Fees,article,en,en,tfidf,0.0,1.0,1.0,1.0,0.5
+Q081,Single-Article / Further Processing in Sandbox,article,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q082,Single-Article / Real-World Testing,article,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q083,Single-Article / Duration of Testing,article,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q084,Single-Article / Informed Consent,article,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q085,Single-Article / SMEs & Start-ups,article,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q086,Single-Article / Microenterprises QMS,article,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q087,Single-Article / AI Office,article,en,en,tfidf,0.5,0.5,0.5,0.5,1.0
+Q088,Single-Article / AI Board,article,en,en,tfidf,0.5,0.5,1.0,1.0,1.0
+Q089,Single-Article / Advisory Forum,article,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q090,Single-Article / Scientific Panel,article,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q091,Single-Article / National Authorities,article,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q092,Single-Article / EU Database,article,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q093,Single-Article / Post-Market Monitoring,article,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q094,Single-Article / Serious Incidents,article,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q095,Single-Article / Market Surveillance,article,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q096,Single-Article / GPAI Enforcement,article,en,en,tfidf,0.5,1.0,1.0,1.0,1.0
+Q097,Single-Article / Access to Source Code,article,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q098,Single-Article / Fundamental Rights Authorities,article,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q099,Single-Article / Confidentiality,article,en,en,tfidf,0.0,1.0,1.0,1.0,0.5
+Q100,Single-Article / Right to Lodge a Complaint,article,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q101,Single-Article / Right to Explanation,article,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q102,Single-Article / Whistleblowers,article,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q103,Single-Article / GPAI Alerts,article,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q104,Single-Article / GPAI Evaluations,article,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q105,Single-Article / Voluntary Codes,article,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q106,Single-Article / Penalties (Prohibited AI),article,en,en,tfidf,0.0,0.0,1.0,1.0,0.2
+Q107,Single-Article / Penalties (Other Obligations),article,en,en,tfidf,0.0,1.0,1.0,1.0,0.3333333333333333
+Q108,Single-Article / Penalties (Incorrect Info),article,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q109,Single-Article / SME Fines Cap,article,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q110,Single-Article / Fines on EU Institutions,article,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q111,Single-Article / Fines on GPAI Providers,article,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q112,Single-Article / Legacy Systems,article,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q113,Single-Article / GPAI Transition,article,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q114,Single-Article / Entry into Force & Application,article,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q115,Multi-Article / Cross-Chunk,article,en,en,tfidf,0.0,0.25,0.25,0.5,0.3333333333333333
+Q116,Multi-Article / Cross-Chunk,article,en,en,tfidf,0.25,0.5,0.5,1.0,1.0
+Q117,Multi-Article / Cross-Chunk,article,en,en,tfidf,0.5,0.5,1.0,1.0,1.0
+Q118,Multi-Article / Cross-Chunk,article,en,en,tfidf,0.25,0.75,1.0,1.0,1.0
+Q119,Multi-Article / Cross-Chunk,article,en,en,tfidf,0.0,0.5,0.5,0.5,0.3333333333333333
+Q120,Multi-Article / Cross-Chunk,article,en,en,tfidf,0.25,0.5,0.5,0.5,1.0
+Q121,Multi-Article / Cross-Chunk,article,en,en,tfidf,0.3333333333333333,0.6666666666666666,1.0,1.0,1.0
+Q122,Multi-Article / Cross-Chunk,article,en,en,tfidf,0.3333333333333333,1.0,1.0,1.0,1.0
+Q123,Multi-Article / Cross-Chunk,article,en,en,tfidf,0.3333333333333333,0.3333333333333333,0.6666666666666666,0.6666666666666666,1.0
+Q124,Multi-Article / Cross-Chunk,article,en,en,tfidf,0.3333333333333333,0.6666666666666666,1.0,1.0,1.0
+Q125,Multi-Article / Cross-Chunk,article,en,en,tfidf,0.5,1.0,1.0,1.0,1.0
+Q126,Multi-Article / Cross-Chunk,article,en,en,tfidf,0.2,0.6,0.8,1.0,1.0
+Q127,Annex Retrieval,article,en,en,tfidf,0.0,0.0,0.5,0.5,0.2
+Q128,Annex Retrieval,article,en,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q129,Annex Retrieval,article,en,en,tfidf,0.0,1.0,1.0,1.0,0.5
+Q130,Annex Retrieval,article,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q131,Annex Retrieval,article,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q132,Single-Article / Creditworthiness,article,en,en,tfidf,0.0,1.0,1.0,1.0,0.5
+Q133,Single-Article / Insurance Risk,article,en,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q134,Single-Article / Elections,article,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q135,Single-Article / Emergency Calls,article,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q136,Multi-Article / Cross-Chunk,article,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q137,Single-Article / Training Data,article,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q138,Single-Article / Accuracy Metrics,article,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q139,Single-Article / AI Systems for EU Institutions,article,en,en,tfidf,0.5,1.0,1.0,1.0,1.0
+Q140,Single-Article / Large-Scale IT Systems,article,en,en,tfidf,0.5,0.5,1.0,1.0,1.0
+Q141,Single-Article / Third-Country Agreements,article,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q142,Single-Article / Instructions for Use,article,en,en,tfidf,0.0,1.0,1.0,1.0,0.3333333333333333
+Q143,Single-Article / Corrective Actions & Recall,article,en,en,tfidf,0.5,0.5,1.0,1.0,1.0
+Q144,Single-Article / Notified Body Appeals,article,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q145,Single-Article / Presumption of Conformity,article,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q146,Single-Article / Safeguard Procedure,article,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q147,Single-Article / Compliant AI Systems Presenting a Risk,article,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q148,Single-Article / Formal Non-Compliance,article,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q149,Single-Article / Review and Evaluation,article,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q150,Single-Article / Guidelines by Commission,article,en,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q001,Single-Article / Exact Scope,article,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q002,Single-Article / Territorial Scope,article,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q003,Single-Article / Exclusions,article,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q004,Single-Article / Exclusions (R&D),article,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q005,Single-Article / Open-Source Exemption,article,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q006,Definition / Long Article Chunking,article,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q007,Definition / Long Article Chunking,article,en,pl,tfidf,0.0,0.0,1.0,1.0,0.2
+Q008,Definition / Long Article Chunking,article,en,pl,tfidf,0.0,0.0,0.0,1.0,0.1111111111111111
+Q009,Definition / Long Article Chunking,article,en,pl,tfidf,0.0,0.0,0.0,1.0,0.16666666666666666
+Q010,Definition / Long Article Chunking,article,en,pl,tfidf,0.0,1.0,1.0,1.0,0.5
+Q011,Definition / Long Article Chunking,article,en,pl,tfidf,0.0,0.0,1.0,1.0,0.2
+Q012,Single-Article / AI Literacy,article,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q013,Long-Article / Specific Clause,article,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q014,Long-Article / Specific Clause,article,en,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q015,Long-Article / Specific Clause,article,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q016,Long-Article / Specific Clause,article,en,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q017,Long-Article / Specific Clause,article,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q018,Long-Article / Specific Clause,article,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q019,Long-Article / Exceptions,article,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q020,Long-Article / Procedural Safeguards,article,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q021,Cross-Reference / Art & Annex,article,en,pl,tfidf,0.0,0.5,0.5,0.5,0.5
+Q022,Cross-Reference / Art & Annex,article,en,pl,tfidf,0.0,0.5,0.5,0.5,0.5
+Q023,Single-Article / Assessment,article,en,pl,tfidf,0.0,1.0,1.0,1.0,0.3333333333333333
+Q024,Annex Retrieval,article,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q025,Annex Retrieval,article,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q026,Annex Retrieval,article,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q027,Annex Retrieval,article,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q028,Annex Retrieval,article,en,pl,tfidf,0.0,0.0,0.0,1.0,0.125
+Q029,Annex Retrieval,article,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q030,Single-Article / Amendment Conditions,article,en,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q031,Single-Article / Risk Management,article,en,pl,tfidf,0.0,1.0,1.0,1.0,0.3333333333333333
+Q032,Single-Article / Risk Management,article,en,pl,tfidf,0.0,1.0,1.0,1.0,0.5
+Q033,Single-Article / Data Governance,article,en,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q034,Single-Article / Bias Mitigation,article,en,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q035,Cross-Reference / Art & Annex,article,en,pl,tfidf,0.5,1.0,1.0,1.0,1.0
+Q036,Single-Article / Record-Keeping,article,en,pl,tfidf,0.0,0.0,0.0,1.0,0.1
+Q037,Single-Article / Transparency,article,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q038,Single-Article / Human Oversight,article,en,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q039,Single-Article / Biometric Oversight,article,en,pl,tfidf,0.0,0.0,1.0,1.0,0.2
+Q040,Single-Article / Accuracy & Cybersecurity,article,en,pl,tfidf,0.0,0.0,0.0,1.0,0.125
+Q041,Single-Article / Provider Obligations,article,en,pl,tfidf,0.0,1.0,1.0,1.0,0.3333333333333333
+Q042,Single-Article / QMS,article,en,pl,tfidf,0.0,0.0,0.0,1.0,0.16666666666666666
+Q043,Single-Article / Document Keeping,article,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q044,Single-Article / Logs Retention,article,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q045,Single-Article / Corrective Actions,article,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q046,Single-Article / Authorised Representative,article,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q047,Single-Article / Importers & Distributors,article,en,pl,tfidf,0.5,1.0,1.0,1.0,1.0
+Q048,Single-Article / Value Chain Shift,article,en,pl,tfidf,0.0,0.0,0.0,1.0,0.14285714285714285
+Q049,Single-Article / Deployer Obligations,article,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q050,Single-Article / Workplace Notification,article,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q051,Single-Article / Decision Explanation,article,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q052,Single-Article / FRIA,article,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q053,Single-Article / FRIA Notification,article,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q054,Single-Article / Notifying Authorities,article,en,pl,tfidf,0.0,0.0,0.0,0.5,0.1111111111111111
+Q055,Single-Article / Subcontracting by Notified Bodies,article,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q056,Single-Article / Harmonised Standards,article,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q057,Single-Article / Common Specifications,article,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q058,Cross-Reference / Art & Annexes,article,en,pl,tfidf,0.0,0.0,0.0,0.3333333333333333,0.1
+Q059,Single-Article / Re-assessment,article,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q060,Single-Article / Certificates,article,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q061,Single-Article / Derogation,article,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q062,Cross-Reference / Art & Annex,article,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q063,Single-Article / CE Marking,article,en,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q064,Cross-Reference / Art & Annex,article,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q065,Single-Article / Direct Interaction,article,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q066,Single-Article / Synthetic Content,article,en,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q067,Single-Article / Emotion & Biometric Cat.,article,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q068,Single-Article / Deepfakes & Public Text,article,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q069,Single-Article / Timing & Accessibility,article,en,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q070,Single-Article / Thresholds,article,en,pl,tfidf,0.0,1.0,1.0,1.0,0.3333333333333333
+Q071,Cross-Reference / Art & Annex,article,en,pl,tfidf,0.3333333333333333,0.6666666666666666,0.6666666666666666,1.0,1.0
+Q072,Single-Article / Reassessment,article,en,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q073,Cross-Reference / Art & Annexes,article,en,pl,tfidf,0.3333333333333333,0.6666666666666666,0.6666666666666666,1.0,1.0
+Q074,Single-Article / Copyright & Training Summary,article,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q075,Single-Article / Open-Source GPAI,article,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q076,Single-Article / GPAI Representative,article,en,pl,tfidf,0.0,1.0,1.0,1.0,0.5
+Q077,Single-Article / Systemic Risk Obligations,article,en,pl,tfidf,0.0,1.0,1.0,1.0,0.5
+Q078,Single-Article / Codes of Practice,article,en,pl,tfidf,0.0,0.0,0.0,1.0,0.125
+Q079,Single-Article / Regulatory Sandboxes,article,en,pl,tfidf,0.0,0.0,0.0,1.0,0.1111111111111111
+Q080,Single-Article / Sandbox Access & Fees,article,en,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q081,Single-Article / Further Processing in Sandbox,article,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q082,Single-Article / Real-World Testing,article,en,pl,tfidf,0.0,0.0,0.0,1.0,0.14285714285714285
+Q083,Single-Article / Duration of Testing,article,en,pl,tfidf,0.0,0.0,0.0,1.0,0.14285714285714285
+Q084,Single-Article / Informed Consent,article,en,pl,tfidf,0.0,0.0,1.0,1.0,0.25
+Q085,Single-Article / SMEs & Start-ups,article,en,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q086,Single-Article / Microenterprises QMS,article,en,pl,tfidf,0.0,0.0,0.0,1.0,0.1
+Q087,Single-Article / AI Office,article,en,pl,tfidf,0.5,1.0,1.0,1.0,1.0
+Q088,Single-Article / AI Board,article,en,pl,tfidf,0.5,0.5,1.0,1.0,1.0
+Q089,Single-Article / Advisory Forum,article,en,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q090,Single-Article / Scientific Panel,article,en,pl,tfidf,0.0,1.0,1.0,1.0,0.5
+Q091,Single-Article / National Authorities,article,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q092,Single-Article / EU Database,article,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q093,Single-Article / Post-Market Monitoring,article,en,pl,tfidf,0.0,0.0,0.0,1.0,0.16666666666666666
+Q094,Single-Article / Serious Incidents,article,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q095,Single-Article / Market Surveillance,article,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q096,Single-Article / GPAI Enforcement,article,en,pl,tfidf,0.0,0.0,0.0,0.5,0.125
+Q097,Single-Article / Access to Source Code,article,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q098,Single-Article / Fundamental Rights Authorities,article,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q099,Single-Article / Confidentiality,article,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q100,Single-Article / Right to Lodge a Complaint,article,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q101,Single-Article / Right to Explanation,article,en,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q102,Single-Article / Whistleblowers,article,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q103,Single-Article / GPAI Alerts,article,en,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q104,Single-Article / GPAI Evaluations,article,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q105,Single-Article / Voluntary Codes,article,en,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q106,Single-Article / Penalties (Prohibited AI),article,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q107,Single-Article / Penalties (Other Obligations),article,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q108,Single-Article / Penalties (Incorrect Info),article,en,pl,tfidf,0.0,0.0,1.0,1.0,0.25
+Q109,Single-Article / SME Fines Cap,article,en,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q110,Single-Article / Fines on EU Institutions,article,en,pl,tfidf,0.0,1.0,1.0,1.0,0.5
+Q111,Single-Article / Fines on GPAI Providers,article,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q112,Single-Article / Legacy Systems,article,en,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q113,Single-Article / GPAI Transition,article,en,pl,tfidf,0.0,1.0,1.0,1.0,0.3333333333333333
+Q114,Single-Article / Entry into Force & Application,article,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q115,Multi-Article / Cross-Chunk,article,en,pl,tfidf,0.0,0.25,0.25,0.25,0.3333333333333333
+Q116,Multi-Article / Cross-Chunk,article,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q117,Multi-Article / Cross-Chunk,article,en,pl,tfidf,0.5,0.5,0.5,0.5,1.0
+Q118,Multi-Article / Cross-Chunk,article,en,pl,tfidf,0.25,0.25,0.25,0.25,1.0
+Q119,Multi-Article / Cross-Chunk,article,en,pl,tfidf,0.5,0.5,0.5,0.5,1.0
+Q120,Multi-Article / Cross-Chunk,article,en,pl,tfidf,0.0,0.0,0.25,0.75,0.2
+Q121,Multi-Article / Cross-Chunk,article,en,pl,tfidf,0.0,0.3333333333333333,0.3333333333333333,0.3333333333333333,0.5
+Q122,Multi-Article / Cross-Chunk,article,en,pl,tfidf,0.0,0.0,0.0,0.3333333333333333,0.14285714285714285
+Q123,Multi-Article / Cross-Chunk,article,en,pl,tfidf,0.0,0.3333333333333333,0.3333333333333333,1.0,0.3333333333333333
+Q124,Multi-Article / Cross-Chunk,article,en,pl,tfidf,0.0,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.5
+Q125,Multi-Article / Cross-Chunk,article,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q126,Multi-Article / Cross-Chunk,article,en,pl,tfidf,0.2,0.6,0.6,0.6,1.0
+Q127,Annex Retrieval,article,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q128,Annex Retrieval,article,en,pl,tfidf,0.0,0.0,1.0,1.0,0.2
+Q129,Annex Retrieval,article,en,pl,tfidf,0.0,0.0,1.0,1.0,0.25
+Q130,Annex Retrieval,article,en,pl,tfidf,0.0,1.0,1.0,1.0,0.3333333333333333
+Q131,Annex Retrieval,article,en,pl,tfidf,0.0,1.0,1.0,1.0,0.5
+Q132,Single-Article / Creditworthiness,article,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q133,Single-Article / Insurance Risk,article,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q134,Single-Article / Elections,article,en,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q135,Single-Article / Emergency Calls,article,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q136,Multi-Article / Cross-Chunk,article,en,pl,tfidf,0.0,0.0,0.0,1.0,0.14285714285714285
+Q137,Single-Article / Training Data,article,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q138,Single-Article / Accuracy Metrics,article,en,pl,tfidf,0.0,0.0,0.0,1.0,0.125
+Q139,Single-Article / AI Systems for EU Institutions,article,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q140,Single-Article / Large-Scale IT Systems,article,en,pl,tfidf,0.5,0.5,0.5,0.5,1.0
+Q141,Single-Article / Third-Country Agreements,article,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q142,Single-Article / Instructions for Use,article,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q143,Single-Article / Corrective Actions & Recall,article,en,pl,tfidf,0.5,0.5,1.0,1.0,1.0
+Q144,Single-Article / Notified Body Appeals,article,en,pl,tfidf,0.0,1.0,1.0,1.0,0.3333333333333333
+Q145,Single-Article / Presumption of Conformity,article,en,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q146,Single-Article / Safeguard Procedure,article,en,pl,tfidf,0.0,1.0,1.0,1.0,0.5
+Q147,Single-Article / Compliant AI Systems Presenting a Risk,article,en,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q148,Single-Article / Formal Non-Compliance,article,en,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q149,Single-Article / Review and Evaluation,article,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q150,Single-Article / Guidelines by Commission,article,en,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q001,Single-Article / Exact Scope,article,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q002,Single-Article / Territorial Scope,article,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q003,Single-Article / Exclusions,article,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q004,Single-Article / Exclusions (R&D),article,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q005,Single-Article / Open-Source Exemption,article,pl,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q006,Definition / Long Article Chunking,article,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q007,Definition / Long Article Chunking,article,pl,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q008,Definition / Long Article Chunking,article,pl,en,tfidf,0.0,0.0,1.0,1.0,0.2
+Q009,Definition / Long Article Chunking,article,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q010,Definition / Long Article Chunking,article,pl,en,tfidf,0.0,1.0,1.0,1.0,0.5
+Q011,Definition / Long Article Chunking,article,pl,en,tfidf,0.0,0.0,1.0,1.0,0.25
+Q012,Single-Article / AI Literacy,article,pl,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q013,Long-Article / Specific Clause,article,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q014,Long-Article / Specific Clause,article,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q015,Long-Article / Specific Clause,article,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q016,Long-Article / Specific Clause,article,pl,en,tfidf,0.0,1.0,1.0,1.0,0.3333333333333333
+Q017,Long-Article / Specific Clause,article,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q018,Long-Article / Specific Clause,article,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q019,Long-Article / Exceptions,article,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q020,Long-Article / Procedural Safeguards,article,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q021,Cross-Reference / Art & Annex,article,pl,en,tfidf,0.0,0.0,0.0,0.5,0.1
+Q022,Cross-Reference / Art & Annex,article,pl,en,tfidf,0.0,0.5,0.5,0.5,0.5
+Q023,Single-Article / Assessment,article,pl,en,tfidf,0.0,1.0,1.0,1.0,0.3333333333333333
+Q024,Annex Retrieval,article,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q025,Annex Retrieval,article,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q026,Annex Retrieval,article,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q027,Annex Retrieval,article,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q028,Annex Retrieval,article,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q029,Annex Retrieval,article,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q030,Single-Article / Amendment Conditions,article,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q031,Single-Article / Risk Management,article,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q032,Single-Article / Risk Management,article,pl,en,tfidf,0.0,0.0,0.0,1.0,0.16666666666666666
+Q033,Single-Article / Data Governance,article,pl,en,tfidf,0.0,1.0,1.0,1.0,0.5
+Q034,Single-Article / Bias Mitigation,article,pl,en,tfidf,0.0,1.0,1.0,1.0,0.5
+Q035,Cross-Reference / Art & Annex,article,pl,en,tfidf,0.5,1.0,1.0,1.0,1.0
+Q036,Single-Article / Record-Keeping,article,pl,en,tfidf,0.0,0.0,0.0,1.0,0.1
+Q037,Single-Article / Transparency,article,pl,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q038,Single-Article / Human Oversight,article,pl,en,tfidf,0.0,0.0,0.0,1.0,0.16666666666666666
+Q039,Single-Article / Biometric Oversight,article,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q040,Single-Article / Accuracy & Cybersecurity,article,pl,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q041,Single-Article / Provider Obligations,article,pl,en,tfidf,0.0,1.0,1.0,1.0,0.5
+Q042,Single-Article / QMS,article,pl,en,tfidf,0.0,0.0,0.0,1.0,0.125
+Q043,Single-Article / Document Keeping,article,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q044,Single-Article / Logs Retention,article,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q045,Single-Article / Corrective Actions,article,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q046,Single-Article / Authorised Representative,article,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q047,Single-Article / Importers & Distributors,article,pl,en,tfidf,0.5,1.0,1.0,1.0,1.0
+Q048,Single-Article / Value Chain Shift,article,pl,en,tfidf,0.0,1.0,1.0,1.0,0.5
+Q049,Single-Article / Deployer Obligations,article,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q050,Single-Article / Workplace Notification,article,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q051,Single-Article / Decision Explanation,article,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q052,Single-Article / FRIA,article,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q053,Single-Article / FRIA Notification,article,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q054,Single-Article / Notifying Authorities,article,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q055,Single-Article / Subcontracting by Notified Bodies,article,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q056,Single-Article / Harmonised Standards,article,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q057,Single-Article / Common Specifications,article,pl,en,tfidf,0.0,0.0,0.0,1.0,0.14285714285714285
+Q058,Cross-Reference / Art & Annexes,article,pl,en,tfidf,0.0,0.0,0.0,0.6666666666666666,0.14285714285714285
+Q059,Single-Article / Re-assessment,article,pl,en,tfidf,0.0,0.0,0.0,1.0,0.14285714285714285
+Q060,Single-Article / Certificates,article,pl,en,tfidf,0.0,0.0,0.0,1.0,0.125
+Q061,Single-Article / Derogation,article,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q062,Cross-Reference / Art & Annex,article,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q063,Single-Article / CE Marking,article,pl,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q064,Cross-Reference / Art & Annex,article,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q065,Single-Article / Direct Interaction,article,pl,en,tfidf,0.0,0.0,0.0,1.0,0.125
+Q066,Single-Article / Synthetic Content,article,pl,en,tfidf,0.0,1.0,1.0,1.0,0.5
+Q067,Single-Article / Emotion & Biometric Cat.,article,pl,en,tfidf,0.0,0.0,0.0,1.0,0.1111111111111111
+Q068,Single-Article / Deepfakes & Public Text,article,pl,en,tfidf,0.0,0.0,0.0,1.0,0.125
+Q069,Single-Article / Timing & Accessibility,article,pl,en,tfidf,0.0,1.0,1.0,1.0,0.5
+Q070,Single-Article / Thresholds,article,pl,en,tfidf,0.0,0.0,0.0,1.0,0.16666666666666666
+Q071,Cross-Reference / Art & Annex,article,pl,en,tfidf,0.3333333333333333,0.3333333333333333,1.0,1.0,1.0
+Q072,Single-Article / Reassessment,article,pl,en,tfidf,0.0,0.0,0.0,1.0,0.14285714285714285
+Q073,Cross-Reference / Art & Annexes,article,pl,en,tfidf,0.3333333333333333,0.6666666666666666,0.6666666666666666,1.0,1.0
+Q074,Single-Article / Copyright & Training Summary,article,pl,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q075,Single-Article / Open-Source GPAI,article,pl,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q076,Single-Article / GPAI Representative,article,pl,en,tfidf,0.0,1.0,1.0,1.0,0.5
+Q077,Single-Article / Systemic Risk Obligations,article,pl,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q078,Single-Article / Codes of Practice,article,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q079,Single-Article / Regulatory Sandboxes,article,pl,en,tfidf,0.0,0.0,0.0,1.0,0.14285714285714285
+Q080,Single-Article / Sandbox Access & Fees,article,pl,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q081,Single-Article / Further Processing in Sandbox,article,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q082,Single-Article / Real-World Testing,article,pl,en,tfidf,0.0,0.0,0.0,1.0,0.16666666666666666
+Q083,Single-Article / Duration of Testing,article,pl,en,tfidf,0.0,0.0,0.0,1.0,0.16666666666666666
+Q084,Single-Article / Informed Consent,article,pl,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q085,Single-Article / SMEs & Start-ups,article,pl,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q086,Single-Article / Microenterprises QMS,article,pl,en,tfidf,0.0,0.0,0.0,1.0,0.16666666666666666
+Q087,Single-Article / AI Office,article,pl,en,tfidf,0.5,0.5,1.0,1.0,1.0
+Q088,Single-Article / AI Board,article,pl,en,tfidf,0.5,1.0,1.0,1.0,1.0
+Q089,Single-Article / Advisory Forum,article,pl,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q090,Single-Article / Scientific Panel,article,pl,en,tfidf,0.0,0.0,0.0,1.0,0.16666666666666666
+Q091,Single-Article / National Authorities,article,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q092,Single-Article / EU Database,article,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q093,Single-Article / Post-Market Monitoring,article,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q094,Single-Article / Serious Incidents,article,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q095,Single-Article / Market Surveillance,article,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q096,Single-Article / GPAI Enforcement,article,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q097,Single-Article / Access to Source Code,article,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q098,Single-Article / Fundamental Rights Authorities,article,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q099,Single-Article / Confidentiality,article,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q100,Single-Article / Right to Lodge a Complaint,article,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q101,Single-Article / Right to Explanation,article,pl,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q102,Single-Article / Whistleblowers,article,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q103,Single-Article / GPAI Alerts,article,pl,en,tfidf,0.0,1.0,1.0,1.0,0.5
+Q104,Single-Article / GPAI Evaluations,article,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q105,Single-Article / Voluntary Codes,article,pl,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q106,Single-Article / Penalties (Prohibited AI),article,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q107,Single-Article / Penalties (Other Obligations),article,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q108,Single-Article / Penalties (Incorrect Info),article,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q109,Single-Article / SME Fines Cap,article,pl,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q110,Single-Article / Fines on EU Institutions,article,pl,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q111,Single-Article / Fines on GPAI Providers,article,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q112,Single-Article / Legacy Systems,article,pl,en,tfidf,0.0,1.0,1.0,1.0,0.3333333333333333
+Q113,Single-Article / GPAI Transition,article,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q114,Single-Article / Entry into Force & Application,article,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q115,Multi-Article / Cross-Chunk,article,pl,en,tfidf,0.0,0.25,0.25,0.25,0.5
+Q116,Multi-Article / Cross-Chunk,article,pl,en,tfidf,0.0,0.0,0.0,0.5,0.14285714285714285
+Q117,Multi-Article / Cross-Chunk,article,pl,en,tfidf,0.0,0.5,0.5,0.5,0.5
+Q118,Multi-Article / Cross-Chunk,article,pl,en,tfidf,0.25,0.25,0.25,0.5,1.0
+Q119,Multi-Article / Cross-Chunk,article,pl,en,tfidf,0.0,0.0,0.5,0.5,0.25
+Q120,Multi-Article / Cross-Chunk,article,pl,en,tfidf,0.25,0.25,0.25,0.25,1.0
+Q121,Multi-Article / Cross-Chunk,article,pl,en,tfidf,0.0,0.6666666666666666,1.0,1.0,0.5
+Q122,Multi-Article / Cross-Chunk,article,pl,en,tfidf,0.0,0.0,0.3333333333333333,0.3333333333333333,0.2
+Q123,Multi-Article / Cross-Chunk,article,pl,en,tfidf,0.0,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.5
+Q124,Multi-Article / Cross-Chunk,article,pl,en,tfidf,0.3333333333333333,0.3333333333333333,0.6666666666666666,0.6666666666666666,1.0
+Q125,Multi-Article / Cross-Chunk,article,pl,en,tfidf,0.0,0.0,0.0,0.5,0.14285714285714285
+Q126,Multi-Article / Cross-Chunk,article,pl,en,tfidf,0.0,0.4,0.6,0.8,0.5
+Q127,Annex Retrieval,article,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q128,Annex Retrieval,article,pl,en,tfidf,0.0,1.0,1.0,1.0,0.3333333333333333
+Q129,Annex Retrieval,article,pl,en,tfidf,0.0,0.0,1.0,1.0,0.25
+Q130,Annex Retrieval,article,pl,en,tfidf,0.0,1.0,1.0,1.0,0.3333333333333333
+Q131,Annex Retrieval,article,pl,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q132,Single-Article / Creditworthiness,article,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q133,Single-Article / Insurance Risk,article,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q134,Single-Article / Elections,article,pl,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q135,Single-Article / Emergency Calls,article,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q136,Multi-Article / Cross-Chunk,article,pl,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q137,Single-Article / Training Data,article,pl,en,tfidf,0.0,0.0,0.0,1.0,0.14285714285714285
+Q138,Single-Article / Accuracy Metrics,article,pl,en,tfidf,0.0,0.0,1.0,1.0,0.2
+Q139,Single-Article / AI Systems for EU Institutions,article,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q140,Single-Article / Large-Scale IT Systems,article,pl,en,tfidf,0.0,0.5,0.5,0.5,0.3333333333333333
+Q141,Single-Article / Third-Country Agreements,article,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q142,Single-Article / Instructions for Use,article,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q143,Single-Article / Corrective Actions & Recall,article,pl,en,tfidf,0.0,0.5,1.0,1.0,0.5
+Q144,Single-Article / Notified Body Appeals,article,pl,en,tfidf,0.0,0.0,1.0,1.0,0.25
+Q145,Single-Article / Presumption of Conformity,article,pl,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q146,Single-Article / Safeguard Procedure,article,pl,en,tfidf,0.0,0.0,0.0,1.0,0.14285714285714285
+Q147,Single-Article / Compliant AI Systems Presenting a Risk,article,pl,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q148,Single-Article / Formal Non-Compliance,article,pl,en,tfidf,1.0,1.0,1.0,1.0,1.0
+Q149,Single-Article / Review and Evaluation,article,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q150,Single-Article / Guidelines by Commission,article,pl,en,tfidf,0.0,0.0,0.0,0.0,0.0
+Q001,Single-Article / Exact Scope,article,pl,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q002,Single-Article / Territorial Scope,article,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q003,Single-Article / Exclusions,article,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q004,Single-Article / Exclusions (R&D),article,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q005,Single-Article / Open-Source Exemption,article,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q006,Definition / Long Article Chunking,article,pl,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q007,Definition / Long Article Chunking,article,pl,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q008,Definition / Long Article Chunking,article,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q009,Definition / Long Article Chunking,article,pl,pl,tfidf,0.0,1.0,1.0,1.0,0.5
+Q010,Definition / Long Article Chunking,article,pl,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q011,Definition / Long Article Chunking,article,pl,pl,tfidf,0.0,1.0,1.0,1.0,0.3333333333333333
+Q012,Single-Article / AI Literacy,article,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q013,Long-Article / Specific Clause,article,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q014,Long-Article / Specific Clause,article,pl,pl,tfidf,0.0,1.0,1.0,1.0,0.3333333333333333
+Q015,Long-Article / Specific Clause,article,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q016,Long-Article / Specific Clause,article,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q017,Long-Article / Specific Clause,article,pl,pl,tfidf,0.0,0.0,1.0,1.0,0.25
+Q018,Long-Article / Specific Clause,article,pl,pl,tfidf,0.0,0.0,1.0,1.0,0.2
+Q019,Long-Article / Exceptions,article,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q020,Long-Article / Procedural Safeguards,article,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q021,Cross-Reference / Art & Annex,article,pl,pl,tfidf,0.5,0.5,0.5,0.5,1.0
+Q022,Cross-Reference / Art & Annex,article,pl,pl,tfidf,0.5,0.5,0.5,0.5,1.0
+Q023,Single-Article / Assessment,article,pl,pl,tfidf,0.0,1.0,1.0,1.0,0.3333333333333333
+Q024,Annex Retrieval,article,pl,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q025,Annex Retrieval,article,pl,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q026,Annex Retrieval,article,pl,pl,tfidf,0.0,0.0,0.0,0.0,0.0
+Q027,Annex Retrieval,article,pl,pl,tfidf,0.0,0.0,1.0,1.0,0.25
+Q028,Annex Retrieval,article,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q029,Annex Retrieval,article,pl,pl,tfidf,0.0,1.0,1.0,1.0,0.5
+Q030,Single-Article / Amendment Conditions,article,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q031,Single-Article / Risk Management,article,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q032,Single-Article / Risk Management,article,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q033,Single-Article / Data Governance,article,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q034,Single-Article / Bias Mitigation,article,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q035,Cross-Reference / Art & Annex,article,pl,pl,tfidf,0.5,0.5,0.5,0.5,1.0
+Q036,Single-Article / Record-Keeping,article,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q037,Single-Article / Transparency,article,pl,pl,tfidf,0.0,1.0,1.0,1.0,0.5
+Q038,Single-Article / Human Oversight,article,pl,pl,tfidf,0.0,1.0,1.0,1.0,0.5
+Q039,Single-Article / Biometric Oversight,article,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q040,Single-Article / Accuracy & Cybersecurity,article,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q041,Single-Article / Provider Obligations,article,pl,pl,tfidf,0.0,0.0,0.0,1.0,0.125
+Q042,Single-Article / QMS,article,pl,pl,tfidf,0.0,1.0,1.0,1.0,0.5
+Q043,Single-Article / Document Keeping,article,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q044,Single-Article / Logs Retention,article,pl,pl,tfidf,0.5,1.0,1.0,1.0,1.0
+Q045,Single-Article / Corrective Actions,article,pl,pl,tfidf,0.0,1.0,1.0,1.0,0.5
+Q046,Single-Article / Authorised Representative,article,pl,pl,tfidf,0.0,1.0,1.0,1.0,0.5
+Q047,Single-Article / Importers & Distributors,article,pl,pl,tfidf,0.5,1.0,1.0,1.0,1.0
+Q048,Single-Article / Value Chain Shift,article,pl,pl,tfidf,0.0,1.0,1.0,1.0,0.5
+Q049,Single-Article / Deployer Obligations,article,pl,pl,tfidf,0.0,1.0,1.0,1.0,0.5
+Q050,Single-Article / Workplace Notification,article,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q051,Single-Article / Decision Explanation,article,pl,pl,tfidf,0.0,0.0,0.0,1.0,0.14285714285714285
+Q052,Single-Article / FRIA,article,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q053,Single-Article / FRIA Notification,article,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q054,Single-Article / Notifying Authorities,article,pl,pl,tfidf,0.0,0.0,0.5,0.5,0.25
+Q055,Single-Article / Subcontracting by Notified Bodies,article,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q056,Single-Article / Harmonised Standards,article,pl,pl,tfidf,0.0,0.0,1.0,1.0,0.25
+Q057,Single-Article / Common Specifications,article,pl,pl,tfidf,0.0,0.0,1.0,1.0,0.25
+Q058,Cross-Reference / Art & Annexes,article,pl,pl,tfidf,0.0,0.3333333333333333,0.3333333333333333,1.0,0.3333333333333333
+Q059,Single-Article / Re-assessment,article,pl,pl,tfidf,0.0,1.0,1.0,1.0,0.5
+Q060,Single-Article / Certificates,article,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q061,Single-Article / Derogation,article,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q062,Cross-Reference / Art & Annex,article,pl,pl,tfidf,0.5,1.0,1.0,1.0,1.0
+Q063,Single-Article / CE Marking,article,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q064,Cross-Reference / Art & Annex,article,pl,pl,tfidf,0.5,0.5,0.5,0.5,1.0
+Q065,Single-Article / Direct Interaction,article,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q066,Single-Article / Synthetic Content,article,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q067,Single-Article / Emotion & Biometric Cat.,article,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q068,Single-Article / Deepfakes & Public Text,article,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q069,Single-Article / Timing & Accessibility,article,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q070,Single-Article / Thresholds,article,pl,pl,tfidf,0.0,1.0,1.0,1.0,0.3333333333333333
+Q071,Cross-Reference / Art & Annex,article,pl,pl,tfidf,0.3333333333333333,0.3333333333333333,0.3333333333333333,0.6666666666666666,1.0
+Q072,Single-Article / Reassessment,article,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q073,Cross-Reference / Art & Annexes,article,pl,pl,tfidf,0.3333333333333333,0.3333333333333333,0.6666666666666666,0.6666666666666666,1.0
+Q074,Single-Article / Copyright & Training Summary,article,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q075,Single-Article / Open-Source GPAI,article,pl,pl,tfidf,0.0,0.0,0.0,1.0,0.14285714285714285
+Q076,Single-Article / GPAI Representative,article,pl,pl,tfidf,0.0,1.0,1.0,1.0,0.3333333333333333
+Q077,Single-Article / Systemic Risk Obligations,article,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q078,Single-Article / Codes of Practice,article,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q079,Single-Article / Regulatory Sandboxes,article,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q080,Single-Article / Sandbox Access & Fees,article,pl,pl,tfidf,0.0,1.0,1.0,1.0,0.5
+Q081,Single-Article / Further Processing in Sandbox,article,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q082,Single-Article / Real-World Testing,article,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q083,Single-Article / Duration of Testing,article,pl,pl,tfidf,0.0,1.0,1.0,1.0,0.5
+Q084,Single-Article / Informed Consent,article,pl,pl,tfidf,0.0,1.0,1.0,1.0,0.5
+Q085,Single-Article / SMEs & Start-ups,article,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q086,Single-Article / Microenterprises QMS,article,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q087,Single-Article / AI Office,article,pl,pl,tfidf,0.5,0.5,0.5,0.5,1.0
+Q088,Single-Article / AI Board,article,pl,pl,tfidf,0.5,0.5,0.5,0.5,1.0
+Q089,Single-Article / Advisory Forum,article,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q090,Single-Article / Scientific Panel,article,pl,pl,tfidf,0.0,1.0,1.0,1.0,0.5
+Q091,Single-Article / National Authorities,article,pl,pl,tfidf,0.0,1.0,1.0,1.0,0.5
+Q092,Single-Article / EU Database,article,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q093,Single-Article / Post-Market Monitoring,article,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q094,Single-Article / Serious Incidents,article,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q095,Single-Article / Market Surveillance,article,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q096,Single-Article / GPAI Enforcement,article,pl,pl,tfidf,0.5,1.0,1.0,1.0,1.0
+Q097,Single-Article / Access to Source Code,article,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q098,Single-Article / Fundamental Rights Authorities,article,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q099,Single-Article / Confidentiality,article,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q100,Single-Article / Right to Lodge a Complaint,article,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q101,Single-Article / Right to Explanation,article,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q102,Single-Article / Whistleblowers,article,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q103,Single-Article / GPAI Alerts,article,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q104,Single-Article / GPAI Evaluations,article,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q105,Single-Article / Voluntary Codes,article,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q106,Single-Article / Penalties (Prohibited AI),article,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q107,Single-Article / Penalties (Other Obligations),article,pl,pl,tfidf,0.0,1.0,1.0,1.0,0.5
+Q108,Single-Article / Penalties (Incorrect Info),article,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q109,Single-Article / SME Fines Cap,article,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q110,Single-Article / Fines on EU Institutions,article,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q111,Single-Article / Fines on GPAI Providers,article,pl,pl,tfidf,0.0,0.0,1.0,1.0,0.2
+Q112,Single-Article / Legacy Systems,article,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q113,Single-Article / GPAI Transition,article,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q114,Single-Article / Entry into Force & Application,article,pl,pl,tfidf,0.0,0.0,0.0,1.0,0.1
+Q115,Multi-Article / Cross-Chunk,article,pl,pl,tfidf,0.25,0.25,0.25,0.25,1.0
+Q116,Multi-Article / Cross-Chunk,article,pl,pl,tfidf,0.25,0.75,1.0,1.0,1.0
+Q117,Multi-Article / Cross-Chunk,article,pl,pl,tfidf,0.0,0.5,0.5,0.5,0.5
+Q118,Multi-Article / Cross-Chunk,article,pl,pl,tfidf,0.0,0.25,0.5,0.75,0.3333333333333333
+Q119,Multi-Article / Cross-Chunk,article,pl,pl,tfidf,0.0,0.5,0.5,0.5,0.5
+Q120,Multi-Article / Cross-Chunk,article,pl,pl,tfidf,0.25,0.25,0.25,0.75,1.0
+Q121,Multi-Article / Cross-Chunk,article,pl,pl,tfidf,0.3333333333333333,0.6666666666666666,1.0,1.0,1.0
+Q122,Multi-Article / Cross-Chunk,article,pl,pl,tfidf,0.0,0.0,0.3333333333333333,0.3333333333333333,0.25
+Q123,Multi-Article / Cross-Chunk,article,pl,pl,tfidf,0.3333333333333333,0.3333333333333333,0.6666666666666666,1.0,1.0
+Q124,Multi-Article / Cross-Chunk,article,pl,pl,tfidf,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.6666666666666666,1.0
+Q125,Multi-Article / Cross-Chunk,article,pl,pl,tfidf,0.5,0.5,0.5,0.5,1.0
+Q126,Multi-Article / Cross-Chunk,article,pl,pl,tfidf,0.2,0.4,0.4,0.6,1.0
+Q127,Annex Retrieval,article,pl,pl,tfidf,0.0,0.0,0.5,0.5,0.2
+Q128,Annex Retrieval,article,pl,pl,tfidf,0.0,0.0,0.0,1.0,0.125
+Q129,Annex Retrieval,article,pl,pl,tfidf,0.0,0.0,0.0,1.0,0.14285714285714285
+Q130,Annex Retrieval,article,pl,pl,tfidf,0.0,1.0,1.0,1.0,0.3333333333333333
+Q131,Annex Retrieval,article,pl,pl,tfidf,0.0,1.0,1.0,1.0,0.5
+Q132,Single-Article / Creditworthiness,article,pl,pl,tfidf,0.0,0.0,1.0,1.0,0.25
+Q133,Single-Article / Insurance Risk,article,pl,pl,tfidf,0.0,0.0,0.0,1.0,0.125
+Q134,Single-Article / Elections,article,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q135,Single-Article / Emergency Calls,article,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q136,Multi-Article / Cross-Chunk,article,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q137,Single-Article / Training Data,article,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q138,Single-Article / Accuracy Metrics,article,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q139,Single-Article / AI Systems for EU Institutions,article,pl,pl,tfidf,0.5,1.0,1.0,1.0,1.0
+Q140,Single-Article / Large-Scale IT Systems,article,pl,pl,tfidf,0.5,0.5,1.0,1.0,1.0
+Q141,Single-Article / Third-Country Agreements,article,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q142,Single-Article / Instructions for Use,article,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q143,Single-Article / Corrective Actions & Recall,article,pl,pl,tfidf,0.5,0.5,0.5,0.5,1.0
+Q144,Single-Article / Notified Body Appeals,article,pl,pl,tfidf,0.0,0.0,1.0,1.0,0.2
+Q145,Single-Article / Presumption of Conformity,article,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q146,Single-Article / Safeguard Procedure,article,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q147,Single-Article / Compliant AI Systems Presenting a Risk,article,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q148,Single-Article / Formal Non-Compliance,article,pl,pl,tfidf,0.0,1.0,1.0,1.0,0.5
+Q149,Single-Article / Review and Evaluation,article,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q150,Single-Article / Guidelines by Commission,article,pl,pl,tfidf,1.0,1.0,1.0,1.0,1.0
+Q001,Single-Article / Exact Scope,fixed,en,en,bm25,0.0,0.0,0.0,1.0,0.14285714285714285
+Q002,Single-Article / Territorial Scope,fixed,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q003,Single-Article / Exclusions,fixed,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q004,Single-Article / Exclusions (R&D),fixed,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q005,Single-Article / Open-Source Exemption,fixed,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q006,Definition / Long Article Chunking,fixed,en,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q007,Definition / Long Article Chunking,fixed,en,en,bm25,0.0,0.0,0.0,1.0,0.1111111111111111
+Q008,Definition / Long Article Chunking,fixed,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q009,Definition / Long Article Chunking,fixed,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q010,Definition / Long Article Chunking,fixed,en,en,bm25,0.0,0.0,0.0,1.0,0.1111111111111111
+Q011,Definition / Long Article Chunking,fixed,en,en,bm25,0.0,1.0,1.0,1.0,0.3333333333333333
+Q012,Single-Article / AI Literacy,fixed,en,en,bm25,0.0,0.0,0.0,1.0,0.14285714285714285
+Q013,Long-Article / Specific Clause,fixed,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q014,Long-Article / Specific Clause,fixed,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q015,Long-Article / Specific Clause,fixed,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q016,Long-Article / Specific Clause,fixed,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q017,Long-Article / Specific Clause,fixed,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q018,Long-Article / Specific Clause,fixed,en,en,bm25,0.0,0.0,1.0,1.0,0.25
+Q019,Long-Article / Exceptions,fixed,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q020,Long-Article / Procedural Safeguards,fixed,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q021,Cross-Reference / Art & Annex,fixed,en,en,bm25,0.5,0.5,0.5,0.5,1.0
+Q022,Cross-Reference / Art & Annex,fixed,en,en,bm25,0.5,0.5,0.5,0.5,1.0
+Q023,Single-Article / Assessment,fixed,en,en,bm25,0.0,1.0,1.0,1.0,0.3333333333333333
+Q024,Annex Retrieval,fixed,en,en,bm25,0.0,1.0,1.0,1.0,0.5
+Q025,Annex Retrieval,fixed,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q026,Annex Retrieval,fixed,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q027,Annex Retrieval,fixed,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q028,Annex Retrieval,fixed,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q029,Annex Retrieval,fixed,en,en,bm25,0.0,1.0,1.0,1.0,0.3333333333333333
+Q030,Single-Article / Amendment Conditions,fixed,en,en,bm25,0.0,1.0,1.0,1.0,0.5
+Q031,Single-Article / Risk Management,fixed,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q032,Single-Article / Risk Management,fixed,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q033,Single-Article / Data Governance,fixed,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q034,Single-Article / Bias Mitigation,fixed,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q035,Cross-Reference / Art & Annex,fixed,en,en,bm25,0.5,0.5,0.5,1.0,1.0
+Q036,Single-Article / Record-Keeping,fixed,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q037,Single-Article / Transparency,fixed,en,en,bm25,0.0,1.0,1.0,1.0,0.3333333333333333
+Q038,Single-Article / Human Oversight,fixed,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q039,Single-Article / Biometric Oversight,fixed,en,en,bm25,0.0,0.0,1.0,1.0,0.25
+Q040,Single-Article / Accuracy & Cybersecurity,fixed,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q041,Single-Article / Provider Obligations,fixed,en,en,bm25,0.0,1.0,1.0,1.0,0.5
+Q042,Single-Article / QMS,fixed,en,en,bm25,0.0,1.0,1.0,1.0,0.5
+Q043,Single-Article / Document Keeping,fixed,en,en,bm25,0.0,1.0,1.0,1.0,0.5
+Q044,Single-Article / Logs Retention,fixed,en,en,bm25,0.5,1.0,1.0,1.0,1.0
+Q045,Single-Article / Corrective Actions,fixed,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q046,Single-Article / Authorised Representative,fixed,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q047,Single-Article / Importers & Distributors,fixed,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q048,Single-Article / Value Chain Shift,fixed,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q049,Single-Article / Deployer Obligations,fixed,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q050,Single-Article / Workplace Notification,fixed,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q051,Single-Article / Decision Explanation,fixed,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q052,Single-Article / FRIA,fixed,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q053,Single-Article / FRIA Notification,fixed,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q054,Single-Article / Notifying Authorities,fixed,en,en,bm25,0.5,1.0,1.0,1.0,1.0
+Q055,Single-Article / Subcontracting by Notified Bodies,fixed,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q056,Single-Article / Harmonised Standards,fixed,en,en,bm25,0.0,0.0,1.0,1.0,0.25
+Q057,Single-Article / Common Specifications,fixed,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q058,Cross-Reference / Art & Annexes,fixed,en,en,bm25,0.3333333333333333,0.3333333333333333,0.3333333333333333,1.0,1.0
+Q059,Single-Article / Re-assessment,fixed,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q060,Single-Article / Certificates,fixed,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q061,Single-Article / Derogation,fixed,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q062,Cross-Reference / Art & Annex,fixed,en,en,bm25,0.5,0.5,0.5,1.0,1.0
+Q063,Single-Article / CE Marking,fixed,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q064,Cross-Reference / Art & Annex,fixed,en,en,bm25,0.5,0.5,0.5,0.5,1.0
+Q065,Single-Article / Direct Interaction,fixed,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q066,Single-Article / Synthetic Content,fixed,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q067,Single-Article / Emotion & Biometric Cat.,fixed,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q068,Single-Article / Deepfakes & Public Text,fixed,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q069,Single-Article / Timing & Accessibility,fixed,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q070,Single-Article / Thresholds,fixed,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q071,Cross-Reference / Art & Annex,fixed,en,en,bm25,0.6666666666666666,1.0,1.0,1.0,1.0
+Q072,Single-Article / Reassessment,fixed,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q073,Cross-Reference / Art & Annexes,fixed,en,en,bm25,0.6666666666666666,0.6666666666666666,1.0,1.0,1.0
+Q074,Single-Article / Copyright & Training Summary,fixed,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q075,Single-Article / Open-Source GPAI,fixed,en,en,bm25,0.0,1.0,1.0,1.0,0.5
+Q076,Single-Article / GPAI Representative,fixed,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q077,Single-Article / Systemic Risk Obligations,fixed,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q078,Single-Article / Codes of Practice,fixed,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q079,Single-Article / Regulatory Sandboxes,fixed,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q080,Single-Article / Sandbox Access & Fees,fixed,en,en,bm25,0.0,1.0,1.0,1.0,0.5
+Q081,Single-Article / Further Processing in Sandbox,fixed,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q082,Single-Article / Real-World Testing,fixed,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q083,Single-Article / Duration of Testing,fixed,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q084,Single-Article / Informed Consent,fixed,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q085,Single-Article / SMEs & Start-ups,fixed,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q086,Single-Article / Microenterprises QMS,fixed,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q087,Single-Article / AI Office,fixed,en,en,bm25,0.0,0.5,0.5,1.0,0.5
+Q088,Single-Article / AI Board,fixed,en,en,bm25,0.5,1.0,1.0,1.0,1.0
+Q089,Single-Article / Advisory Forum,fixed,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q090,Single-Article / Scientific Panel,fixed,en,en,bm25,0.0,1.0,1.0,1.0,0.5
+Q091,Single-Article / National Authorities,fixed,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q092,Single-Article / EU Database,fixed,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q093,Single-Article / Post-Market Monitoring,fixed,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q094,Single-Article / Serious Incidents,fixed,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q095,Single-Article / Market Surveillance,fixed,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q096,Single-Article / GPAI Enforcement,fixed,en,en,bm25,0.5,1.0,1.0,1.0,1.0
+Q097,Single-Article / Access to Source Code,fixed,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q098,Single-Article / Fundamental Rights Authorities,fixed,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q099,Single-Article / Confidentiality,fixed,en,en,bm25,0.0,0.0,1.0,1.0,0.25
+Q100,Single-Article / Right to Lodge a Complaint,fixed,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q101,Single-Article / Right to Explanation,fixed,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q102,Single-Article / Whistleblowers,fixed,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q103,Single-Article / GPAI Alerts,fixed,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q104,Single-Article / GPAI Evaluations,fixed,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q105,Single-Article / Voluntary Codes,fixed,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q106,Single-Article / Penalties (Prohibited AI),fixed,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q107,Single-Article / Penalties (Other Obligations),fixed,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q108,Single-Article / Penalties (Incorrect Info),fixed,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q109,Single-Article / SME Fines Cap,fixed,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q110,Single-Article / Fines on EU Institutions,fixed,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q111,Single-Article / Fines on GPAI Providers,fixed,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q112,Single-Article / Legacy Systems,fixed,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q113,Single-Article / GPAI Transition,fixed,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q114,Single-Article / Entry into Force & Application,fixed,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q115,Multi-Article / Cross-Chunk,fixed,en,en,bm25,0.0,0.25,0.5,0.5,0.5
+Q116,Multi-Article / Cross-Chunk,fixed,en,en,bm25,0.25,0.75,0.75,1.0,1.0
+Q117,Multi-Article / Cross-Chunk,fixed,en,en,bm25,0.5,1.0,1.0,1.0,1.0
+Q118,Multi-Article / Cross-Chunk,fixed,en,en,bm25,0.25,0.75,0.75,1.0,1.0
+Q119,Multi-Article / Cross-Chunk,fixed,en,en,bm25,0.0,0.0,0.0,0.5,0.16666666666666666
+Q120,Multi-Article / Cross-Chunk,fixed,en,en,bm25,0.25,0.75,0.75,0.75,1.0
+Q121,Multi-Article / Cross-Chunk,fixed,en,en,bm25,0.3333333333333333,0.6666666666666666,1.0,1.0,1.0
+Q122,Multi-Article / Cross-Chunk,fixed,en,en,bm25,0.3333333333333333,1.0,1.0,1.0,1.0
+Q123,Multi-Article / Cross-Chunk,fixed,en,en,bm25,0.3333333333333333,0.3333333333333333,0.6666666666666666,1.0,1.0
+Q124,Multi-Article / Cross-Chunk,fixed,en,en,bm25,0.3333333333333333,0.6666666666666666,0.6666666666666666,1.0,1.0
+Q125,Multi-Article / Cross-Chunk,fixed,en,en,bm25,0.5,1.0,1.0,1.0,1.0
+Q126,Multi-Article / Cross-Chunk,fixed,en,en,bm25,0.2,0.6,0.8,1.0,1.0
+Q127,Annex Retrieval,fixed,en,en,bm25,0.0,0.5,1.0,1.0,0.5
+Q128,Annex Retrieval,fixed,en,en,bm25,0.0,0.0,0.0,1.0,0.14285714285714285
+Q129,Annex Retrieval,fixed,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q130,Annex Retrieval,fixed,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q131,Annex Retrieval,fixed,en,en,bm25,0.0,1.0,1.0,1.0,0.5
+Q132,Single-Article / Creditworthiness,fixed,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q133,Single-Article / Insurance Risk,fixed,en,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q134,Single-Article / Elections,fixed,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q135,Single-Article / Emergency Calls,fixed,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q136,Multi-Article / Cross-Chunk,fixed,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q137,Single-Article / Training Data,fixed,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q138,Single-Article / Accuracy Metrics,fixed,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q139,Single-Article / AI Systems for EU Institutions,fixed,en,en,bm25,0.5,1.0,1.0,1.0,1.0
+Q140,Single-Article / Large-Scale IT Systems,fixed,en,en,bm25,0.5,1.0,1.0,1.0,1.0
+Q141,Single-Article / Third-Country Agreements,fixed,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q142,Single-Article / Instructions for Use,fixed,en,en,bm25,0.0,1.0,1.0,1.0,0.5
+Q143,Single-Article / Corrective Actions & Recall,fixed,en,en,bm25,0.5,0.5,1.0,1.0,1.0
+Q144,Single-Article / Notified Body Appeals,fixed,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q145,Single-Article / Presumption of Conformity,fixed,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q146,Single-Article / Safeguard Procedure,fixed,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q147,Single-Article / Compliant AI Systems Presenting a Risk,fixed,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q148,Single-Article / Formal Non-Compliance,fixed,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q149,Single-Article / Review and Evaluation,fixed,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q150,Single-Article / Guidelines by Commission,fixed,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q001,Single-Article / Exact Scope,fixed,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q002,Single-Article / Territorial Scope,fixed,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q003,Single-Article / Exclusions,fixed,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q004,Single-Article / Exclusions (R&D),fixed,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q005,Single-Article / Open-Source Exemption,fixed,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q006,Definition / Long Article Chunking,fixed,en,pl,bm25,0.0,0.0,0.0,1.0,0.1
+Q007,Definition / Long Article Chunking,fixed,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q008,Definition / Long Article Chunking,fixed,en,pl,bm25,0.0,0.0,1.0,1.0,0.25
+Q009,Definition / Long Article Chunking,fixed,en,pl,bm25,0.0,0.0,0.0,1.0,0.1
+Q010,Definition / Long Article Chunking,fixed,en,pl,bm25,0.0,1.0,1.0,1.0,0.3333333333333333
+Q011,Definition / Long Article Chunking,fixed,en,pl,bm25,0.0,0.0,1.0,1.0,0.25
+Q012,Single-Article / AI Literacy,fixed,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q013,Long-Article / Specific Clause,fixed,en,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q014,Long-Article / Specific Clause,fixed,en,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q015,Long-Article / Specific Clause,fixed,en,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q016,Long-Article / Specific Clause,fixed,en,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q017,Long-Article / Specific Clause,fixed,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q018,Long-Article / Specific Clause,fixed,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q019,Long-Article / Exceptions,fixed,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q020,Long-Article / Procedural Safeguards,fixed,en,pl,bm25,0.0,0.0,1.0,1.0,0.25
+Q021,Cross-Reference / Art & Annex,fixed,en,pl,bm25,0.0,0.0,0.0,0.5,0.14285714285714285
+Q022,Cross-Reference / Art & Annex,fixed,en,pl,bm25,0.5,0.5,0.5,0.5,1.0
+Q023,Single-Article / Assessment,fixed,en,pl,bm25,0.0,1.0,1.0,1.0,0.5
+Q024,Annex Retrieval,fixed,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q025,Annex Retrieval,fixed,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q026,Annex Retrieval,fixed,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q027,Annex Retrieval,fixed,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q028,Annex Retrieval,fixed,en,pl,bm25,0.0,1.0,1.0,1.0,0.3333333333333333
+Q029,Annex Retrieval,fixed,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q030,Single-Article / Amendment Conditions,fixed,en,pl,bm25,0.0,1.0,1.0,1.0,0.3333333333333333
+Q031,Single-Article / Risk Management,fixed,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q032,Single-Article / Risk Management,fixed,en,pl,bm25,0.0,1.0,1.0,1.0,0.3333333333333333
+Q033,Single-Article / Data Governance,fixed,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q034,Single-Article / Bias Mitigation,fixed,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q035,Cross-Reference / Art & Annex,fixed,en,pl,bm25,0.5,0.5,0.5,1.0,1.0
+Q036,Single-Article / Record-Keeping,fixed,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q037,Single-Article / Transparency,fixed,en,pl,bm25,0.0,0.0,0.0,1.0,0.14285714285714285
+Q038,Single-Article / Human Oversight,fixed,en,pl,bm25,0.0,1.0,1.0,1.0,0.5
+Q039,Single-Article / Biometric Oversight,fixed,en,pl,bm25,0.0,0.0,0.0,1.0,0.125
+Q040,Single-Article / Accuracy & Cybersecurity,fixed,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q041,Single-Article / Provider Obligations,fixed,en,pl,bm25,0.0,1.0,1.0,1.0,0.3333333333333333
+Q042,Single-Article / QMS,fixed,en,pl,bm25,0.0,0.0,1.0,1.0,0.2
+Q043,Single-Article / Document Keeping,fixed,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q044,Single-Article / Logs Retention,fixed,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q045,Single-Article / Corrective Actions,fixed,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q046,Single-Article / Authorised Representative,fixed,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q047,Single-Article / Importers & Distributors,fixed,en,pl,bm25,0.0,1.0,1.0,1.0,0.3333333333333333
+Q048,Single-Article / Value Chain Shift,fixed,en,pl,bm25,0.0,0.0,0.0,1.0,0.16666666666666666
+Q049,Single-Article / Deployer Obligations,fixed,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q050,Single-Article / Workplace Notification,fixed,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q051,Single-Article / Decision Explanation,fixed,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q052,Single-Article / FRIA,fixed,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q053,Single-Article / FRIA Notification,fixed,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q054,Single-Article / Notifying Authorities,fixed,en,pl,bm25,0.0,0.0,0.0,0.5,0.16666666666666666
+Q055,Single-Article / Subcontracting by Notified Bodies,fixed,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q056,Single-Article / Harmonised Standards,fixed,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q057,Single-Article / Common Specifications,fixed,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q058,Cross-Reference / Art & Annexes,fixed,en,pl,bm25,0.0,0.3333333333333333,0.3333333333333333,0.6666666666666666,0.5
+Q059,Single-Article / Re-assessment,fixed,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q060,Single-Article / Certificates,fixed,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q061,Single-Article / Derogation,fixed,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q062,Cross-Reference / Art & Annex,fixed,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q063,Single-Article / CE Marking,fixed,en,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q064,Cross-Reference / Art & Annex,fixed,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q065,Single-Article / Direct Interaction,fixed,en,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q066,Single-Article / Synthetic Content,fixed,en,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q067,Single-Article / Emotion & Biometric Cat.,fixed,en,pl,bm25,0.0,1.0,1.0,1.0,0.5
+Q068,Single-Article / Deepfakes & Public Text,fixed,en,pl,bm25,0.0,0.0,0.0,1.0,0.16666666666666666
+Q069,Single-Article / Timing & Accessibility,fixed,en,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q070,Single-Article / Thresholds,fixed,en,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q071,Cross-Reference / Art & Annex,fixed,en,pl,bm25,0.3333333333333333,0.6666666666666666,1.0,1.0,1.0
+Q072,Single-Article / Reassessment,fixed,en,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q073,Cross-Reference / Art & Annexes,fixed,en,pl,bm25,0.3333333333333333,0.6666666666666666,0.6666666666666666,1.0,1.0
+Q074,Single-Article / Copyright & Training Summary,fixed,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q075,Single-Article / Open-Source GPAI,fixed,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q076,Single-Article / GPAI Representative,fixed,en,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q077,Single-Article / Systemic Risk Obligations,fixed,en,pl,bm25,0.0,1.0,1.0,1.0,0.5
+Q078,Single-Article / Codes of Practice,fixed,en,pl,bm25,0.0,0.0,1.0,1.0,0.25
+Q079,Single-Article / Regulatory Sandboxes,fixed,en,pl,bm25,0.0,0.0,0.0,1.0,0.1111111111111111
+Q080,Single-Article / Sandbox Access & Fees,fixed,en,pl,bm25,0.0,0.0,1.0,1.0,0.25
+Q081,Single-Article / Further Processing in Sandbox,fixed,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q082,Single-Article / Real-World Testing,fixed,en,pl,bm25,0.0,0.0,0.0,1.0,0.1
+Q083,Single-Article / Duration of Testing,fixed,en,pl,bm25,0.0,0.0,0.0,1.0,0.1111111111111111
+Q084,Single-Article / Informed Consent,fixed,en,pl,bm25,0.0,1.0,1.0,1.0,0.5
+Q085,Single-Article / SMEs & Start-ups,fixed,en,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q086,Single-Article / Microenterprises QMS,fixed,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q087,Single-Article / AI Office,fixed,en,pl,bm25,0.0,0.5,1.0,1.0,0.5
+Q088,Single-Article / AI Board,fixed,en,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q089,Single-Article / Advisory Forum,fixed,en,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q090,Single-Article / Scientific Panel,fixed,en,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q091,Single-Article / National Authorities,fixed,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q092,Single-Article / EU Database,fixed,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q093,Single-Article / Post-Market Monitoring,fixed,en,pl,bm25,0.0,0.0,0.0,1.0,0.1111111111111111
+Q094,Single-Article / Serious Incidents,fixed,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q095,Single-Article / Market Surveillance,fixed,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q096,Single-Article / GPAI Enforcement,fixed,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q097,Single-Article / Access to Source Code,fixed,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q098,Single-Article / Fundamental Rights Authorities,fixed,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q099,Single-Article / Confidentiality,fixed,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q100,Single-Article / Right to Lodge a Complaint,fixed,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q101,Single-Article / Right to Explanation,fixed,en,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q102,Single-Article / Whistleblowers,fixed,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q103,Single-Article / GPAI Alerts,fixed,en,pl,bm25,0.0,1.0,1.0,1.0,0.3333333333333333
+Q104,Single-Article / GPAI Evaluations,fixed,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q105,Single-Article / Voluntary Codes,fixed,en,pl,bm25,0.0,1.0,1.0,1.0,0.3333333333333333
+Q106,Single-Article / Penalties (Prohibited AI),fixed,en,pl,bm25,0.0,0.0,1.0,1.0,0.2
+Q107,Single-Article / Penalties (Other Obligations),fixed,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q108,Single-Article / Penalties (Incorrect Info),fixed,en,pl,bm25,0.0,1.0,1.0,1.0,0.5
+Q109,Single-Article / SME Fines Cap,fixed,en,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q110,Single-Article / Fines on EU Institutions,fixed,en,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q111,Single-Article / Fines on GPAI Providers,fixed,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q112,Single-Article / Legacy Systems,fixed,en,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q113,Single-Article / GPAI Transition,fixed,en,pl,bm25,0.0,0.0,1.0,1.0,0.2
+Q114,Single-Article / Entry into Force & Application,fixed,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q115,Multi-Article / Cross-Chunk,fixed,en,pl,bm25,0.25,0.25,0.25,0.5,1.0
+Q116,Multi-Article / Cross-Chunk,fixed,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q117,Multi-Article / Cross-Chunk,fixed,en,pl,bm25,0.0,1.0,1.0,1.0,0.5
+Q118,Multi-Article / Cross-Chunk,fixed,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q119,Multi-Article / Cross-Chunk,fixed,en,pl,bm25,0.0,0.5,0.5,0.5,0.3333333333333333
+Q120,Multi-Article / Cross-Chunk,fixed,en,pl,bm25,0.0,0.5,0.5,1.0,0.5
+Q121,Multi-Article / Cross-Chunk,fixed,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q122,Multi-Article / Cross-Chunk,fixed,en,pl,bm25,0.0,0.3333333333333333,0.3333333333333333,0.3333333333333333,0.3333333333333333
+Q123,Multi-Article / Cross-Chunk,fixed,en,pl,bm25,0.0,0.0,0.3333333333333333,0.6666666666666666,0.25
+Q124,Multi-Article / Cross-Chunk,fixed,en,pl,bm25,0.0,0.0,0.3333333333333333,1.0,0.25
+Q125,Multi-Article / Cross-Chunk,fixed,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q126,Multi-Article / Cross-Chunk,fixed,en,pl,bm25,0.2,0.4,0.6,0.6,1.0
+Q127,Annex Retrieval,fixed,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q128,Annex Retrieval,fixed,en,pl,bm25,0.0,1.0,1.0,1.0,0.3333333333333333
+Q129,Annex Retrieval,fixed,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q130,Annex Retrieval,fixed,en,pl,bm25,0.0,1.0,1.0,1.0,0.5
+Q131,Annex Retrieval,fixed,en,pl,bm25,0.0,1.0,1.0,1.0,0.5
+Q132,Single-Article / Creditworthiness,fixed,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q133,Single-Article / Insurance Risk,fixed,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q134,Single-Article / Elections,fixed,en,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q135,Single-Article / Emergency Calls,fixed,en,pl,bm25,0.0,0.0,0.0,1.0,0.125
+Q136,Multi-Article / Cross-Chunk,fixed,en,pl,bm25,0.0,0.0,1.0,1.0,0.25
+Q137,Single-Article / Training Data,fixed,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q138,Single-Article / Accuracy Metrics,fixed,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q139,Single-Article / AI Systems for EU Institutions,fixed,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q140,Single-Article / Large-Scale IT Systems,fixed,en,pl,bm25,0.5,0.5,0.5,0.5,1.0
+Q141,Single-Article / Third-Country Agreements,fixed,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q142,Single-Article / Instructions for Use,fixed,en,pl,bm25,0.0,0.0,1.0,1.0,0.25
+Q143,Single-Article / Corrective Actions & Recall,fixed,en,pl,bm25,0.0,0.0,0.5,1.0,0.2
+Q144,Single-Article / Notified Body Appeals,fixed,en,pl,bm25,0.0,1.0,1.0,1.0,0.5
+Q145,Single-Article / Presumption of Conformity,fixed,en,pl,bm25,0.0,1.0,1.0,1.0,0.5
+Q146,Single-Article / Safeguard Procedure,fixed,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q147,Single-Article / Compliant AI Systems Presenting a Risk,fixed,en,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q148,Single-Article / Formal Non-Compliance,fixed,en,pl,bm25,0.0,0.0,0.0,1.0,0.14285714285714285
+Q149,Single-Article / Review and Evaluation,fixed,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q150,Single-Article / Guidelines by Commission,fixed,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q001,Single-Article / Exact Scope,fixed,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q002,Single-Article / Territorial Scope,fixed,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q003,Single-Article / Exclusions,fixed,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q004,Single-Article / Exclusions (R&D),fixed,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q005,Single-Article / Open-Source Exemption,fixed,pl,en,bm25,0.0,0.0,1.0,1.0,0.2
+Q006,Definition / Long Article Chunking,fixed,pl,en,bm25,0.0,0.0,0.0,1.0,0.1
+Q007,Definition / Long Article Chunking,fixed,pl,en,bm25,0.0,1.0,1.0,1.0,0.3333333333333333
+Q008,Definition / Long Article Chunking,fixed,pl,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q009,Definition / Long Article Chunking,fixed,pl,en,bm25,0.0,0.0,0.0,1.0,0.1111111111111111
+Q010,Definition / Long Article Chunking,fixed,pl,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q011,Definition / Long Article Chunking,fixed,pl,en,bm25,0.0,1.0,1.0,1.0,0.3333333333333333
+Q012,Single-Article / AI Literacy,fixed,pl,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q013,Long-Article / Specific Clause,fixed,pl,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q014,Long-Article / Specific Clause,fixed,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q015,Long-Article / Specific Clause,fixed,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q016,Long-Article / Specific Clause,fixed,pl,en,bm25,0.0,1.0,1.0,1.0,0.5
+Q017,Long-Article / Specific Clause,fixed,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q018,Long-Article / Specific Clause,fixed,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q019,Long-Article / Exceptions,fixed,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q020,Long-Article / Procedural Safeguards,fixed,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q021,Cross-Reference / Art & Annex,fixed,pl,en,bm25,0.0,0.0,0.5,0.5,0.25
+Q022,Cross-Reference / Art & Annex,fixed,pl,en,bm25,0.0,0.5,0.5,0.5,0.5
+Q023,Single-Article / Assessment,fixed,pl,en,bm25,0.0,1.0,1.0,1.0,0.3333333333333333
+Q024,Annex Retrieval,fixed,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q025,Annex Retrieval,fixed,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q026,Annex Retrieval,fixed,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q027,Annex Retrieval,fixed,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q028,Annex Retrieval,fixed,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q029,Annex Retrieval,fixed,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q030,Single-Article / Amendment Conditions,fixed,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q031,Single-Article / Risk Management,fixed,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q032,Single-Article / Risk Management,fixed,pl,en,bm25,0.0,0.0,0.0,1.0,0.125
+Q033,Single-Article / Data Governance,fixed,pl,en,bm25,0.0,0.0,1.0,1.0,0.25
+Q034,Single-Article / Bias Mitigation,fixed,pl,en,bm25,0.0,0.0,1.0,1.0,0.25
+Q035,Cross-Reference / Art & Annex,fixed,pl,en,bm25,0.5,0.5,0.5,1.0,1.0
+Q036,Single-Article / Record-Keeping,fixed,pl,en,bm25,0.0,0.0,0.0,1.0,0.125
+Q037,Single-Article / Transparency,fixed,pl,en,bm25,0.0,0.0,0.0,1.0,0.14285714285714285
+Q038,Single-Article / Human Oversight,fixed,pl,en,bm25,0.0,0.0,1.0,1.0,0.2
+Q039,Single-Article / Biometric Oversight,fixed,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q040,Single-Article / Accuracy & Cybersecurity,fixed,pl,en,bm25,0.0,1.0,1.0,1.0,0.3333333333333333
+Q041,Single-Article / Provider Obligations,fixed,pl,en,bm25,0.0,1.0,1.0,1.0,0.3333333333333333
+Q042,Single-Article / QMS,fixed,pl,en,bm25,0.0,0.0,1.0,1.0,0.25
+Q043,Single-Article / Document Keeping,fixed,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q044,Single-Article / Logs Retention,fixed,pl,en,bm25,0.0,0.0,0.5,0.5,0.2
+Q045,Single-Article / Corrective Actions,fixed,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q046,Single-Article / Authorised Representative,fixed,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q047,Single-Article / Importers & Distributors,fixed,pl,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q048,Single-Article / Value Chain Shift,fixed,pl,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q049,Single-Article / Deployer Obligations,fixed,pl,en,bm25,0.0,0.0,1.0,1.0,0.2
+Q050,Single-Article / Workplace Notification,fixed,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q051,Single-Article / Decision Explanation,fixed,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q052,Single-Article / FRIA,fixed,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q053,Single-Article / FRIA Notification,fixed,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q054,Single-Article / Notifying Authorities,fixed,pl,en,bm25,0.5,1.0,1.0,1.0,1.0
+Q055,Single-Article / Subcontracting by Notified Bodies,fixed,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q056,Single-Article / Harmonised Standards,fixed,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q057,Single-Article / Common Specifications,fixed,pl,en,bm25,0.0,0.0,0.0,1.0,0.1
+Q058,Cross-Reference / Art & Annexes,fixed,pl,en,bm25,0.0,0.0,0.0,0.3333333333333333,0.1111111111111111
+Q059,Single-Article / Re-assessment,fixed,pl,en,bm25,0.0,0.0,0.0,1.0,0.1111111111111111
+Q060,Single-Article / Certificates,fixed,pl,en,bm25,0.0,0.0,0.0,1.0,0.1111111111111111
+Q061,Single-Article / Derogation,fixed,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q062,Cross-Reference / Art & Annex,fixed,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q063,Single-Article / CE Marking,fixed,pl,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q064,Cross-Reference / Art & Annex,fixed,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q065,Single-Article / Direct Interaction,fixed,pl,en,bm25,0.0,0.0,0.0,1.0,0.16666666666666666
+Q066,Single-Article / Synthetic Content,fixed,pl,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q067,Single-Article / Emotion & Biometric Cat.,fixed,pl,en,bm25,0.0,0.0,0.0,1.0,0.16666666666666666
+Q068,Single-Article / Deepfakes & Public Text,fixed,pl,en,bm25,0.0,0.0,0.0,1.0,0.16666666666666666
+Q069,Single-Article / Timing & Accessibility,fixed,pl,en,bm25,0.0,1.0,1.0,1.0,0.5
+Q070,Single-Article / Thresholds,fixed,pl,en,bm25,0.0,1.0,1.0,1.0,0.3333333333333333
+Q071,Cross-Reference / Art & Annex,fixed,pl,en,bm25,0.3333333333333333,1.0,1.0,1.0,1.0
+Q072,Single-Article / Reassessment,fixed,pl,en,bm25,0.0,1.0,1.0,1.0,0.5
+Q073,Cross-Reference / Art & Annexes,fixed,pl,en,bm25,0.0,0.6666666666666666,0.6666666666666666,1.0,0.5
+Q074,Single-Article / Copyright & Training Summary,fixed,pl,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q075,Single-Article / Open-Source GPAI,fixed,pl,en,bm25,0.0,0.0,1.0,1.0,0.25
+Q076,Single-Article / GPAI Representative,fixed,pl,en,bm25,0.0,0.0,1.0,1.0,0.25
+Q077,Single-Article / Systemic Risk Obligations,fixed,pl,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q078,Single-Article / Codes of Practice,fixed,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q079,Single-Article / Regulatory Sandboxes,fixed,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q080,Single-Article / Sandbox Access & Fees,fixed,pl,en,bm25,0.0,1.0,1.0,1.0,0.3333333333333333
+Q081,Single-Article / Further Processing in Sandbox,fixed,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q082,Single-Article / Real-World Testing,fixed,pl,en,bm25,0.0,0.0,0.0,1.0,0.1111111111111111
+Q083,Single-Article / Duration of Testing,fixed,pl,en,bm25,0.0,0.0,0.0,1.0,0.1111111111111111
+Q084,Single-Article / Informed Consent,fixed,pl,en,bm25,0.0,0.0,1.0,1.0,0.2
+Q085,Single-Article / SMEs & Start-ups,fixed,pl,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q086,Single-Article / Microenterprises QMS,fixed,pl,en,bm25,0.0,0.0,0.0,1.0,0.1
+Q087,Single-Article / AI Office,fixed,pl,en,bm25,0.5,1.0,1.0,1.0,1.0
+Q088,Single-Article / AI Board,fixed,pl,en,bm25,0.0,1.0,1.0,1.0,0.5
+Q089,Single-Article / Advisory Forum,fixed,pl,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q090,Single-Article / Scientific Panel,fixed,pl,en,bm25,0.0,0.0,0.0,1.0,0.125
+Q091,Single-Article / National Authorities,fixed,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q092,Single-Article / EU Database,fixed,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q093,Single-Article / Post-Market Monitoring,fixed,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q094,Single-Article / Serious Incidents,fixed,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q095,Single-Article / Market Surveillance,fixed,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q096,Single-Article / GPAI Enforcement,fixed,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q097,Single-Article / Access to Source Code,fixed,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q098,Single-Article / Fundamental Rights Authorities,fixed,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q099,Single-Article / Confidentiality,fixed,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q100,Single-Article / Right to Lodge a Complaint,fixed,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q101,Single-Article / Right to Explanation,fixed,pl,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q102,Single-Article / Whistleblowers,fixed,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q103,Single-Article / GPAI Alerts,fixed,pl,en,bm25,0.0,0.0,1.0,1.0,0.25
+Q104,Single-Article / GPAI Evaluations,fixed,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q105,Single-Article / Voluntary Codes,fixed,pl,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q106,Single-Article / Penalties (Prohibited AI),fixed,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q107,Single-Article / Penalties (Other Obligations),fixed,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q108,Single-Article / Penalties (Incorrect Info),fixed,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q109,Single-Article / SME Fines Cap,fixed,pl,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q110,Single-Article / Fines on EU Institutions,fixed,pl,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q111,Single-Article / Fines on GPAI Providers,fixed,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q112,Single-Article / Legacy Systems,fixed,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q113,Single-Article / GPAI Transition,fixed,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q114,Single-Article / Entry into Force & Application,fixed,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q115,Multi-Article / Cross-Chunk,fixed,pl,en,bm25,0.0,0.25,0.25,0.5,0.3333333333333333
+Q116,Multi-Article / Cross-Chunk,fixed,pl,en,bm25,0.0,0.25,0.25,0.25,0.3333333333333333
+Q117,Multi-Article / Cross-Chunk,fixed,pl,en,bm25,0.5,1.0,1.0,1.0,1.0
+Q118,Multi-Article / Cross-Chunk,fixed,pl,en,bm25,0.0,0.25,0.5,0.75,0.5
+Q119,Multi-Article / Cross-Chunk,fixed,pl,en,bm25,0.0,0.0,0.5,1.0,0.2
+Q120,Multi-Article / Cross-Chunk,fixed,pl,en,bm25,0.0,0.25,0.5,0.75,0.5
+Q121,Multi-Article / Cross-Chunk,fixed,pl,en,bm25,0.0,0.6666666666666666,0.6666666666666666,1.0,0.5
+Q122,Multi-Article / Cross-Chunk,fixed,pl,en,bm25,0.0,0.3333333333333333,0.3333333333333333,0.6666666666666666,0.3333333333333333
+Q123,Multi-Article / Cross-Chunk,fixed,pl,en,bm25,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.6666666666666666,1.0
+Q124,Multi-Article / Cross-Chunk,fixed,pl,en,bm25,0.0,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.3333333333333333
+Q125,Multi-Article / Cross-Chunk,fixed,pl,en,bm25,0.0,0.0,0.5,0.5,0.2
+Q126,Multi-Article / Cross-Chunk,fixed,pl,en,bm25,0.0,0.4,0.6,0.8,0.5
+Q127,Annex Retrieval,fixed,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q128,Annex Retrieval,fixed,pl,en,bm25,0.0,1.0,1.0,1.0,0.5
+Q129,Annex Retrieval,fixed,pl,en,bm25,0.0,0.0,0.0,1.0,0.1111111111111111
+Q130,Annex Retrieval,fixed,pl,en,bm25,0.0,1.0,1.0,1.0,0.3333333333333333
+Q131,Annex Retrieval,fixed,pl,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q132,Single-Article / Creditworthiness,fixed,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q133,Single-Article / Insurance Risk,fixed,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q134,Single-Article / Elections,fixed,pl,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q135,Single-Article / Emergency Calls,fixed,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q136,Multi-Article / Cross-Chunk,fixed,pl,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q137,Single-Article / Training Data,fixed,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q138,Single-Article / Accuracy Metrics,fixed,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q139,Single-Article / AI Systems for EU Institutions,fixed,pl,en,bm25,0.0,0.0,0.5,0.5,0.25
+Q140,Single-Article / Large-Scale IT Systems,fixed,pl,en,bm25,0.0,0.0,0.0,0.5,0.125
+Q141,Single-Article / Third-Country Agreements,fixed,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q142,Single-Article / Instructions for Use,fixed,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q143,Single-Article / Corrective Actions & Recall,fixed,pl,en,bm25,0.0,0.0,0.0,1.0,0.16666666666666666
+Q144,Single-Article / Notified Body Appeals,fixed,pl,en,bm25,0.0,0.0,0.0,1.0,0.125
+Q145,Single-Article / Presumption of Conformity,fixed,pl,en,bm25,0.0,1.0,1.0,1.0,0.5
+Q146,Single-Article / Safeguard Procedure,fixed,pl,en,bm25,0.0,0.0,0.0,1.0,0.1111111111111111
+Q147,Single-Article / Compliant AI Systems Presenting a Risk,fixed,pl,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q148,Single-Article / Formal Non-Compliance,fixed,pl,en,bm25,0.0,1.0,1.0,1.0,0.3333333333333333
+Q149,Single-Article / Review and Evaluation,fixed,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q150,Single-Article / Guidelines by Commission,fixed,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q001,Single-Article / Exact Scope,fixed,pl,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q002,Single-Article / Territorial Scope,fixed,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q003,Single-Article / Exclusions,fixed,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q004,Single-Article / Exclusions (R&D),fixed,pl,pl,bm25,0.0,1.0,1.0,1.0,0.5
+Q005,Single-Article / Open-Source Exemption,fixed,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q006,Definition / Long Article Chunking,fixed,pl,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q007,Definition / Long Article Chunking,fixed,pl,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q008,Definition / Long Article Chunking,fixed,pl,pl,bm25,0.0,1.0,1.0,1.0,0.3333333333333333
+Q009,Definition / Long Article Chunking,fixed,pl,pl,bm25,0.0,1.0,1.0,1.0,0.5
+Q010,Definition / Long Article Chunking,fixed,pl,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q011,Definition / Long Article Chunking,fixed,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q012,Single-Article / AI Literacy,fixed,pl,pl,bm25,0.0,0.0,1.0,1.0,0.25
+Q013,Long-Article / Specific Clause,fixed,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q014,Long-Article / Specific Clause,fixed,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q015,Long-Article / Specific Clause,fixed,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q016,Long-Article / Specific Clause,fixed,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q017,Long-Article / Specific Clause,fixed,pl,pl,bm25,0.0,0.0,1.0,1.0,0.25
+Q018,Long-Article / Specific Clause,fixed,pl,pl,bm25,0.0,1.0,1.0,1.0,0.5
+Q019,Long-Article / Exceptions,fixed,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q020,Long-Article / Procedural Safeguards,fixed,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q021,Cross-Reference / Art & Annex,fixed,pl,pl,bm25,0.5,0.5,0.5,0.5,1.0
+Q022,Cross-Reference / Art & Annex,fixed,pl,pl,bm25,0.0,0.5,0.5,0.5,0.5
+Q023,Single-Article / Assessment,fixed,pl,pl,bm25,0.0,0.0,1.0,1.0,0.25
+Q024,Annex Retrieval,fixed,pl,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q025,Annex Retrieval,fixed,pl,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q026,Annex Retrieval,fixed,pl,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q027,Annex Retrieval,fixed,pl,pl,bm25,0.0,1.0,1.0,1.0,0.3333333333333333
+Q028,Annex Retrieval,fixed,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q029,Annex Retrieval,fixed,pl,pl,bm25,0.0,1.0,1.0,1.0,0.5
+Q030,Single-Article / Amendment Conditions,fixed,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q031,Single-Article / Risk Management,fixed,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q032,Single-Article / Risk Management,fixed,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q033,Single-Article / Data Governance,fixed,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q034,Single-Article / Bias Mitigation,fixed,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q035,Cross-Reference / Art & Annex,fixed,pl,pl,bm25,0.5,0.5,0.5,0.5,1.0
+Q036,Single-Article / Record-Keeping,fixed,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q037,Single-Article / Transparency,fixed,pl,pl,bm25,0.0,1.0,1.0,1.0,0.3333333333333333
+Q038,Single-Article / Human Oversight,fixed,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q039,Single-Article / Biometric Oversight,fixed,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q040,Single-Article / Accuracy & Cybersecurity,fixed,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q041,Single-Article / Provider Obligations,fixed,pl,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q042,Single-Article / QMS,fixed,pl,pl,bm25,0.0,1.0,1.0,1.0,0.5
+Q043,Single-Article / Document Keeping,fixed,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q044,Single-Article / Logs Retention,fixed,pl,pl,bm25,0.5,1.0,1.0,1.0,1.0
+Q045,Single-Article / Corrective Actions,fixed,pl,pl,bm25,0.0,0.0,1.0,1.0,0.25
+Q046,Single-Article / Authorised Representative,fixed,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q047,Single-Article / Importers & Distributors,fixed,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q048,Single-Article / Value Chain Shift,fixed,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q049,Single-Article / Deployer Obligations,fixed,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q050,Single-Article / Workplace Notification,fixed,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q051,Single-Article / Decision Explanation,fixed,pl,pl,bm25,0.0,0.0,1.0,1.0,0.2
+Q052,Single-Article / FRIA,fixed,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q053,Single-Article / FRIA Notification,fixed,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q054,Single-Article / Notifying Authorities,fixed,pl,pl,bm25,0.5,0.5,1.0,1.0,1.0
+Q055,Single-Article / Subcontracting by Notified Bodies,fixed,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q056,Single-Article / Harmonised Standards,fixed,pl,pl,bm25,0.0,0.0,0.0,1.0,0.16666666666666666
+Q057,Single-Article / Common Specifications,fixed,pl,pl,bm25,0.0,0.0,1.0,1.0,0.25
+Q058,Cross-Reference / Art & Annexes,fixed,pl,pl,bm25,0.0,0.3333333333333333,0.3333333333333333,0.6666666666666666,0.5
+Q059,Single-Article / Re-assessment,fixed,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q060,Single-Article / Certificates,fixed,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q061,Single-Article / Derogation,fixed,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q062,Cross-Reference / Art & Annex,fixed,pl,pl,bm25,0.5,1.0,1.0,1.0,1.0
+Q063,Single-Article / CE Marking,fixed,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q064,Cross-Reference / Art & Annex,fixed,pl,pl,bm25,0.5,0.5,0.5,0.5,1.0
+Q065,Single-Article / Direct Interaction,fixed,pl,pl,bm25,0.0,1.0,1.0,1.0,0.5
+Q066,Single-Article / Synthetic Content,fixed,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q067,Single-Article / Emotion & Biometric Cat.,fixed,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q068,Single-Article / Deepfakes & Public Text,fixed,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q069,Single-Article / Timing & Accessibility,fixed,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q070,Single-Article / Thresholds,fixed,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q071,Cross-Reference / Art & Annex,fixed,pl,pl,bm25,0.3333333333333333,0.6666666666666666,0.6666666666666666,1.0,1.0
+Q072,Single-Article / Reassessment,fixed,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q073,Cross-Reference / Art & Annexes,fixed,pl,pl,bm25,0.3333333333333333,0.3333333333333333,0.6666666666666666,1.0,1.0
+Q074,Single-Article / Copyright & Training Summary,fixed,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q075,Single-Article / Open-Source GPAI,fixed,pl,pl,bm25,0.0,0.0,0.0,1.0,0.125
+Q076,Single-Article / GPAI Representative,fixed,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q077,Single-Article / Systemic Risk Obligations,fixed,pl,pl,bm25,0.0,1.0,1.0,1.0,0.3333333333333333
+Q078,Single-Article / Codes of Practice,fixed,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q079,Single-Article / Regulatory Sandboxes,fixed,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q080,Single-Article / Sandbox Access & Fees,fixed,pl,pl,bm25,0.0,1.0,1.0,1.0,0.5
+Q081,Single-Article / Further Processing in Sandbox,fixed,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q082,Single-Article / Real-World Testing,fixed,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q083,Single-Article / Duration of Testing,fixed,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q084,Single-Article / Informed Consent,fixed,pl,pl,bm25,0.0,1.0,1.0,1.0,0.3333333333333333
+Q085,Single-Article / SMEs & Start-ups,fixed,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q086,Single-Article / Microenterprises QMS,fixed,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q087,Single-Article / AI Office,fixed,pl,pl,bm25,0.5,0.5,0.5,0.5,1.0
+Q088,Single-Article / AI Board,fixed,pl,pl,bm25,0.5,1.0,1.0,1.0,1.0
+Q089,Single-Article / Advisory Forum,fixed,pl,pl,bm25,0.0,1.0,1.0,1.0,0.5
+Q090,Single-Article / Scientific Panel,fixed,pl,pl,bm25,0.0,1.0,1.0,1.0,0.5
+Q091,Single-Article / National Authorities,fixed,pl,pl,bm25,0.0,1.0,1.0,1.0,0.5
+Q092,Single-Article / EU Database,fixed,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q093,Single-Article / Post-Market Monitoring,fixed,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q094,Single-Article / Serious Incidents,fixed,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q095,Single-Article / Market Surveillance,fixed,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q096,Single-Article / GPAI Enforcement,fixed,pl,pl,bm25,0.5,1.0,1.0,1.0,1.0
+Q097,Single-Article / Access to Source Code,fixed,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q098,Single-Article / Fundamental Rights Authorities,fixed,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q099,Single-Article / Confidentiality,fixed,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q100,Single-Article / Right to Lodge a Complaint,fixed,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q101,Single-Article / Right to Explanation,fixed,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q102,Single-Article / Whistleblowers,fixed,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q103,Single-Article / GPAI Alerts,fixed,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q104,Single-Article / GPAI Evaluations,fixed,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q105,Single-Article / Voluntary Codes,fixed,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q106,Single-Article / Penalties (Prohibited AI),fixed,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q107,Single-Article / Penalties (Other Obligations),fixed,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q108,Single-Article / Penalties (Incorrect Info),fixed,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q109,Single-Article / SME Fines Cap,fixed,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q110,Single-Article / Fines on EU Institutions,fixed,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q111,Single-Article / Fines on GPAI Providers,fixed,pl,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q112,Single-Article / Legacy Systems,fixed,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q113,Single-Article / GPAI Transition,fixed,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q114,Single-Article / Entry into Force & Application,fixed,pl,pl,bm25,0.0,0.0,0.0,1.0,0.14285714285714285
+Q115,Multi-Article / Cross-Chunk,fixed,pl,pl,bm25,0.25,0.25,0.25,0.25,1.0
+Q116,Multi-Article / Cross-Chunk,fixed,pl,pl,bm25,0.25,0.25,0.5,1.0,1.0
+Q117,Multi-Article / Cross-Chunk,fixed,pl,pl,bm25,0.5,0.5,0.5,0.5,1.0
+Q118,Multi-Article / Cross-Chunk,fixed,pl,pl,bm25,0.0,0.0,0.25,0.5,0.2
+Q119,Multi-Article / Cross-Chunk,fixed,pl,pl,bm25,0.5,0.5,0.5,0.5,1.0
+Q120,Multi-Article / Cross-Chunk,fixed,pl,pl,bm25,0.25,0.5,0.5,0.75,1.0
+Q121,Multi-Article / Cross-Chunk,fixed,pl,pl,bm25,0.3333333333333333,0.6666666666666666,1.0,1.0,1.0
+Q122,Multi-Article / Cross-Chunk,fixed,pl,pl,bm25,0.0,0.3333333333333333,0.3333333333333333,0.3333333333333333,0.3333333333333333
+Q123,Multi-Article / Cross-Chunk,fixed,pl,pl,bm25,0.3333333333333333,0.3333333333333333,0.3333333333333333,1.0,1.0
+Q124,Multi-Article / Cross-Chunk,fixed,pl,pl,bm25,0.3333333333333333,0.3333333333333333,0.6666666666666666,1.0,1.0
+Q125,Multi-Article / Cross-Chunk,fixed,pl,pl,bm25,0.5,0.5,0.5,1.0,1.0
+Q126,Multi-Article / Cross-Chunk,fixed,pl,pl,bm25,0.4,0.6,0.8,0.8,1.0
+Q127,Annex Retrieval,fixed,pl,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q128,Annex Retrieval,fixed,pl,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q129,Annex Retrieval,fixed,pl,pl,bm25,0.0,0.0,0.0,1.0,0.16666666666666666
+Q130,Annex Retrieval,fixed,pl,pl,bm25,0.0,0.0,1.0,1.0,0.2
+Q131,Annex Retrieval,fixed,pl,pl,bm25,0.0,1.0,1.0,1.0,0.5
+Q132,Single-Article / Creditworthiness,fixed,pl,pl,bm25,0.0,1.0,1.0,1.0,0.5
+Q133,Single-Article / Insurance Risk,fixed,pl,pl,bm25,0.0,0.0,0.0,1.0,0.16666666666666666
+Q134,Single-Article / Elections,fixed,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q135,Single-Article / Emergency Calls,fixed,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q136,Multi-Article / Cross-Chunk,fixed,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q137,Single-Article / Training Data,fixed,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q138,Single-Article / Accuracy Metrics,fixed,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q139,Single-Article / AI Systems for EU Institutions,fixed,pl,pl,bm25,0.0,0.5,0.5,1.0,0.5
+Q140,Single-Article / Large-Scale IT Systems,fixed,pl,pl,bm25,0.5,1.0,1.0,1.0,1.0
+Q141,Single-Article / Third-Country Agreements,fixed,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q142,Single-Article / Instructions for Use,fixed,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q143,Single-Article / Corrective Actions & Recall,fixed,pl,pl,bm25,0.0,0.0,0.0,0.5,0.14285714285714285
+Q144,Single-Article / Notified Body Appeals,fixed,pl,pl,bm25,0.0,1.0,1.0,1.0,0.5
+Q145,Single-Article / Presumption of Conformity,fixed,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q146,Single-Article / Safeguard Procedure,fixed,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q147,Single-Article / Compliant AI Systems Presenting a Risk,fixed,pl,pl,bm25,0.0,1.0,1.0,1.0,0.5
+Q148,Single-Article / Formal Non-Compliance,fixed,pl,pl,bm25,0.0,0.0,1.0,1.0,0.25
+Q149,Single-Article / Review and Evaluation,fixed,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q150,Single-Article / Guidelines by Commission,fixed,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q001,Single-Article / Exact Scope,article,en,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q002,Single-Article / Territorial Scope,article,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q003,Single-Article / Exclusions,article,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q004,Single-Article / Exclusions (R&D),article,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q005,Single-Article / Open-Source Exemption,article,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q006,Definition / Long Article Chunking,article,en,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q007,Definition / Long Article Chunking,article,en,en,bm25,0.0,0.0,1.0,1.0,0.25
+Q008,Definition / Long Article Chunking,article,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q009,Definition / Long Article Chunking,article,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q010,Definition / Long Article Chunking,article,en,en,bm25,0.0,0.0,1.0,1.0,0.2
+Q011,Definition / Long Article Chunking,article,en,en,bm25,0.0,1.0,1.0,1.0,0.3333333333333333
+Q012,Single-Article / AI Literacy,article,en,en,bm25,0.0,1.0,1.0,1.0,0.5
+Q013,Long-Article / Specific Clause,article,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q014,Long-Article / Specific Clause,article,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q015,Long-Article / Specific Clause,article,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q016,Long-Article / Specific Clause,article,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q017,Long-Article / Specific Clause,article,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q018,Long-Article / Specific Clause,article,en,en,bm25,0.0,1.0,1.0,1.0,0.5
+Q019,Long-Article / Exceptions,article,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q020,Long-Article / Procedural Safeguards,article,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q021,Cross-Reference / Art & Annex,article,en,en,bm25,0.5,0.5,0.5,0.5,1.0
+Q022,Cross-Reference / Art & Annex,article,en,en,bm25,0.5,0.5,0.5,0.5,1.0
+Q023,Single-Article / Assessment,article,en,en,bm25,0.0,1.0,1.0,1.0,0.5
+Q024,Annex Retrieval,article,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q025,Annex Retrieval,article,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q026,Annex Retrieval,article,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q027,Annex Retrieval,article,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q028,Annex Retrieval,article,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q029,Annex Retrieval,article,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q030,Single-Article / Amendment Conditions,article,en,en,bm25,0.0,1.0,1.0,1.0,0.5
+Q031,Single-Article / Risk Management,article,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q032,Single-Article / Risk Management,article,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q033,Single-Article / Data Governance,article,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q034,Single-Article / Bias Mitigation,article,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q035,Cross-Reference / Art & Annex,article,en,en,bm25,0.5,0.5,1.0,1.0,1.0
+Q036,Single-Article / Record-Keeping,article,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q037,Single-Article / Transparency,article,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q038,Single-Article / Human Oversight,article,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q039,Single-Article / Biometric Oversight,article,en,en,bm25,0.0,1.0,1.0,1.0,0.5
+Q040,Single-Article / Accuracy & Cybersecurity,article,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q041,Single-Article / Provider Obligations,article,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q042,Single-Article / QMS,article,en,en,bm25,0.0,1.0,1.0,1.0,0.3333333333333333
+Q043,Single-Article / Document Keeping,article,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q044,Single-Article / Logs Retention,article,en,en,bm25,0.5,1.0,1.0,1.0,1.0
+Q045,Single-Article / Corrective Actions,article,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q046,Single-Article / Authorised Representative,article,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q047,Single-Article / Importers & Distributors,article,en,en,bm25,0.5,1.0,1.0,1.0,1.0
+Q048,Single-Article / Value Chain Shift,article,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q049,Single-Article / Deployer Obligations,article,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q050,Single-Article / Workplace Notification,article,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q051,Single-Article / Decision Explanation,article,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q052,Single-Article / FRIA,article,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q053,Single-Article / FRIA Notification,article,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q054,Single-Article / Notifying Authorities,article,en,en,bm25,0.0,0.0,0.5,1.0,0.25
+Q055,Single-Article / Subcontracting by Notified Bodies,article,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q056,Single-Article / Harmonised Standards,article,en,en,bm25,0.0,1.0,1.0,1.0,0.3333333333333333
+Q057,Single-Article / Common Specifications,article,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q058,Cross-Reference / Art & Annexes,article,en,en,bm25,0.3333333333333333,0.3333333333333333,0.3333333333333333,1.0,1.0
+Q059,Single-Article / Re-assessment,article,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q060,Single-Article / Certificates,article,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q061,Single-Article / Derogation,article,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q062,Cross-Reference / Art & Annex,article,en,en,bm25,0.5,1.0,1.0,1.0,1.0
+Q063,Single-Article / CE Marking,article,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q064,Cross-Reference / Art & Annex,article,en,en,bm25,0.5,0.5,0.5,0.5,1.0
+Q065,Single-Article / Direct Interaction,article,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q066,Single-Article / Synthetic Content,article,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q067,Single-Article / Emotion & Biometric Cat.,article,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q068,Single-Article / Deepfakes & Public Text,article,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q069,Single-Article / Timing & Accessibility,article,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q070,Single-Article / Thresholds,article,en,en,bm25,0.0,1.0,1.0,1.0,0.5
+Q071,Cross-Reference / Art & Annex,article,en,en,bm25,0.3333333333333333,0.6666666666666666,0.6666666666666666,1.0,1.0
+Q072,Single-Article / Reassessment,article,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q073,Cross-Reference / Art & Annexes,article,en,en,bm25,0.3333333333333333,0.6666666666666666,0.6666666666666666,1.0,1.0
+Q074,Single-Article / Copyright & Training Summary,article,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q075,Single-Article / Open-Source GPAI,article,en,en,bm25,0.0,1.0,1.0,1.0,0.3333333333333333
+Q076,Single-Article / GPAI Representative,article,en,en,bm25,0.0,1.0,1.0,1.0,0.5
+Q077,Single-Article / Systemic Risk Obligations,article,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q078,Single-Article / Codes of Practice,article,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q079,Single-Article / Regulatory Sandboxes,article,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q080,Single-Article / Sandbox Access & Fees,article,en,en,bm25,0.0,1.0,1.0,1.0,0.5
+Q081,Single-Article / Further Processing in Sandbox,article,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q082,Single-Article / Real-World Testing,article,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q083,Single-Article / Duration of Testing,article,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q084,Single-Article / Informed Consent,article,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q085,Single-Article / SMEs & Start-ups,article,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q086,Single-Article / Microenterprises QMS,article,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q087,Single-Article / AI Office,article,en,en,bm25,0.0,0.5,0.5,0.5,0.3333333333333333
+Q088,Single-Article / AI Board,article,en,en,bm25,0.5,0.5,1.0,1.0,1.0
+Q089,Single-Article / Advisory Forum,article,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q090,Single-Article / Scientific Panel,article,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q091,Single-Article / National Authorities,article,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q092,Single-Article / EU Database,article,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q093,Single-Article / Post-Market Monitoring,article,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q094,Single-Article / Serious Incidents,article,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q095,Single-Article / Market Surveillance,article,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q096,Single-Article / GPAI Enforcement,article,en,en,bm25,0.5,0.5,1.0,1.0,1.0
+Q097,Single-Article / Access to Source Code,article,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q098,Single-Article / Fundamental Rights Authorities,article,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q099,Single-Article / Confidentiality,article,en,en,bm25,0.0,0.0,1.0,1.0,0.25
+Q100,Single-Article / Right to Lodge a Complaint,article,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q101,Single-Article / Right to Explanation,article,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q102,Single-Article / Whistleblowers,article,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q103,Single-Article / GPAI Alerts,article,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q104,Single-Article / GPAI Evaluations,article,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q105,Single-Article / Voluntary Codes,article,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q106,Single-Article / Penalties (Prohibited AI),article,en,en,bm25,0.0,1.0,1.0,1.0,0.5
+Q107,Single-Article / Penalties (Other Obligations),article,en,en,bm25,0.0,1.0,1.0,1.0,0.5
+Q108,Single-Article / Penalties (Incorrect Info),article,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q109,Single-Article / SME Fines Cap,article,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q110,Single-Article / Fines on EU Institutions,article,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q111,Single-Article / Fines on GPAI Providers,article,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q112,Single-Article / Legacy Systems,article,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q113,Single-Article / GPAI Transition,article,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q114,Single-Article / Entry into Force & Application,article,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q115,Multi-Article / Cross-Chunk,article,en,en,bm25,0.25,0.25,0.5,0.5,1.0
+Q116,Multi-Article / Cross-Chunk,article,en,en,bm25,0.25,0.5,0.75,1.0,1.0
+Q117,Multi-Article / Cross-Chunk,article,en,en,bm25,0.5,1.0,1.0,1.0,1.0
+Q118,Multi-Article / Cross-Chunk,article,en,en,bm25,0.25,0.75,1.0,1.0,1.0
+Q119,Multi-Article / Cross-Chunk,article,en,en,bm25,0.0,0.5,0.5,0.5,0.5
+Q120,Multi-Article / Cross-Chunk,article,en,en,bm25,0.25,0.5,0.5,1.0,1.0
+Q121,Multi-Article / Cross-Chunk,article,en,en,bm25,0.3333333333333333,0.6666666666666666,0.6666666666666666,1.0,1.0
+Q122,Multi-Article / Cross-Chunk,article,en,en,bm25,0.3333333333333333,1.0,1.0,1.0,1.0
+Q123,Multi-Article / Cross-Chunk,article,en,en,bm25,0.3333333333333333,0.3333333333333333,0.6666666666666666,1.0,1.0
+Q124,Multi-Article / Cross-Chunk,article,en,en,bm25,0.3333333333333333,0.6666666666666666,1.0,1.0,1.0
+Q125,Multi-Article / Cross-Chunk,article,en,en,bm25,0.5,1.0,1.0,1.0,1.0
+Q126,Multi-Article / Cross-Chunk,article,en,en,bm25,0.2,0.6,0.8,0.8,1.0
+Q127,Annex Retrieval,article,en,en,bm25,0.0,0.0,0.5,0.5,0.25
+Q128,Annex Retrieval,article,en,en,bm25,0.0,0.0,0.0,1.0,0.125
+Q129,Annex Retrieval,article,en,en,bm25,0.0,1.0,1.0,1.0,0.5
+Q130,Annex Retrieval,article,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q131,Annex Retrieval,article,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q132,Single-Article / Creditworthiness,article,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q133,Single-Article / Insurance Risk,article,en,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q134,Single-Article / Elections,article,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q135,Single-Article / Emergency Calls,article,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q136,Multi-Article / Cross-Chunk,article,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q137,Single-Article / Training Data,article,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q138,Single-Article / Accuracy Metrics,article,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q139,Single-Article / AI Systems for EU Institutions,article,en,en,bm25,0.5,1.0,1.0,1.0,1.0
+Q140,Single-Article / Large-Scale IT Systems,article,en,en,bm25,0.5,1.0,1.0,1.0,1.0
+Q141,Single-Article / Third-Country Agreements,article,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q142,Single-Article / Instructions for Use,article,en,en,bm25,0.0,1.0,1.0,1.0,0.5
+Q143,Single-Article / Corrective Actions & Recall,article,en,en,bm25,0.5,1.0,1.0,1.0,1.0
+Q144,Single-Article / Notified Body Appeals,article,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q145,Single-Article / Presumption of Conformity,article,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q146,Single-Article / Safeguard Procedure,article,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q147,Single-Article / Compliant AI Systems Presenting a Risk,article,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q148,Single-Article / Formal Non-Compliance,article,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q149,Single-Article / Review and Evaluation,article,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q150,Single-Article / Guidelines by Commission,article,en,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q001,Single-Article / Exact Scope,article,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q002,Single-Article / Territorial Scope,article,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q003,Single-Article / Exclusions,article,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q004,Single-Article / Exclusions (R&D),article,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q005,Single-Article / Open-Source Exemption,article,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q006,Definition / Long Article Chunking,article,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q007,Definition / Long Article Chunking,article,en,pl,bm25,0.0,1.0,1.0,1.0,0.5
+Q008,Definition / Long Article Chunking,article,en,pl,bm25,0.0,0.0,0.0,1.0,0.1111111111111111
+Q009,Definition / Long Article Chunking,article,en,pl,bm25,0.0,0.0,0.0,1.0,0.16666666666666666
+Q010,Definition / Long Article Chunking,article,en,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q011,Definition / Long Article Chunking,article,en,pl,bm25,0.0,0.0,1.0,1.0,0.2
+Q012,Single-Article / AI Literacy,article,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q013,Long-Article / Specific Clause,article,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q014,Long-Article / Specific Clause,article,en,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q015,Long-Article / Specific Clause,article,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q016,Long-Article / Specific Clause,article,en,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q017,Long-Article / Specific Clause,article,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q018,Long-Article / Specific Clause,article,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q019,Long-Article / Exceptions,article,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q020,Long-Article / Procedural Safeguards,article,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q021,Cross-Reference / Art & Annex,article,en,pl,bm25,0.0,0.0,0.5,0.5,0.25
+Q022,Cross-Reference / Art & Annex,article,en,pl,bm25,0.0,0.0,0.5,0.5,0.2
+Q023,Single-Article / Assessment,article,en,pl,bm25,0.0,1.0,1.0,1.0,0.5
+Q024,Annex Retrieval,article,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q025,Annex Retrieval,article,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q026,Annex Retrieval,article,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q027,Annex Retrieval,article,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q028,Annex Retrieval,article,en,pl,bm25,0.0,0.0,1.0,1.0,0.25
+Q029,Annex Retrieval,article,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q030,Single-Article / Amendment Conditions,article,en,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q031,Single-Article / Risk Management,article,en,pl,bm25,0.0,0.0,0.0,1.0,0.1111111111111111
+Q032,Single-Article / Risk Management,article,en,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q033,Single-Article / Data Governance,article,en,pl,bm25,0.0,0.0,1.0,1.0,0.25
+Q034,Single-Article / Bias Mitigation,article,en,pl,bm25,0.0,0.0,1.0,1.0,0.25
+Q035,Cross-Reference / Art & Annex,article,en,pl,bm25,0.5,1.0,1.0,1.0,1.0
+Q036,Single-Article / Record-Keeping,article,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q037,Single-Article / Transparency,article,en,pl,bm25,0.0,0.0,0.0,1.0,0.1111111111111111
+Q038,Single-Article / Human Oversight,article,en,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q039,Single-Article / Biometric Oversight,article,en,pl,bm25,0.0,1.0,1.0,1.0,0.3333333333333333
+Q040,Single-Article / Accuracy & Cybersecurity,article,en,pl,bm25,0.0,0.0,0.0,1.0,0.14285714285714285
+Q041,Single-Article / Provider Obligations,article,en,pl,bm25,0.0,0.0,0.0,1.0,0.16666666666666666
+Q042,Single-Article / QMS,article,en,pl,bm25,0.0,0.0,0.0,1.0,0.16666666666666666
+Q043,Single-Article / Document Keeping,article,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q044,Single-Article / Logs Retention,article,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q045,Single-Article / Corrective Actions,article,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q046,Single-Article / Authorised Representative,article,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q047,Single-Article / Importers & Distributors,article,en,pl,bm25,0.5,0.5,1.0,1.0,1.0
+Q048,Single-Article / Value Chain Shift,article,en,pl,bm25,0.0,0.0,0.0,1.0,0.16666666666666666
+Q049,Single-Article / Deployer Obligations,article,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q050,Single-Article / Workplace Notification,article,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q051,Single-Article / Decision Explanation,article,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q052,Single-Article / FRIA,article,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q053,Single-Article / FRIA Notification,article,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q054,Single-Article / Notifying Authorities,article,en,pl,bm25,0.0,0.0,0.0,0.5,0.1111111111111111
+Q055,Single-Article / Subcontracting by Notified Bodies,article,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q056,Single-Article / Harmonised Standards,article,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q057,Single-Article / Common Specifications,article,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q058,Cross-Reference / Art & Annexes,article,en,pl,bm25,0.0,0.0,0.0,0.6666666666666666,0.14285714285714285
+Q059,Single-Article / Re-assessment,article,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q060,Single-Article / Certificates,article,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q061,Single-Article / Derogation,article,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q062,Cross-Reference / Art & Annex,article,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q063,Single-Article / CE Marking,article,en,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q064,Cross-Reference / Art & Annex,article,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q065,Single-Article / Direct Interaction,article,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q066,Single-Article / Synthetic Content,article,en,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q067,Single-Article / Emotion & Biometric Cat.,article,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q068,Single-Article / Deepfakes & Public Text,article,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q069,Single-Article / Timing & Accessibility,article,en,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q070,Single-Article / Thresholds,article,en,pl,bm25,0.0,1.0,1.0,1.0,0.3333333333333333
+Q071,Cross-Reference / Art & Annex,article,en,pl,bm25,0.3333333333333333,0.6666666666666666,0.6666666666666666,1.0,1.0
+Q072,Single-Article / Reassessment,article,en,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q073,Cross-Reference / Art & Annexes,article,en,pl,bm25,0.3333333333333333,0.6666666666666666,0.6666666666666666,1.0,1.0
+Q074,Single-Article / Copyright & Training Summary,article,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q075,Single-Article / Open-Source GPAI,article,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q076,Single-Article / GPAI Representative,article,en,pl,bm25,0.0,1.0,1.0,1.0,0.5
+Q077,Single-Article / Systemic Risk Obligations,article,en,pl,bm25,0.0,0.0,1.0,1.0,0.25
+Q078,Single-Article / Codes of Practice,article,en,pl,bm25,0.0,0.0,0.0,1.0,0.14285714285714285
+Q079,Single-Article / Regulatory Sandboxes,article,en,pl,bm25,0.0,0.0,0.0,1.0,0.1111111111111111
+Q080,Single-Article / Sandbox Access & Fees,article,en,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q081,Single-Article / Further Processing in Sandbox,article,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q082,Single-Article / Real-World Testing,article,en,pl,bm25,0.0,0.0,0.0,1.0,0.14285714285714285
+Q083,Single-Article / Duration of Testing,article,en,pl,bm25,0.0,0.0,0.0,1.0,0.14285714285714285
+Q084,Single-Article / Informed Consent,article,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q085,Single-Article / SMEs & Start-ups,article,en,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q086,Single-Article / Microenterprises QMS,article,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q087,Single-Article / AI Office,article,en,pl,bm25,0.5,1.0,1.0,1.0,1.0
+Q088,Single-Article / AI Board,article,en,pl,bm25,0.5,1.0,1.0,1.0,1.0
+Q089,Single-Article / Advisory Forum,article,en,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q090,Single-Article / Scientific Panel,article,en,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q091,Single-Article / National Authorities,article,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q092,Single-Article / EU Database,article,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q093,Single-Article / Post-Market Monitoring,article,en,pl,bm25,0.0,0.0,0.0,1.0,0.1111111111111111
+Q094,Single-Article / Serious Incidents,article,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q095,Single-Article / Market Surveillance,article,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q096,Single-Article / GPAI Enforcement,article,en,pl,bm25,0.0,0.0,0.0,0.5,0.1
+Q097,Single-Article / Access to Source Code,article,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q098,Single-Article / Fundamental Rights Authorities,article,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q099,Single-Article / Confidentiality,article,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q100,Single-Article / Right to Lodge a Complaint,article,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q101,Single-Article / Right to Explanation,article,en,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q102,Single-Article / Whistleblowers,article,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q103,Single-Article / GPAI Alerts,article,en,pl,bm25,0.0,1.0,1.0,1.0,0.5
+Q104,Single-Article / GPAI Evaluations,article,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q105,Single-Article / Voluntary Codes,article,en,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q106,Single-Article / Penalties (Prohibited AI),article,en,pl,bm25,0.0,1.0,1.0,1.0,0.3333333333333333
+Q107,Single-Article / Penalties (Other Obligations),article,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q108,Single-Article / Penalties (Incorrect Info),article,en,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q109,Single-Article / SME Fines Cap,article,en,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q110,Single-Article / Fines on EU Institutions,article,en,pl,bm25,0.0,1.0,1.0,1.0,0.5
+Q111,Single-Article / Fines on GPAI Providers,article,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q112,Single-Article / Legacy Systems,article,en,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q113,Single-Article / GPAI Transition,article,en,pl,bm25,0.0,0.0,1.0,1.0,0.25
+Q114,Single-Article / Entry into Force & Application,article,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q115,Multi-Article / Cross-Chunk,article,en,pl,bm25,0.0,0.25,0.25,0.25,0.5
+Q116,Multi-Article / Cross-Chunk,article,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q117,Multi-Article / Cross-Chunk,article,en,pl,bm25,0.5,0.5,0.5,1.0,1.0
+Q118,Multi-Article / Cross-Chunk,article,en,pl,bm25,0.0,0.25,0.25,0.25,0.5
+Q119,Multi-Article / Cross-Chunk,article,en,pl,bm25,0.0,0.5,0.5,0.5,0.3333333333333333
+Q120,Multi-Article / Cross-Chunk,article,en,pl,bm25,0.0,0.25,0.25,0.75,0.3333333333333333
+Q121,Multi-Article / Cross-Chunk,article,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q122,Multi-Article / Cross-Chunk,article,en,pl,bm25,0.0,0.0,0.0,0.3333333333333333,0.14285714285714285
+Q123,Multi-Article / Cross-Chunk,article,en,pl,bm25,0.0,0.3333333333333333,0.6666666666666666,1.0,0.3333333333333333
+Q124,Multi-Article / Cross-Chunk,article,en,pl,bm25,0.3333333333333333,0.3333333333333333,0.6666666666666666,0.6666666666666666,1.0
+Q125,Multi-Article / Cross-Chunk,article,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q126,Multi-Article / Cross-Chunk,article,en,pl,bm25,0.2,0.4,0.4,0.6,1.0
+Q127,Annex Retrieval,article,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q128,Annex Retrieval,article,en,pl,bm25,0.0,1.0,1.0,1.0,0.5
+Q129,Annex Retrieval,article,en,pl,bm25,0.0,1.0,1.0,1.0,0.3333333333333333
+Q130,Annex Retrieval,article,en,pl,bm25,0.0,1.0,1.0,1.0,0.5
+Q131,Annex Retrieval,article,en,pl,bm25,0.0,0.0,1.0,1.0,0.25
+Q132,Single-Article / Creditworthiness,article,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q133,Single-Article / Insurance Risk,article,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q134,Single-Article / Elections,article,en,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q135,Single-Article / Emergency Calls,article,en,pl,bm25,0.0,0.0,0.0,1.0,0.1111111111111111
+Q136,Multi-Article / Cross-Chunk,article,en,pl,bm25,0.0,0.0,0.0,1.0,0.14285714285714285
+Q137,Single-Article / Training Data,article,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q138,Single-Article / Accuracy Metrics,article,en,pl,bm25,0.0,0.0,0.0,1.0,0.125
+Q139,Single-Article / AI Systems for EU Institutions,article,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q140,Single-Article / Large-Scale IT Systems,article,en,pl,bm25,0.0,0.5,0.5,0.5,0.5
+Q141,Single-Article / Third-Country Agreements,article,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q142,Single-Article / Instructions for Use,article,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q143,Single-Article / Corrective Actions & Recall,article,en,pl,bm25,0.5,0.5,1.0,1.0,1.0
+Q144,Single-Article / Notified Body Appeals,article,en,pl,bm25,0.0,1.0,1.0,1.0,0.3333333333333333
+Q145,Single-Article / Presumption of Conformity,article,en,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q146,Single-Article / Safeguard Procedure,article,en,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q147,Single-Article / Compliant AI Systems Presenting a Risk,article,en,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q148,Single-Article / Formal Non-Compliance,article,en,pl,bm25,0.0,0.0,1.0,1.0,0.2
+Q149,Single-Article / Review and Evaluation,article,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q150,Single-Article / Guidelines by Commission,article,en,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q001,Single-Article / Exact Scope,article,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q002,Single-Article / Territorial Scope,article,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q003,Single-Article / Exclusions,article,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q004,Single-Article / Exclusions (R&D),article,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q005,Single-Article / Open-Source Exemption,article,pl,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q006,Definition / Long Article Chunking,article,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q007,Definition / Long Article Chunking,article,pl,en,bm25,0.0,1.0,1.0,1.0,0.5
+Q008,Definition / Long Article Chunking,article,pl,en,bm25,0.0,0.0,1.0,1.0,0.2
+Q009,Definition / Long Article Chunking,article,pl,en,bm25,0.0,0.0,0.0,1.0,0.1
+Q010,Definition / Long Article Chunking,article,pl,en,bm25,0.0,0.0,1.0,1.0,0.2
+Q011,Definition / Long Article Chunking,article,pl,en,bm25,0.0,0.0,1.0,1.0,0.25
+Q012,Single-Article / AI Literacy,article,pl,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q013,Long-Article / Specific Clause,article,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q014,Long-Article / Specific Clause,article,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q015,Long-Article / Specific Clause,article,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q016,Long-Article / Specific Clause,article,pl,en,bm25,0.0,1.0,1.0,1.0,0.3333333333333333
+Q017,Long-Article / Specific Clause,article,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q018,Long-Article / Specific Clause,article,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q019,Long-Article / Exceptions,article,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q020,Long-Article / Procedural Safeguards,article,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q021,Cross-Reference / Art & Annex,article,pl,en,bm25,0.0,0.0,0.0,0.5,0.125
+Q022,Cross-Reference / Art & Annex,article,pl,en,bm25,0.5,0.5,0.5,0.5,1.0
+Q023,Single-Article / Assessment,article,pl,en,bm25,0.0,1.0,1.0,1.0,0.3333333333333333
+Q024,Annex Retrieval,article,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q025,Annex Retrieval,article,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q026,Annex Retrieval,article,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q027,Annex Retrieval,article,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q028,Annex Retrieval,article,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q029,Annex Retrieval,article,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q030,Single-Article / Amendment Conditions,article,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q031,Single-Article / Risk Management,article,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q032,Single-Article / Risk Management,article,pl,en,bm25,0.0,0.0,0.0,1.0,0.14285714285714285
+Q033,Single-Article / Data Governance,article,pl,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q034,Single-Article / Bias Mitigation,article,pl,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q035,Cross-Reference / Art & Annex,article,pl,en,bm25,0.5,1.0,1.0,1.0,1.0
+Q036,Single-Article / Record-Keeping,article,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q037,Single-Article / Transparency,article,pl,en,bm25,0.0,1.0,1.0,1.0,0.5
+Q038,Single-Article / Human Oversight,article,pl,en,bm25,0.0,0.0,0.0,1.0,0.14285714285714285
+Q039,Single-Article / Biometric Oversight,article,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q040,Single-Article / Accuracy & Cybersecurity,article,pl,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q041,Single-Article / Provider Obligations,article,pl,en,bm25,0.0,1.0,1.0,1.0,0.3333333333333333
+Q042,Single-Article / QMS,article,pl,en,bm25,0.0,0.0,0.0,1.0,0.125
+Q043,Single-Article / Document Keeping,article,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q044,Single-Article / Logs Retention,article,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q045,Single-Article / Corrective Actions,article,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q046,Single-Article / Authorised Representative,article,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q047,Single-Article / Importers & Distributors,article,pl,en,bm25,0.5,1.0,1.0,1.0,1.0
+Q048,Single-Article / Value Chain Shift,article,pl,en,bm25,0.0,1.0,1.0,1.0,0.5
+Q049,Single-Article / Deployer Obligations,article,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q050,Single-Article / Workplace Notification,article,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q051,Single-Article / Decision Explanation,article,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q052,Single-Article / FRIA,article,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q053,Single-Article / FRIA Notification,article,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q054,Single-Article / Notifying Authorities,article,pl,en,bm25,0.0,0.0,0.0,0.5,0.1
+Q055,Single-Article / Subcontracting by Notified Bodies,article,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q056,Single-Article / Harmonised Standards,article,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q057,Single-Article / Common Specifications,article,pl,en,bm25,0.0,0.0,0.0,1.0,0.16666666666666666
+Q058,Cross-Reference / Art & Annexes,article,pl,en,bm25,0.0,0.0,0.0,0.3333333333333333,0.125
+Q059,Single-Article / Re-assessment,article,pl,en,bm25,0.0,0.0,0.0,1.0,0.125
+Q060,Single-Article / Certificates,article,pl,en,bm25,0.0,0.0,0.0,1.0,0.14285714285714285
+Q061,Single-Article / Derogation,article,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q062,Cross-Reference / Art & Annex,article,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q063,Single-Article / CE Marking,article,pl,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q064,Cross-Reference / Art & Annex,article,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q065,Single-Article / Direct Interaction,article,pl,en,bm25,0.0,0.0,1.0,1.0,0.25
+Q066,Single-Article / Synthetic Content,article,pl,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q067,Single-Article / Emotion & Biometric Cat.,article,pl,en,bm25,0.0,0.0,1.0,1.0,0.25
+Q068,Single-Article / Deepfakes & Public Text,article,pl,en,bm25,0.0,0.0,1.0,1.0,0.25
+Q069,Single-Article / Timing & Accessibility,article,pl,en,bm25,0.0,1.0,1.0,1.0,0.5
+Q070,Single-Article / Thresholds,article,pl,en,bm25,0.0,0.0,0.0,1.0,0.16666666666666666
+Q071,Cross-Reference / Art & Annex,article,pl,en,bm25,0.3333333333333333,0.6666666666666666,1.0,1.0,1.0
+Q072,Single-Article / Reassessment,article,pl,en,bm25,0.0,1.0,1.0,1.0,0.5
+Q073,Cross-Reference / Art & Annexes,article,pl,en,bm25,0.3333333333333333,0.6666666666666666,0.6666666666666666,1.0,1.0
+Q074,Single-Article / Copyright & Training Summary,article,pl,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q075,Single-Article / Open-Source GPAI,article,pl,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q076,Single-Article / GPAI Representative,article,pl,en,bm25,0.0,1.0,1.0,1.0,0.5
+Q077,Single-Article / Systemic Risk Obligations,article,pl,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q078,Single-Article / Codes of Practice,article,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q079,Single-Article / Regulatory Sandboxes,article,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q080,Single-Article / Sandbox Access & Fees,article,pl,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q081,Single-Article / Further Processing in Sandbox,article,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q082,Single-Article / Real-World Testing,article,pl,en,bm25,0.0,0.0,0.0,1.0,0.16666666666666666
+Q083,Single-Article / Duration of Testing,article,pl,en,bm25,0.0,0.0,0.0,1.0,0.16666666666666666
+Q084,Single-Article / Informed Consent,article,pl,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q085,Single-Article / SMEs & Start-ups,article,pl,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q086,Single-Article / Microenterprises QMS,article,pl,en,bm25,0.0,0.0,1.0,1.0,0.25
+Q087,Single-Article / AI Office,article,pl,en,bm25,0.5,1.0,1.0,1.0,1.0
+Q088,Single-Article / AI Board,article,pl,en,bm25,0.5,1.0,1.0,1.0,1.0
+Q089,Single-Article / Advisory Forum,article,pl,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q090,Single-Article / Scientific Panel,article,pl,en,bm25,0.0,0.0,1.0,1.0,0.2
+Q091,Single-Article / National Authorities,article,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q092,Single-Article / EU Database,article,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q093,Single-Article / Post-Market Monitoring,article,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q094,Single-Article / Serious Incidents,article,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q095,Single-Article / Market Surveillance,article,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q096,Single-Article / GPAI Enforcement,article,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q097,Single-Article / Access to Source Code,article,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q098,Single-Article / Fundamental Rights Authorities,article,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q099,Single-Article / Confidentiality,article,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q100,Single-Article / Right to Lodge a Complaint,article,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q101,Single-Article / Right to Explanation,article,pl,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q102,Single-Article / Whistleblowers,article,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q103,Single-Article / GPAI Alerts,article,pl,en,bm25,0.0,1.0,1.0,1.0,0.5
+Q104,Single-Article / GPAI Evaluations,article,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q105,Single-Article / Voluntary Codes,article,pl,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q106,Single-Article / Penalties (Prohibited AI),article,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q107,Single-Article / Penalties (Other Obligations),article,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q108,Single-Article / Penalties (Incorrect Info),article,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q109,Single-Article / SME Fines Cap,article,pl,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q110,Single-Article / Fines on EU Institutions,article,pl,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q111,Single-Article / Fines on GPAI Providers,article,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q112,Single-Article / Legacy Systems,article,pl,en,bm25,0.0,0.0,0.0,1.0,0.125
+Q113,Single-Article / GPAI Transition,article,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q114,Single-Article / Entry into Force & Application,article,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q115,Multi-Article / Cross-Chunk,article,pl,en,bm25,0.25,0.25,0.25,0.5,1.0
+Q116,Multi-Article / Cross-Chunk,article,pl,en,bm25,0.0,0.25,0.25,0.5,0.3333333333333333
+Q117,Multi-Article / Cross-Chunk,article,pl,en,bm25,0.0,0.5,0.5,1.0,0.5
+Q118,Multi-Article / Cross-Chunk,article,pl,en,bm25,0.25,0.25,0.25,0.5,1.0
+Q119,Multi-Article / Cross-Chunk,article,pl,en,bm25,0.5,0.5,0.5,0.5,1.0
+Q120,Multi-Article / Cross-Chunk,article,pl,en,bm25,0.0,0.0,0.25,0.25,0.2
+Q121,Multi-Article / Cross-Chunk,article,pl,en,bm25,0.0,0.6666666666666666,0.6666666666666666,1.0,0.5
+Q122,Multi-Article / Cross-Chunk,article,pl,en,bm25,0.0,0.0,0.0,0.3333333333333333,0.16666666666666666
+Q123,Multi-Article / Cross-Chunk,article,pl,en,bm25,0.0,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.5
+Q124,Multi-Article / Cross-Chunk,article,pl,en,bm25,0.3333333333333333,0.3333333333333333,0.6666666666666666,0.6666666666666666,1.0
+Q125,Multi-Article / Cross-Chunk,article,pl,en,bm25,0.0,0.0,0.5,0.5,0.25
+Q126,Multi-Article / Cross-Chunk,article,pl,en,bm25,0.0,0.4,0.6,0.8,0.5
+Q127,Annex Retrieval,article,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q128,Annex Retrieval,article,pl,en,bm25,0.0,1.0,1.0,1.0,0.5
+Q129,Annex Retrieval,article,pl,en,bm25,0.0,1.0,1.0,1.0,0.5
+Q130,Annex Retrieval,article,pl,en,bm25,0.0,1.0,1.0,1.0,0.5
+Q131,Annex Retrieval,article,pl,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q132,Single-Article / Creditworthiness,article,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q133,Single-Article / Insurance Risk,article,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q134,Single-Article / Elections,article,pl,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q135,Single-Article / Emergency Calls,article,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q136,Multi-Article / Cross-Chunk,article,pl,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q137,Single-Article / Training Data,article,pl,en,bm25,0.0,0.0,0.0,1.0,0.16666666666666666
+Q138,Single-Article / Accuracy Metrics,article,pl,en,bm25,0.0,0.0,1.0,1.0,0.25
+Q139,Single-Article / AI Systems for EU Institutions,article,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q140,Single-Article / Large-Scale IT Systems,article,pl,en,bm25,0.0,0.0,0.0,0.5,0.16666666666666666
+Q141,Single-Article / Third-Country Agreements,article,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q142,Single-Article / Instructions for Use,article,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q143,Single-Article / Corrective Actions & Recall,article,pl,en,bm25,0.0,0.5,0.5,1.0,0.5
+Q144,Single-Article / Notified Body Appeals,article,pl,en,bm25,0.0,0.0,1.0,1.0,0.25
+Q145,Single-Article / Presumption of Conformity,article,pl,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q146,Single-Article / Safeguard Procedure,article,pl,en,bm25,0.0,0.0,1.0,1.0,0.2
+Q147,Single-Article / Compliant AI Systems Presenting a Risk,article,pl,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q148,Single-Article / Formal Non-Compliance,article,pl,en,bm25,1.0,1.0,1.0,1.0,1.0
+Q149,Single-Article / Review and Evaluation,article,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q150,Single-Article / Guidelines by Commission,article,pl,en,bm25,0.0,0.0,0.0,0.0,0.0
+Q001,Single-Article / Exact Scope,article,pl,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q002,Single-Article / Territorial Scope,article,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q003,Single-Article / Exclusions,article,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q004,Single-Article / Exclusions (R&D),article,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q005,Single-Article / Open-Source Exemption,article,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q006,Definition / Long Article Chunking,article,pl,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q007,Definition / Long Article Chunking,article,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q008,Definition / Long Article Chunking,article,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q009,Definition / Long Article Chunking,article,pl,pl,bm25,0.0,1.0,1.0,1.0,0.5
+Q010,Definition / Long Article Chunking,article,pl,pl,bm25,0.0,0.0,0.0,1.0,0.125
+Q011,Definition / Long Article Chunking,article,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q012,Single-Article / AI Literacy,article,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q013,Long-Article / Specific Clause,article,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q014,Long-Article / Specific Clause,article,pl,pl,bm25,0.0,0.0,1.0,1.0,0.25
+Q015,Long-Article / Specific Clause,article,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q016,Long-Article / Specific Clause,article,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q017,Long-Article / Specific Clause,article,pl,pl,bm25,0.0,0.0,1.0,1.0,0.25
+Q018,Long-Article / Specific Clause,article,pl,pl,bm25,0.0,1.0,1.0,1.0,0.3333333333333333
+Q019,Long-Article / Exceptions,article,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q020,Long-Article / Procedural Safeguards,article,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q021,Cross-Reference / Art & Annex,article,pl,pl,bm25,0.5,0.5,0.5,0.5,1.0
+Q022,Cross-Reference / Art & Annex,article,pl,pl,bm25,0.5,0.5,0.5,0.5,1.0
+Q023,Single-Article / Assessment,article,pl,pl,bm25,0.0,1.0,1.0,1.0,0.3333333333333333
+Q024,Annex Retrieval,article,pl,pl,bm25,0.0,0.0,0.0,1.0,0.1
+Q025,Annex Retrieval,article,pl,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q026,Annex Retrieval,article,pl,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q027,Annex Retrieval,article,pl,pl,bm25,0.0,1.0,1.0,1.0,0.3333333333333333
+Q028,Annex Retrieval,article,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q029,Annex Retrieval,article,pl,pl,bm25,0.0,1.0,1.0,1.0,0.5
+Q030,Single-Article / Amendment Conditions,article,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q031,Single-Article / Risk Management,article,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q032,Single-Article / Risk Management,article,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q033,Single-Article / Data Governance,article,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q034,Single-Article / Bias Mitigation,article,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q035,Cross-Reference / Art & Annex,article,pl,pl,bm25,0.5,0.5,0.5,0.5,1.0
+Q036,Single-Article / Record-Keeping,article,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q037,Single-Article / Transparency,article,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q038,Single-Article / Human Oversight,article,pl,pl,bm25,0.0,1.0,1.0,1.0,0.5
+Q039,Single-Article / Biometric Oversight,article,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q040,Single-Article / Accuracy & Cybersecurity,article,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q041,Single-Article / Provider Obligations,article,pl,pl,bm25,0.0,0.0,0.0,0.0,0.0
+Q042,Single-Article / QMS,article,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q043,Single-Article / Document Keeping,article,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q044,Single-Article / Logs Retention,article,pl,pl,bm25,0.5,1.0,1.0,1.0,1.0
+Q045,Single-Article / Corrective Actions,article,pl,pl,bm25,0.0,0.0,1.0,1.0,0.2
+Q046,Single-Article / Authorised Representative,article,pl,pl,bm25,0.0,1.0,1.0,1.0,0.5
+Q047,Single-Article / Importers & Distributors,article,pl,pl,bm25,0.5,1.0,1.0,1.0,1.0
+Q048,Single-Article / Value Chain Shift,article,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q049,Single-Article / Deployer Obligations,article,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q050,Single-Article / Workplace Notification,article,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q051,Single-Article / Decision Explanation,article,pl,pl,bm25,0.0,0.0,1.0,1.0,0.2
+Q052,Single-Article / FRIA,article,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q053,Single-Article / FRIA Notification,article,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q054,Single-Article / Notifying Authorities,article,pl,pl,bm25,0.0,0.5,0.5,0.5,0.3333333333333333
+Q055,Single-Article / Subcontracting by Notified Bodies,article,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q056,Single-Article / Harmonised Standards,article,pl,pl,bm25,0.0,0.0,1.0,1.0,0.25
+Q057,Single-Article / Common Specifications,article,pl,pl,bm25,0.0,1.0,1.0,1.0,0.5
+Q058,Cross-Reference / Art & Annexes,article,pl,pl,bm25,0.3333333333333333,0.3333333333333333,0.3333333333333333,0.6666666666666666,1.0
+Q059,Single-Article / Re-assessment,article,pl,pl,bm25,0.0,1.0,1.0,1.0,0.5
+Q060,Single-Article / Certificates,article,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q061,Single-Article / Derogation,article,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q062,Cross-Reference / Art & Annex,article,pl,pl,bm25,0.5,1.0,1.0,1.0,1.0
+Q063,Single-Article / CE Marking,article,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q064,Cross-Reference / Art & Annex,article,pl,pl,bm25,0.5,0.5,0.5,0.5,1.0
+Q065,Single-Article / Direct Interaction,article,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q066,Single-Article / Synthetic Content,article,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q067,Single-Article / Emotion & Biometric Cat.,article,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q068,Single-Article / Deepfakes & Public Text,article,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q069,Single-Article / Timing & Accessibility,article,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q070,Single-Article / Thresholds,article,pl,pl,bm25,0.0,0.0,1.0,1.0,0.2
+Q071,Cross-Reference / Art & Annex,article,pl,pl,bm25,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.6666666666666666,1.0
+Q072,Single-Article / Reassessment,article,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q073,Cross-Reference / Art & Annexes,article,pl,pl,bm25,0.3333333333333333,0.6666666666666666,0.6666666666666666,1.0,1.0
+Q074,Single-Article / Copyright & Training Summary,article,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q075,Single-Article / Open-Source GPAI,article,pl,pl,bm25,0.0,0.0,0.0,1.0,0.16666666666666666
+Q076,Single-Article / GPAI Representative,article,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q077,Single-Article / Systemic Risk Obligations,article,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q078,Single-Article / Codes of Practice,article,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q079,Single-Article / Regulatory Sandboxes,article,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q080,Single-Article / Sandbox Access & Fees,article,pl,pl,bm25,0.0,1.0,1.0,1.0,0.5
+Q081,Single-Article / Further Processing in Sandbox,article,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q082,Single-Article / Real-World Testing,article,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q083,Single-Article / Duration of Testing,article,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q084,Single-Article / Informed Consent,article,pl,pl,bm25,0.0,1.0,1.0,1.0,0.5
+Q085,Single-Article / SMEs & Start-ups,article,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q086,Single-Article / Microenterprises QMS,article,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q087,Single-Article / AI Office,article,pl,pl,bm25,0.0,0.5,0.5,0.5,0.5
+Q088,Single-Article / AI Board,article,pl,pl,bm25,0.5,0.5,0.5,0.5,1.0
+Q089,Single-Article / Advisory Forum,article,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q090,Single-Article / Scientific Panel,article,pl,pl,bm25,0.0,1.0,1.0,1.0,0.5
+Q091,Single-Article / National Authorities,article,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q092,Single-Article / EU Database,article,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q093,Single-Article / Post-Market Monitoring,article,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q094,Single-Article / Serious Incidents,article,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q095,Single-Article / Market Surveillance,article,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q096,Single-Article / GPAI Enforcement,article,pl,pl,bm25,0.5,1.0,1.0,1.0,1.0
+Q097,Single-Article / Access to Source Code,article,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q098,Single-Article / Fundamental Rights Authorities,article,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q099,Single-Article / Confidentiality,article,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q100,Single-Article / Right to Lodge a Complaint,article,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q101,Single-Article / Right to Explanation,article,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q102,Single-Article / Whistleblowers,article,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q103,Single-Article / GPAI Alerts,article,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q104,Single-Article / GPAI Evaluations,article,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q105,Single-Article / Voluntary Codes,article,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q106,Single-Article / Penalties (Prohibited AI),article,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q107,Single-Article / Penalties (Other Obligations),article,pl,pl,bm25,0.0,1.0,1.0,1.0,0.5
+Q108,Single-Article / Penalties (Incorrect Info),article,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q109,Single-Article / SME Fines Cap,article,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q110,Single-Article / Fines on EU Institutions,article,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q111,Single-Article / Fines on GPAI Providers,article,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q112,Single-Article / Legacy Systems,article,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q113,Single-Article / GPAI Transition,article,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q114,Single-Article / Entry into Force & Application,article,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q115,Multi-Article / Cross-Chunk,article,pl,pl,bm25,0.25,0.25,0.25,0.25,1.0
+Q116,Multi-Article / Cross-Chunk,article,pl,pl,bm25,0.25,0.5,0.75,1.0,1.0
+Q117,Multi-Article / Cross-Chunk,article,pl,pl,bm25,0.5,0.5,0.5,0.5,1.0
+Q118,Multi-Article / Cross-Chunk,article,pl,pl,bm25,0.0,0.0,0.25,1.0,0.25
+Q119,Multi-Article / Cross-Chunk,article,pl,pl,bm25,0.5,0.5,0.5,0.5,1.0
+Q120,Multi-Article / Cross-Chunk,article,pl,pl,bm25,0.25,0.25,0.75,0.75,1.0
+Q121,Multi-Article / Cross-Chunk,article,pl,pl,bm25,0.3333333333333333,0.6666666666666666,1.0,1.0,1.0
+Q122,Multi-Article / Cross-Chunk,article,pl,pl,bm25,0.0,0.3333333333333333,0.3333333333333333,0.3333333333333333,0.3333333333333333
+Q123,Multi-Article / Cross-Chunk,article,pl,pl,bm25,0.3333333333333333,0.3333333333333333,0.6666666666666666,1.0,1.0
+Q124,Multi-Article / Cross-Chunk,article,pl,pl,bm25,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.6666666666666666,1.0
+Q125,Multi-Article / Cross-Chunk,article,pl,pl,bm25,0.5,0.5,0.5,1.0,1.0
+Q126,Multi-Article / Cross-Chunk,article,pl,pl,bm25,0.2,0.4,0.4,0.6,1.0
+Q127,Annex Retrieval,article,pl,pl,bm25,0.0,0.0,0.0,0.5,0.125
+Q128,Annex Retrieval,article,pl,pl,bm25,0.0,0.0,0.0,1.0,0.125
+Q129,Annex Retrieval,article,pl,pl,bm25,0.0,0.0,1.0,1.0,0.2
+Q130,Annex Retrieval,article,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q131,Annex Retrieval,article,pl,pl,bm25,0.0,1.0,1.0,1.0,0.5
+Q132,Single-Article / Creditworthiness,article,pl,pl,bm25,0.0,1.0,1.0,1.0,0.5
+Q133,Single-Article / Insurance Risk,article,pl,pl,bm25,0.0,0.0,0.0,1.0,0.14285714285714285
+Q134,Single-Article / Elections,article,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q135,Single-Article / Emergency Calls,article,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q136,Multi-Article / Cross-Chunk,article,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q137,Single-Article / Training Data,article,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q138,Single-Article / Accuracy Metrics,article,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q139,Single-Article / AI Systems for EU Institutions,article,pl,pl,bm25,0.5,1.0,1.0,1.0,1.0
+Q140,Single-Article / Large-Scale IT Systems,article,pl,pl,bm25,0.5,1.0,1.0,1.0,1.0
+Q141,Single-Article / Third-Country Agreements,article,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q142,Single-Article / Instructions for Use,article,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q143,Single-Article / Corrective Actions & Recall,article,pl,pl,bm25,0.5,0.5,0.5,1.0,1.0
+Q144,Single-Article / Notified Body Appeals,article,pl,pl,bm25,0.0,1.0,1.0,1.0,0.3333333333333333
+Q145,Single-Article / Presumption of Conformity,article,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q146,Single-Article / Safeguard Procedure,article,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q147,Single-Article / Compliant AI Systems Presenting a Risk,article,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q148,Single-Article / Formal Non-Compliance,article,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q149,Single-Article / Review and Evaluation,article,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
+Q150,Single-Article / Guidelines by Commission,article,pl,pl,bm25,1.0,1.0,1.0,1.0,1.0
